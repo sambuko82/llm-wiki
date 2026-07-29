@@ -259,6 +259,7 @@ Verification receipt: `website/schema/student-schemas.receipt.md`
 | File | Topics | Output date | Status |
 |---|---|---|---|
 | `social/batch-2026-05-18.md` | C1–C9 differentiators: police, medical screening, reviews, Ijen, Bromo, pricing, founding story, private tours, Tumpak Sewu, Madakaripura | 2026-05-18 | reviewed |
+| `social/2026-07-29-instagram-carousel-best-of.md` | Instagram best-of carousel (6 slides: Ijen crater, Bromo massif, Tumpak Sewu, Ijen rim, Bromo sunrise, Milky Way) — published to @javavolcanotouroperator | 2026-07-29 | published |
 
 ---
 
