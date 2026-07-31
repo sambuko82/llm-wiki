@@ -125,7 +125,7 @@ Some packages also have a `1 pax` solo tier (single-occupancy supplement).
 ### Ijen-route additions (Ijen-relevant packages only)
 
 - Gas masks and trekking poles for Ijen Crater hike
-- **Health screening coordination** (where BBKSDA access rules require it — conditional per [[destinations/kawah-ijen]])
+- **Health screening coordination** — a health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/KSA.9/2024 (see [[destinations/kawah-ijen]])
 
 ### Bromo-route additions (Bromo-inclusive packages only)
 
