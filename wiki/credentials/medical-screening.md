@@ -56,7 +56,7 @@ Digital system: **Ijen Digital Health Security System** — https://health.mount
 
 **Logic gate**: No valid QR code = no access to the crater zone.
 
-> **Document legitimacy:** the surat sehat is issued under Dr. Ahmad Irwandanu's SIP (publicly verifiable — see §Medical Personnel) and electronically signed via **BSrE (Balai Sertifikasi Elektronik, the national Electronic Certification Authority under BSSN)** on every issued document — so the result is a legally valid, government-recognized e-document, not a forgery. `[owner-stated 2026-08-01; SIP + BSrE evidence to be attached before public/OKF promotion]`
+> **Document legitimacy:** the surat sehat is issued under Dr. Ahmad Irwandanu's SIP (publicly verifiable — see §Medical Personnel) and electronically signed via **BSrE (Balai Sertifikasi Elektronik, the national Electronic Certification Authority under BSSN)** on every issued document — so the result is a legally valid, government-recognized e-document, not a forgery. `[SIP evidenced 2026-08-01: Dr. Irwandanu's SIP (No. 503.446/664/DRU/4/430.9.13/2026, STR QN00001073380217 to 2031-01-06) is on file and is itself BSrE-certified — see [[people/dr-ahmad-irwandanu]] §Proof Assets. The per-certificate surat-sehat BSrE signature is corroborated (same authority), not separately attached.]`
 
 > **JVTO administration:** JVTO staff handle the bundled Ijen paperwork for the guest — entrance tickets, screening results, and the required entry documentation — so guests manage none of it themselves. The Ijen guide accompanies and assists the guest throughout the screening. -> [[people/dr-ahmad-irwandanu]]
 
