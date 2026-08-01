@@ -13,6 +13,12 @@ stale_after_days: 60
 
 ---
 
+## [2026-08-01] resolve | Surat sehat — sample certificate stored, per-cert BSrE evidenced, concept page
+
+Pages created: `wiki/credentials/surat-sehat.md` — authoritative concept for the Ijen health certificate (bilingual Health Screening Form, BSrE/BSSN electronic signature + QR verification, included-at-hotel package context, anti-fraud/accountability basis). Evidence: stored the owner-supplied **BSrE-signed sample certificate** at `raw/evidence/credentials/surat-sehat-sample.pdf` (sha256 `d10b9f8a…`) as **E019** under claim C4; wired E019 into `claim-registry.yml` C4 (evidence_count 3→4, `key_proof surat-sehat-sample`). This upgrades the per-certificate BSrE signature from *corroborated* → **directly evidenced**. Cleanup: replaced the provisional `[SIP evidenced… corroborated… not separately attached]` brackets in `medical-screening.md` + `dr-ahmad-irwandanu.md` with clean prose + pointers to `[[credentials/surat-sehat]]` (provenance now lives in the evidence registry). Added the surat-sehat / BSrE / QR + anti-fake narrative to `aeo-claims.md` C4 → recompiled trust-bundle (`faq.json`/`aeo-snippets.json`/`claims.json` now carry it) → syncs to jvto-web. Note: `print-surat-sehat-preview` and `health-screening-form-sample-2026-02-17` confirmed as real jvto-web image assets (kept, not merged). Index bumped 96→97. Kept mandatory framing; no PII in any committed text.
+
+---
+
 ## [2026-06-14] ops | Policy Bundle Compiler status reconcile
 
 Built and recorded Policy Bundle Compiler v1.0 as DONE. Active source of truth now says `scripts/compile_policy_bundle.py` compiles `wiki/ops/policy-source-ownership.md`, `wiki/products/packages-overview.md`, and `wiki/website/faq-master.md` into `output/website/policy-bundle/` with checkout, invoice, and WhatsApp deprecated-wording checks. Updated `wiki/ops/transformation-map.md`, `wiki/index.md`, `CLAUDE.md`, and `output/INDEX.md` so P2 is no longer listed as future work. Historical log entries from 2026-05-31 and 2026-06-03 that mention Policy Bundle as NEXT/FUTURE are superseded by this entry and by `wiki/ops/transformation-map.md` §Do-Not-Reopen.
@@ -2484,3 +2490,5 @@ New source [[sources/2026-08-01-ijen-screening-owner-brief]] (operational_direct
 
 ## [2026-08-01] resolve | Dr. Danu SIP evidence attached — license validity evidenced
 Owner supplied Dr. Ahmad Irwandanu's SIP (Surat Izin Praktik Dokter Umum **No. 503.446/664/DRU/4/430.9.13/2026**, DPMPTSP Kab. Bondowoso, issued 2026-01-06; **STR QN00001073380217 valid to 2031-01-06** — matches the STR already cited in [[people/dr-ahmad-irwandanu]]). The SIP is itself a **BSrE-certified electronic document** (UU ITE 2008 §5 ayat 1). Stored the physical PDF at `raw/evidence/credentials/sip-dr-ahmad-irwandanu-2026.pdf` (sha256 `82f2535b…`), backing evidence-registry **E007** (status stays `verified`; `last_verified` 2026-05-16 → 2026-08-01, description enriched with the SIP number, validity, BSrE, and file path). Upgraded the `[owner-stated; evidence pending]` markers on `people/dr-ahmad-irwandanu.md`, `credentials/medical-screening.md`, and the source brief to **evidenced**: licensed-doctor legitimacy + BSrE-on-the-SIP confirmed; the **per-certificate** surat-sehat BSrE signature kept as *corroborated* (same authority) rather than over-claimed. Unblocks OKF public promotion of the license-validity claim. Storage recommendation: kept in the private source repo (not jvto-web public/) because the SIP carries the doctor's PII; public verification already runs via the cited STR/KKI registries + the document's own BSrE QR.
+
+## [2026-08-01] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
