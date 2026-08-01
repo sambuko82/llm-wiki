@@ -15,7 +15,7 @@ stale_after_days: 60
 
 ## Identity & Role
 
-- **Title**: Licensed Medical Doctor (SIP-credentialed)
+- **Title**: Licensed Medical Doctor (Dokter Umum) — **SIP No. 503.446/664/DRU/4/430.9.13/2026** (DPMPTSP Kab. Bondowoso, issued 2026-01-06, Permenkes 2052/2011)
 - **Role in JVTO**: Medical officer for Ijen health-screening coordination
 - **Base**: Bondowoso, East Java
 - **Registry**: Kemenkes RI · SatuSehat SDMK · KKI (Konsil Kedokteran Indonesia)
@@ -60,7 +60,7 @@ JVTO coordinates the mandatory protocol per **Ijen Digital Health Security Syste
 3. QR-verified surat sehat (health certificate) issued under licensed doctor **Dr. Ahmad Irwandanu**; each issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a forgery
 4. Certificate presented at crater access gate for BBKSDA QR verification
 
-> **JVTO administration:** JVTO staff handle the bundled Ijen paperwork for the guest (entrance tickets, screening results, entry documentation); the Ijen guide accompanies and assists throughout. Document legitimacy rests on Dr. Irwandanu's SIP (URLs above) + the BSrE e-signature on each issued document. `[owner-stated 2026-08-01 per [[sources/2026-08-01-ijen-screening-owner-brief]]; SIP + BSrE evidence to be attached before public/OKF promotion]`
+> **JVTO administration:** JVTO staff handle the bundled Ijen paperwork for the guest (entrance tickets, screening results, entry documentation); the Ijen guide accompanies and assists throughout. Document legitimacy rests on Dr. Irwandanu's SIP (URLs above) + the BSrE e-signature. `[SIP evidenced 2026-08-01: SIP No. 503.446/664/DRU/4/430.9.13/2026 (Dokter Umum, DPMPTSP Bondowoso), STR QN00001073380217 valid to 2031-01-06, itself a BSrE-certified e-document (UU ITE 2008 §5 ayat 1) — on file at raw/evidence/credentials/sip-dr-ahmad-irwandanu-2026.pdf (evidence E007). Confirms the licensed-doctor legitimacy + BSrE use by the issuing authority; the surat-sehat's own per-certificate BSrE signature is corroborated by the same authority, not separately attached.]`
 
 ### Data Points Measured
 
@@ -98,7 +98,7 @@ This multi-facility chain matters because the surat sehat carries a SIP number a
 - `bbksda-surat-edaran-se-1658-ksa-9-2024` — canonical regulation document
 - `bbksda-ticket-terms-screenshot` — public-facing crater-access terms
 - `health-screening-form-sample-2026-02-17` — sample certificate
-- `sip-dr-ahmad-irwandanu-2026` — SIP (Surat Izin Praktik) credential
+- `sip-dr-ahmad-irwandanu-2026` — SIP (Surat Izin Praktik) Dokter Umum No. 503.446/664/DRU/4/430.9.13/2026, BSrE-signed (UU ITE 2008 §5 ayat 1); **physical PDF on file** at `raw/evidence/credentials/sip-dr-ahmad-irwandanu-2026.pdf` (sha256 `82f2535b…`). STR QN00001073380217 valid to 2031-01-06
 - `ijen-screening-hotel-01` — operational evidence
 - `jvto-office-screening-1` — operational evidence
 - `print-surat-sehat-preview` — print artifact

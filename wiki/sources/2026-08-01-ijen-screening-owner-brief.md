@@ -29,7 +29,7 @@ Operational brief provided directly by the JVTO owner on 2026-08-01, describing 
 ## Handling / evidence status
 
 - **Process facts** (auto-included per pax; at the hotel; before the guide briefing; components measured; JVTO handles bundled admin) — recorded as operational_direct from the owner.
-- **Document-legitimacy facts** (issued under licensed Dr. Danu; BSrE-certified e-signature on every document) — recorded here and in internal wiki pages, marked `owner-stated`. **Not yet promoted to the public OKF layer**: OKF's Dr. Irwandanu claim boundary is "screening coordination only… does not confirm current medical-license validity," so the SIP-validity + BSrE claims require attached evidence (SIP number / verification URL, BSrE certificate reference) before public promotion. Tracked as a publication-propagation-recommendation.
+- **Document-legitimacy facts** (issued under licensed Dr. Danu; BSrE-certified e-signature) — **license validity now evidenced (2026-08-01).** The owner supplied Dr. Irwandanu's SIP No. 503.446/664/DRU/4/430.9.13/2026 (Dokter Umum, DPMPTSP Kab. Bondowoso; STR QN00001073380217 valid to 2031-01-06), itself a BSrE-certified electronic document (UU ITE 2008 §5 ayat 1) — on file at `raw/evidence/credentials/sip-dr-ahmad-irwandanu-2026.pdf` and recorded as evidence **E007**. This confirms the licensed-doctor legitimacy and BSrE use by the issuing authority; the surat-sehat's own **per-certificate** BSrE signature remains corroborated (same authority) rather than separately attached. OKF public promotion of the **license-validity** claim is now supportable (see the OKF `people/dr-ahmad-irwandanu` concept); the per-certificate surat-sehat BSrE claim stays corroborated pending a sample screening certificate.
 
 ## Related
 
