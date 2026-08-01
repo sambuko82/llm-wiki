@@ -34,7 +34,7 @@ On JVTO tours that include Ijen, the screening that produces this certificate is
 Around Ijen, a real risk is a **fake or self-issued *surat sehat*** — a certificate printed carelessly, with no accountable doctor behind it. JVTO's certificate is **accountable and verifiable by design**:
 
 - **Tamper-evident** — the BSrE electronic signature is a national-CA cryptographic seal, not a printed logo that can be copied.
-- **Gate-verifiable** — the QR is scanned by BBKSDA at the crater; an invalid or absent code fails entry.
+- **QR-verifiable** — the BSrE electronic signature can be checked by scanning the certificate's QR against the national CA, so a copied or self-issued form does not hold up.
 - **Traceable** — it carries a real SIP number, so the issuing doctor's licence is checkable in the public registries.
 
 A certificate cannot be produced this way without a valid licensed doctor's identity behind it — which is precisely what a "asal terbit," unaccountable form lacks.
