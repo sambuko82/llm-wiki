@@ -81,11 +81,11 @@ claims:
       - wiki/sources/ijen-tourist-accidents.md
     output_pages:
       - output/website/pages/travel-guide/
-    evidence_ids: [E006, E007, E015]
-    evidence_count: 3
-    key_proof_ids: [bbksda-surat-edaran-se-1658-ksa-9-2024, sip-dr-ahmad-irwandanu-2026]
+    evidence_ids: [E006, E007, E015, E019]
+    evidence_count: 4
+    key_proof_ids: [bbksda-surat-edaran-se-1658-ksa-9-2024, sip-dr-ahmad-irwandanu-2026, surat-sehat-sample]
     tags: [health-screening, bbksda, ijen-relevant, safety, trust-signal]
-    last_verified: 2026-05-26
+    last_verified: 2026-08-01
 
   - claim_id: C5
     name: Proof-First Trust (Verification Layer)

@@ -89,15 +89,15 @@ Source: [[sources/ssot-v6]] §2_3 narrative_claimmap + §12 trust_graph.
 - Clear guidance on what it is, why it matters, and what happens if a guest is not fit to climb
 - Documentation flow is explained in the Travel Guide and Q6/Q7 of [[website/faq-master]]
 
-**AI snippet**: *JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024), documented in the Travel Guide.*
+**AI snippet**: *JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024), documented in the Travel Guide. The screening is included in the tour and done at each guest's hotel before the hike briefing; the issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik), QR-verifiable, and traceable to a licensed doctor's SIP — accountable by design, a safeguard against fake or self-issued certificates.*
 
-**Short**: *A health certificate is mandatory for every Ijen guest — screening included and coordinated by JVTO. Real screening, clear rules.*
+**Short**: *A health certificate is mandatory for every Ijen guest — screening included and done at your hotel before the briefing. The surat sehat is BSrE electronically-signed, QR-verifiable, and SIP-traceable — a real, accountable certificate, not one you can fake.*
 
-**CS reply**: *"If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024). It's a safety step before the hike — not a formality."*
+**CS reply**: *"If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024). It's included in your tour and we do it at your hotel before the guide briefing. The surat sehat is electronically signed (BSrE), QR-verifiable, and traceable to the doctor's SIP, so it's a real, accountable certificate — not a form that can be faked. A safety step before the hike, not a formality."*
 
 > **Voice invariant** (adjudicated 2026-07-06, supersedes the conditional decision and SSOT §2_4): a health certificate is **mandatory for every guest**; cite BBKSDA SE.1658/KSA.9/2024 as supporting regulatory authority, never as a conditional trigger. See [[credentials/medical-screening]] §Approved Language.
 
-**Evidence**: `bbksda-surat-edaran-se-1658-ksa-9-2024`, `bbksda-ticket-terms-screenshot`, `health-screening-form-sample-2026-02-17`, `ijen-screening-hotel-01`, `jvto-office-screening-1`, `print-surat-sehat-preview`, `sip-dr-ahmad-irwandanu-2026`. See [[people/dr-ahmad-irwandanu]] · [[destinations/kawah-ijen]].
+**Evidence**: `bbksda-surat-edaran-se-1658-ksa-9-2024`, `bbksda-ticket-terms-screenshot`, `health-screening-form-sample-2026-02-17`, `surat-sehat-sample`, `ijen-screening-hotel-01`, `jvto-office-screening-1`, `print-surat-sehat-preview`, `sip-dr-ahmad-irwandanu-2026`. See [[credentials/surat-sehat]] · [[people/dr-ahmad-irwandanu]] · [[destinations/kawah-ijen]].
 
 ---
 
