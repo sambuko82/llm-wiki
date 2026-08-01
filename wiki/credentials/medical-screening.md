@@ -1,8 +1,8 @@
 ---
 type: credential
 title: Ijen Health-Screening Coordination — Protocol, Personnel, Evidence
-last_updated: 2026-07-06
-sources: [ssot-v6, jvto-homepage-clip, ssot-image-asset-map, ijen-tourist-accidents, ijen-safety-resource-mapping]
+last_updated: 2026-08-01
+sources: [ssot-v6, jvto-homepage-clip, ssot-image-asset-map, ijen-tourist-accidents, ijen-safety-resource-mapping, 2026-08-01-ijen-screening-owner-brief]
 health_wording_mode: mandatory
 claims_supported: [C1, C4]
 owner: wiki-llm
@@ -49,12 +49,16 @@ Per [[sources/ssot-v6]] §2_4 and [[website/brand-voice]]:
 
 Digital system: **Ijen Digital Health Security System** — https://health.mountijen.com
 
-1. JVTO coordinates pre-hike health check — at partner clinic (Klinik Bakti Husada / Puskesmas Licin) or hotel/JVTO office session
-2. Guest vitals recorded digitally into the system
-3. QR-verified **surat sehat** (health clearance certificate) issued by Dr. Ahmad Irwandanu (SIP-licensed)
+1. JVTO coordinates the pre-hike health check for every Ijen guest — **automatically included, scaled to the number of participants**. For JVTO guests it is conducted **at the guest's hotel** (the standard location — no clinic queue or detour), **before the Ijen guide delivers the hike briefing**. The certified partner clinics below remain the institutional anchor for the workflow.
+2. Guest vitals recorded digitally into the system by the authorized medical personnel
+3. QR-verified **surat sehat** (health clearance certificate) issued under **SIP-licensed Dr. Ahmad Irwandanu**; every issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a self-printed or forged form
 4. Certificate QR code scanned at crater access gate by BBKSDA staff
 
 **Logic gate**: No valid QR code = no access to the crater zone.
+
+> **Document legitimacy:** the surat sehat is issued under Dr. Ahmad Irwandanu's SIP (publicly verifiable — see §Medical Personnel) and electronically signed via **BSrE (Balai Sertifikasi Elektronik, the national Electronic Certification Authority under BSSN)** on every issued document — so the result is a legally valid, government-recognized e-document, not a forgery. `[owner-stated 2026-08-01; SIP + BSrE evidence to be attached before public/OKF promotion]`
+
+> **JVTO administration:** JVTO staff handle the bundled Ijen paperwork for the guest — entrance tickets, screening results, and the required entry documentation — so guests manage none of it themselves. The Ijen guide accompanies and assists the guest throughout the screening. -> [[people/dr-ahmad-irwandanu]]
 
 ### Data Points Measured
 
@@ -62,8 +66,10 @@ Digital system: **Ijen Digital Health Security System** — https://health.mount
 |---|---|
 | Oxygen saturation (SpO2) | Baseline lung function before high-altitude sulfur exposure |
 | Blood pressure (systolic / diastolic) | Cardiovascular risk at 2,386 m |
-| Resting heart rate | Cardiovascular baseline |
+| Resting heart rate / pulse | Cardiovascular baseline |
 | Respiratory history | Asthma / bronchitis (gas mask + sulfur exposure relevant) |
+| General health assessment | Overall fitness to ascend before high-altitude sulfur exposure |
+| Medical-history questions | Existing conditions and current health, declared before the climb |
 
 ### Failure Protocol
 

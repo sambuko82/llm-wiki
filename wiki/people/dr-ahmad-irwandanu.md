@@ -1,8 +1,8 @@
 ---
 type: person
 title: Dr. Ahmad Irwandanu — Medical Officer (Ijen Health-Screening Coordination)
-last_updated: 2026-07-06
-sources: [ssot-v6, jvto-homepage-clip]
+last_updated: 2026-08-01
+sources: [ssot-v6, jvto-homepage-clip, 2026-08-01-ijen-screening-owner-brief]
 role: Medical Officer — Ijen Health-Screening Coordination
 schema_id: "/#dr-ahmad-irwandanu"
 schema_type: Person
@@ -55,10 +55,12 @@ JVTO coordinates the mandatory protocol per **Ijen Digital Health Security Syste
 
 ### Process (4 steps)
 
-1. JVTO coordinates pre-hike health check — either at partner clinic or hotel/office session
+1. JVTO coordinates the pre-hike health check for every Ijen guest — **automatically included, scaled to the number of participants**; conducted **at the guest's hotel** (standard location, no clinic detour) **before the Ijen guide's hike briefing**, by authorized medical personnel
 2. Guest vitals recorded digitally
-3. QR-verified surat sehat (health certificate) issued by licensed doctor — Dr. Ahmad Irwandanu
+3. QR-verified surat sehat (health certificate) issued under licensed doctor **Dr. Ahmad Irwandanu**; each issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a forgery
 4. Certificate presented at crater access gate for BBKSDA QR verification
+
+> **JVTO administration:** JVTO staff handle the bundled Ijen paperwork for the guest (entrance tickets, screening results, entry documentation); the Ijen guide accompanies and assists throughout. Document legitimacy rests on Dr. Irwandanu's SIP (URLs above) + the BSrE e-signature on each issued document. `[owner-stated 2026-08-01 per [[sources/2026-08-01-ijen-screening-owner-brief]]; SIP + BSrE evidence to be attached before public/OKF promotion]`
 
 ### Data Points Measured
 
@@ -66,8 +68,10 @@ JVTO coordinates the mandatory protocol per **Ijen Digital Health Security Syste
 |---|---|
 | Oxygen Saturation (SpO2) | Lung function baseline |
 | Blood Pressure (Systolic / Diastolic) | Cardiovascular risk |
-| Resting Heart Rate | Cardiovascular baseline |
+| Resting Heart Rate / Pulse | Cardiovascular baseline |
 | Respiratory History Check | Asthma / bronchitis (gas exposure relevant) |
+| General health assessment | Overall fitness to ascend |
+| Medical-history questions | Existing conditions / current health, declared pre-climb |
 
 ### Logic Gate
 

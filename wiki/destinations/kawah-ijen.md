@@ -1,8 +1,8 @@
 ---
 type: destination
 title: Kawah Ijen (Ijen Crater)
-last_updated: 2026-07-06
-sources: [ssot-v6, jvto-homepage-clip, gpx-ijen, ijen-safety-resource-mapping, ijen-tourist-accidents, ijen-safety-protocol, 3d-route-viewer]
+last_updated: 2026-08-01
+sources: [ssot-v6, jvto-homepage-clip, gpx-ijen, ijen-safety-resource-mapping, ijen-tourist-accidents, ijen-safety-protocol, 3d-route-viewer, 2026-08-01-ijen-screening-owner-brief]
 aliases: [Ijen, Ijen Crater, Kawah Ijen]
 schema_type: TouristAttraction
 canonical_url: /destinations/ijen-crater
@@ -55,7 +55,9 @@ Approved framings:
 
 ❌ Forbidden: "Ijen access rules can require a recent local health certificate" or any phrasing that reduces the requirement to a threshold-conditional trigger. The screening is **mandatory**, with BBKSDA authority cited as supporting evidence — not unilaterally imposed by JVTO, but not conditional either.
 
-For protocol details see [[people/dr-ahmad-irwandanu]] and [[credentials/trust-signals]].
+For JVTO guests the screening is automatically included (scaled to participant count) and coordinated **at the guest's hotel before the Ijen guide's hike briefing**, by authorized medical personnel; JVTO staff handle the bundled entry administration (entrance tickets, screening results, entry documentation) so guests manage none of it. The issued surat sehat is signed under licensed Dr. Ahmad Irwandanu with a BSrE (Balai Sertifikasi Elektronik) certified e-signature. `[process/legitimacy detail owner-stated 2026-08-01 per [[sources/2026-08-01-ijen-screening-owner-brief]]]`
+
+For protocol details see [[credentials/medical-screening]], [[people/dr-ahmad-irwandanu]] and [[credentials/trust-signals]].
 
 ## Hike Details
 
