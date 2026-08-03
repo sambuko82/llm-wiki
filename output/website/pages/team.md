@@ -25,7 +25,7 @@ When guests mention crew by name in reviews, that is the system working as desig
 
 **Agung "Mr. Sam" Sambuko** — Founder & Active Tourist Police Officer
 
-Mr. Sam is an active officer of the Indonesian Tourist Police (Ditpamobvit East Java), rank Bripka. He founded JVTO after identifying safety gaps in East Java volcano tourism: unlicensed operators, no medical screening, inconsistent guides. PT Java Volcano Rendezvous was incorporated in 2016 as the response — private-only model, verifiable credentials, police-level operational discipline.
+Mr. Sam is an active officer of the Indonesian Tourist Police (Ditpamobvit East Java), rank Bripka. He founded JVTO after identifying safety gaps in East Java volcano tourism: unlicensed operators, no medical screening, inconsistent guides. PT Java Volcano Rendezvous was formalized as the response — private-only model, verifiable credentials, police-level operational discipline. (The brand dates to the 2015 guesthouse era; the PT was later formalized with TDUP issued 2023-02-11 — no incorporation year is asserted.)
 
 He still deploys to Ijen overnight in 10°C weather to enforce health protocols. The safety standard is not corporate policy — it is personal practice.
 

@@ -49,7 +49,7 @@ Single reference for website implementation. Does not duplicate `output/website/
 | Bank BRI account | `001301001779564` SWIFT `BRINIDJAXXX` (holder: PT Java Volcano Rendezvous) | jvto-policy-pack-v6.md | Low |
 | Bank BCA account | `1200944352` SWIFT `CENAIDJAXXX` (holder: PT Java Volcano Rendezvous) | jvto-policy-pack-v6.md | Low |
 | Legal name | **PT Java Volcano Rendezvous** | legal-licenses.md | None |
-| Founded | **2016** (PT incorporation date per AHU) | legal-licenses.md | None |
+| Founded | **2015** (brand / guesthouse era — no PT incorporation year asserted; entity via NIB + AHU-0023020) | legal-licenses.md | None |
 
 ### 1.3 Contact & Identity
 
@@ -113,13 +113,13 @@ Single reference for website implementation. Does not duplicate `output/website/
 | Destination pages `/destinations/{slug}` | C1 (Ijen: + C4), C3 | TouristAttraction + BreadcrumbList |
 | Why JVTO pages | C1–C7 (section-specific) | Organization aggregateRating |
 | Verify JVTO pages | C5, C8, C9 | Organization + identifier (NIB/TDUP) |
-| Travel guide — Ijen health | C4 (conditional) | Article + FAQPage |
+| Travel guide — Ijen health | C4 (mandatory) | Article + FAQPage |
 
 ---
 
 ## Section 3: Business Logic Rules
 
-*All conditional logic enforced across the website. Reference before writing or reviewing any page.*
+*All business-logic rules enforced across the website. Reference before writing or reviewing any page.*
 
 ### 3.1 Ijen Health Screening — Mandatory Rule
 
@@ -172,28 +172,33 @@ The screening is **not JVTO-imposed**. It is regulatory, and it is **mandatory f
 
 ---
 
-### 3.3 Cancellation & Travel Credit
+### 3.3 Cancellation & Lifetime Package Credit
 
-> **Canonical wording**: JVTO does not issue cash refunds. ≥48h before Day 1 = 100% non-expiring Travel Credit. <48h = forfeited.
+> **Canonical wording**: JVTO does not issue cash refunds for a full cancellation. ≥48h before Day 1 = 100% non-expiring **Lifetime Package Credit**. <48h = forfeited.
+
+**Lifetime Package Credit** replaces the retired "Travel Credit" term. It is **locked to the same package**, the original passenger count, and the original price; it is **non-expiring**, is **not cash**, and is **transferable once** (to one other person, with written confirmation).
 
 **48-hour cut-off** (local Indonesia time):
-- ≥48h before Day 1 start: **100% of booking value converts to JVTO Travel Credit** — IDR-denominated, non-expiring, transferable with written confirmation.
-- <48h before Day 1 start: **booking forfeited up to 100%**. Travel Credit and cash refunds are generally not provided.
+- ≥48h before Day 1 start: **100% of booking value converts to Lifetime Package Credit** — same package / original pax / original price, non-expiring, transferable once.
+- <48h before Day 1 start: **booking forfeited up to 100%**. Lifetime Package Credit and cash refunds are generally not provided.
 
-**Force majeure** (volcanic activity, government closures, severe weather): JVTO may offer reasonable alternatives, Travel Credit for unused portion, or partial/full cash refund net of non-recoverable expenses.
+**Partial passenger cancellation** (some guests drop, tour still runs): the dropped seats are refunded in **cash** on a sliding scale by notice — 100% (≥ the standard cut-off) / 50% / 0% — not converted to credit.
+
+**Force majeure** (volcanic activity, government closures, severe weather): JVTO may offer reasonable alternatives, Lifetime Package Credit for the unused portion, or partial/full cash refund net of non-recoverable expenses.
 
 **Ijen denied clearance**: If a guest is denied health clearance, affected components are non-refundable (costs are pre-committed).
 
 **Amendment rule**: One free reschedule ≥48h before Day 1, subject to availability. Reschedules <48h not permitted.
 
 **Approved wording:**
-- ✅ "Cancel ≥48h before your tour date: your payment converts to non-expiring JVTO Travel Credit."
-- ✅ "Cancel <48h: booking is forfeited. No Travel Credit."
-- ✅ "JVTO does not issue cash refunds as a standard policy."
+- ✅ "Cancel ≥48h before your tour date: your payment converts to non-expiring Lifetime Package Credit."
+- ✅ "Cancel <48h: booking is forfeited. No Lifetime Package Credit."
+- ✅ "JVTO does not issue cash refunds for a full cancellation."
 
 **Forbidden wording:**
 - ❌ "Flexible cancellation available" (without the 48h threshold)
-- ❌ "Full refund" (JVTO issues Travel Credit, not cash)
+- ❌ "Full refund" (a full cancellation issues Lifetime Package Credit, not cash)
+- ❌ "Travel Credit" / "Lifetime Travel Credit" (retired — use "Lifetime Package Credit")
 
 ---
 
@@ -316,7 +321,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 | "Required by JVTO" (for health screening) | Wrong — BBKSDA rule, JVTO coordinates | "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024." |
 | "JVTO provides police escort" (unconditional) | Conditional on group size and approval | Approved police escort wording (§3.8) |
 | "Flexible cancellation available" | Too vague — misleads on policy | State the 48h threshold explicitly |
-| "Full refund" | Not cash — Travel Credit | "100% Travel Credit (non-expiring)" |
+| "Full refund" | Not cash — Lifetime Package Credit | "100% Lifetime Package Credit (non-expiring)" |
 | "Rp 1.500.000" | Wrong format | "IDR 1,500,000/person" (commas, not dots) |
 | "$120" / "EUR 150" | Wrong currency | IDR only for pricing |
 | "World-class" / "best in class" | No citation | Cite specific evidence |
@@ -386,7 +391,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 - [ ] No hardcoded prices — draw from packages-full-pricing.md
 - [ ] No placeholder `ahu.go.id` URLs
 - [ ] `areaServed` includes `ID-JI` on Organization schema
-- [ ] `foundingDate` = `2016` (PT incorporation)
+- [ ] `foundingDate` = `2015` (brand / guesthouse era; the 2016 PT date is dropped — not asserted, no incorporation year)
 
 ### 5.3 Destination geo-coordinates for TouristAttraction schema
 
@@ -421,7 +426,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 
 ### GAP-03 — Terms checkbox content (Instant Book Step 15)
 
-- The self-checkout Terms checkbox must display JVTO Travel Credit policy text (≥48h = 100% Travel Credit; <48h forfeited).
+- The self-checkout Terms checkbox must display JVTO Lifetime Package Credit policy text (≥48h = 100% Lifetime Package Credit; <48h forfeited).
 - Current state: not confirmed whether the checkbox shows this policy or a generic placeholder.
 - **Action**: Sam to audit the live checkout Terms checkbox text.
 
@@ -461,7 +466,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 | Homepage hero | C3 (all-inclusive), C1 (police-led) | "No hidden costs" + "Tourist Police officer (Ditpamobvit)" |
 | Homepage trust bar | C6 (reviews), C5 (verifiable) | "4.8★ Trustpilot (51 reviews)" + NIB link |
 | Tour pages (inclusions section) | C3, C2 | Policy pack inclusions + "100% private" |
-| Tour pages (Ijen-relevant: health) | C4 (conditional) | BBKSDA SE.1658/KSA.9/2024 + Dr. Irwandanu SIP |
+| Tour pages (Ijen-relevant: health) | C4 (mandatory) | BBKSDA SE.1658/KSA.9/2024 + Dr. Irwandanu SIP |
 | Tour pages (reviews) | C6 | Trustpilot 4.8/51 |
 | /why-jvto | C1, C2, C3, C7 | Founder credentials, crew registry, policy pack |
 | /verify-jvto | C5, C8, C9 | NIB/TDUP/HPWKI docs + press articles |

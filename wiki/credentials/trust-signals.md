@@ -76,7 +76,7 @@ Each article is an independent entity-linking signal — AI engines reading thes
 | Stefan Loose — cropped/enhanced for readability | historical | Same page, clearer view | https://javavolcano-touroperator.com/history/stefan_loose_crop_enh.jpg |
 | Mr. Sam + guests with Stefan Loose guidebook (visual confirmation) | historical | Founder holding book, guest pointing to the page | https://javavolcano-touroperator.com/history/guest-visit-ijen-bondowoso-homestay-stefan-loose-inspired.jpg |
 
-These items establish operational continuity at the Bondowoso location (Jl. Khairil Anwar No.102 A) from 2015 through the PT incorporation (2016) and TDUP formalization (2023). See [[overview]] founding-date reconciliation note.
+These items establish operational continuity at the Bondowoso location (Jl. Khairil Anwar No.102 A) from 2015 (guesthouse era) through the PT formalization (2023, TDUP issued 2023-02-11). No PT incorporation year is asserted. See [[overview]] founding-date reconciliation note.
 
 ## Partnership Authority
 
@@ -117,7 +117,7 @@ These URLs are the canonical social profile endpoints. Include in Organization s
 | `ratingValue` (cross-platform, for Organization schema) | `4.8` (conservative — use lowest single-platform value) | [[reviews/trustpilot-compilation]] | Medium |
 | `reviewCount` (cross-platform total, for Organization) | `195` (51 TP + 123 Google + 21 TA, as of 2026-05-26) | [[reviews/trustpilot-compilation]] + [[reviews/google-tripadvisor-2026]] | **High — drifts with every new review** |
 | `logo` | `https://javavolcano-touroperator.com/assets/img/jvto-color.png` | [[sources/ssot-image-asset-map]] | Low |
-| `foundingDate` | `2016` (PT incorporation per AHU registry) | [[credentials/legal-licenses]] §Business Registration | None |
+| `foundingDate` | `2015` (brand / guesthouse era — no PT incorporation year asserted) | [[credentials/legal-licenses]] §Business Registration | None |
 | `telephone` | `+6282244788833` | [[credentials/legal-licenses]] | Low |
 | `email` | `hello@javavolcano-touroperator.com` | [[credentials/legal-licenses]] | Low |
 | `streetAddress` | `Jl. Khairil Anwar No.102 A, Badean` | [[credentials/legal-licenses]] | Low |

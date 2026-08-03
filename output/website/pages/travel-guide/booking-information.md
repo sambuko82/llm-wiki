@@ -7,7 +7,7 @@ sources: [jvto-policy-pack-v6, jvto-travel-guide-en, content/faq-master, content
 voice: Style B
 ---
 
-# Booking Information — Payments, Changes & Travel Credit
+# Booking Information — Payments, Changes & Lifetime Package Credit
 
 Everything you need to know to confirm, pay, and manage a JVTO booking. The full legal text is at [javavolcano-touroperator.com/policy/booking-payment-cancellation](https://javavolcano-touroperator.com/policy/booking-payment-cancellation). What follows is the practical summary.
 
@@ -53,7 +53,7 @@ JVTO will never ask for full card numbers, CVV codes, or banking credentials via
 
 ## FOC Group Discount Scheme
 
-JVTO direct bookings (website and WhatsApp only) receive FOC (Free of Charge) incentives based on group size:
+JVTO direct bookings (made on the official website only — WhatsApp and email are support channels, never a booking channel) receive FOC (Free of Charge) incentives based on group size:
 
 | Paying guests | FOC seats | Additional discount |
 |---|---|---|
@@ -106,10 +106,10 @@ Significant route changes that alter the primary destination sequence are not av
 
 ---
 
-## Cancellation and Travel Credit
+## Cancellation and Lifetime Package Credit
 
 For guest-initiated cancellations:
-- **≥ 48 hours before Day 1**: 100% converts to Lifetime Travel Credit — non-expiring, transferable with written authorisation.
-- **< 48 hours before Day 1**: booking forfeited up to 100%; no Travel Credit is issued.
+- **≥ 48 hours before Day 1**: 100% converts to Lifetime Package Credit — locked to the same package (original pax and price), non-expiring, not cash, transferable once with written authorisation.
+- **< 48 hours before Day 1**: booking forfeited up to 100%; no Lifetime Package Credit is issued.
 
-Cash refunds are not available for guest-initiated cancellations. For closures caused by volcanic activity, government restrictions, or force majeure, JVTO may offer Travel Credit, alternatives, or partial cash refunds — assessed per situation.
+Cash refunds are not available for a full guest-initiated cancellation (the value is preserved as Lifetime Package Credit). For a partial passenger cancellation where the tour still runs, the dropped seats are refunded in cash on a sliding scale by notice (100% / 50% / 0%). For closures caused by volcanic activity, government restrictions, or force majeure, JVTO may offer Lifetime Package Credit, alternatives, or partial cash refunds — assessed per situation.

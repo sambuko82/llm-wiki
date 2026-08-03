@@ -51,7 +51,7 @@ Indonesia
 
 [View on Google Maps →](https://www.google.com/maps?cid=1266403973589689021)
 
-Walk-ins are not required — all bookings are handled remotely. The Bondowoso office has been at this address since operations began in 2016 and through TDUP formalization in 2023.
+Walk-ins are not required — all bookings are made on the official website. The Bondowoso office has been at this address since the guesthouse era (2015) and through TDUP formalization in 2023.
 
 ---
 

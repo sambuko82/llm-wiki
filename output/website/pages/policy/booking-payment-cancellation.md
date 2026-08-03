@@ -201,7 +201,7 @@ Failure to meet these responsibilities may limit JVTO's ability to deliver servi
 
 ## 12. Group Incentives (FOC) — JVTO Website Only
 
-JVTO offers FOC (Free of Charge) incentives for direct bookings (website and WhatsApp only). Not applicable to GetYourGuide, Booking.com, or other third-party platforms.
+JVTO offers FOC (Free of Charge) incentives for direct bookings (made on the official website only — WhatsApp and email are support channels, never a booking channel). Not applicable to GetYourGuide, Booking.com, or other third-party platforms.
 
 | Paying pax | FOC seats | Additional benefit |
 |------------|-----------|-------------------|

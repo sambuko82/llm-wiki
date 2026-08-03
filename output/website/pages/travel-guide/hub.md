@@ -37,4 +37,4 @@ Dry season versus wet season, per-destination month-by-month guidance, and booki
 What a traffic police escort is, which group sizes qualify, how to request it, and what it does — and doesn't — include.
 
 ### [Ijen Health Screening](/travel-guide/ijen-health-screening)
-The BBKSDA access rules that can require a recent local health certificate, the clinic process, verification of Dr. Irwandanu's credentials, and what happens if you are not cleared to hike.
+The mandatory Kawah Ijen health certificate (required for every guest before crater entry, per BBKSDA SE.1658/KSA.9/2024), the clinic process, verification of Dr. Irwandanu's credentials, and what happens if you are not cleared to hike.

@@ -119,7 +119,7 @@ LLM agents generate sub-queries autonomously. JVTO must pre-answer:
 ### Organization JSON-LD fields required
 
 - `"@type": ["TravelAgency", "LocalBusiness"]`
-- `"foundingDate": "2016-01-01"`
+- `"foundingDate": "2016-01-01"` — **superseded 2026-08-03: use `"2015"` (brand / guesthouse era); 2016-01-01 dropped, not asserted pending a verifiable AHU document**
 - `"identifier": [{"@type": "PropertyValue", "name": "NIB", "value": "1102230032918"}]`
 - `"telephone": "+6282244788833"`
 - `"geo": {"@type": "GeoCoordinates", "latitude": ..., "longitude": ...}` (Bondowoso coordinates)

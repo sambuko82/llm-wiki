@@ -80,7 +80,7 @@ Rendered as a summary table.
 | Entrance fees and permits | Static (Policy) | All confirmed itinerary sites |
 | Bromo 4WD Jeep | Static (Policy) | Included on Bromo routes; max ±4 guests per jeep |
 | Gas mask and trekking poles | Static (Policy) | Provided by JVTO for Ijen crater hike |
-| Health screening coordination | Static (Policy) | "When Ijen access rules require it" — conditional language required |
+| Health screening coordination | Static (Policy) | "Health certificate mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024); JVTO coordinates the mandatory clinic workflow" |
 | Daily mineral water | Static (Policy) | In vehicle for all land sectors |
 | JVTO travel T-shirt | Static (Policy) | 1 per participant |
 | Dedicated crew | Static (Policy) | Driver-guide (1–3 pax) or driver + escort guide (4–11 pax) |
@@ -127,7 +127,7 @@ Rendered as a summary table.
 
 | Label | Target | Notes |
 |---|---|---|
-| Book This Tour | WhatsApp / booking flow | Primary CTA |
+| Book This Tour | Website booking flow (Instant Book) | Primary CTA — booking is website-only; WhatsApp/email are support channels |
 | Verify JVTO | /trust | Secondary CTA |
 | Browse All Tours | /tours | Tertiary CTA |
 

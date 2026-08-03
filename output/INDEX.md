@@ -159,7 +159,7 @@
 | `website/pages/why-jvto/reviews.md` | `/why-jvto/reviews` | 2026-05-25 | reviewed |
 | `website/pages/why-jvto/the-jvto-difference.md` | `/why-jvto/the-jvto-difference` | 2026-05-25 | reviewed |
 | `website/pages/why-jvto/2026-05-27-all-inclusive-narrative-page.md` | `/why-jvto/all-inclusive` | 2026-05-27 | draft |
-| `website/pages/why-jvto/2026-05-27-lifetime-travel-credit-page.md` | `/why-jvto/lifetime-travel-credit` | 2026-05-27 | draft |
+| `website/pages/why-jvto/2026-05-27-lifetime-package-credit-page.md` | `/why-jvto/lifetime-package-credit` (301 from `/why-jvto/lifetime-travel-credit`) | 2026-08-03 | draft |
 
 ---
 

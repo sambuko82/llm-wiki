@@ -9,7 +9,7 @@ profile: schema (Organization + TravelAgency)
 | Claim | Value used | SSOT source | Last verified | Drift risk |
 |---|---|---|---|---|
 | `logo` | `https://javavolcano-touroperator.com/assets/img/jvto-color.png` | trust-signals.md (ssot-image-asset-map) | 2026-05-18 | Low |
-| `foundingDate` | `2016` (PT incorporation, AHU registry) | legal-licenses.md §Business Registration | — | None |
+| `foundingDate` | `2015` (brand / guesthouse era — no PT incorporation year asserted) | legal-licenses.md §Business Registration | — | None |
 | `ratingValue` (Organization) | `4.8` | trust-signals.md:114 §Schema Canonical Values | 2026-05-18 | Medium |
 | `reviewCount` (cross-platform) | `195` (51 TP + 123 Google + 21 TA) | trust-signals.md:115 §Schema Canonical Values | 2026-05-26 (API) | **High** |
 | `telephone` | `+6282244788833` | trust-signals.md:117 | — | Low |
@@ -29,6 +29,6 @@ profile: schema (Organization + TravelAgency)
 
 ## Omissions (not invented)
 
-- `foundingDate` — resolved 2026-05-18: `2016` = PT incorporation (AHU). `2015` = guesthouse era. `2023` = TDUP license. Schema uses 2016 (legal entity founding).
+- `foundingDate` — re-adjudicated 2026-08-03: schema uses `2015` (brand / guesthouse era), matching jvto-web. The former `2016-01-01` PT incorporation date is **dropped / not asserted** — it has no authoritative AHU document (only a generic registry search URL); the legal entity is evidenced by NIB 1102230032918 + AHU-0023020, with TDUP issued 2023-02-11.
 - `priceRange` — added 2026-05-18: `IDR 1,000,000` (bromo-1d1n 11+ pax) to `IDR 6,050,000` (ijen-papuma-tumpak-sewu-bromo-malang-6d5n 2 pax). Sourced from packages-full-pricing.md §Canonical.
 - Klook / Booking.com `sameAs` entries — marked ⚠️ Unverified in trust-signals.md. Excluded.

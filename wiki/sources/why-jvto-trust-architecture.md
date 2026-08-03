@@ -83,7 +83,7 @@ pages_updated: [wiki/index, wiki/seo/why-jvto-architecture]
 
 ### Entity continuity bridge
 The narrative MUST explicitly link:
-- "Ijen Bondowoso Homestay" (2015, pre-PT entity) → "PT Java Volcano Rendezvous / JVTO" (2016+)
+- "Ijen Bondowoso Homestay" (2015, pre-PT entity) → "PT Java Volcano Rendezvous / JVTO" (2016+) — **2016 superseded 2026-08-03: no PT incorporation year is asserted; bridge the eras as 2015 guesthouse → 2023 PT formalization (TDUP 2023-02-11)**
 - The physical address Jl. Khairil Anwar 102 A is the forensic "Golden Thread"
 - Schema: use `sameAs` or `foundingDate` + historical `name` in Organization schema
 - Why this matters: Booking.com award and Stefan Loose citation are under the old entity name. Without the bridge, the authority doesn't transfer.

@@ -9,7 +9,7 @@ funnel_stage: top-of-funnel / awareness
 business_goal: ATTRACT (organic SEO + ads support) → REASSURE (proof-led explanation) → CONVERT (soft CTA to licensed packages)
 voice_check:
   - no_forbidden_phrases: true
-  - conditional_health_screening: true
+  - mandatory_health_screening: true
   - founder_eav_framing: "Active Tourist Police officer" used
   - idr_only: true
 last_updated: 2026-05-27
@@ -38,7 +38,7 @@ A licensed operator's guides are trained for this. Membership in HPWKI — the A
 
 An unlicensed driver who picks you up at your hotel has none of that. He may be a kind person. He may have driven the route a hundred times. But when conditions change at the rim and a decision has to be made about whether to descend into the crater or turn back, you want that decision made by someone whose training is in safety protocol, not in repeat customers.
 
-The same logic applies to health screening. When Mount Ijen access rules require it under BBKSDA SE.1658/KSA.9/2024, a licensed operator coordinates the screening workflow with a licensed physician (in our case, Dr. Ahmad Irwandanu, whose practice license is verifiable through Kemenkes SatuSehat). Unlicensed operators bypass the screening. Some of the published Ijen incident records — fatalities included — involve travelers who reached the crater rim with pre-existing cardiovascular or respiratory conditions they had never declared.
+The same logic applies to health screening. A health certificate is mandatory for every guest before Kawah Ijen crater entry, with BBKSDA SE.1658/KSA.9/2024 as the supporting authority. A licensed operator coordinates that mandatory screening workflow with a licensed physician (in our case, Dr. Ahmad Irwandanu, whose practice license is verifiable through Kemenkes SatuSehat) and includes it in the price. Unlicensed operators bypass the screening. Some of the published Ijen incident records — fatalities included — involve travelers who reached the crater rim with pre-existing cardiovascular or respiratory conditions they had never declared.
 
 ### 2. Legal risk
 
@@ -54,7 +54,7 @@ Unlicensed operators often quote a low headline price and add costs on the road:
 
 A licensed operator publishes inclusions and exclusions in writing. JVTO, for example, publishes a clear policy pack covering booking, payment, and cancellation rules. The price you see for a 3-day Ijen-Bromo package at IDR 3,570,000 per person for 2 pax includes all entrance fees, accommodation with breakfast, private transport, dedicated guide and driver, gas masks on Ijen routes, the Mount Bromo 4WD jeep, mineral water, and a complimentary travel T-shirt. The price covers what the document says. The document is enforceable.
 
-Cancellation policy is the same story. Licensed operators publish refund and credit rules; ours is a 100% Lifetime Travel Credit (no expiry, transferable) for cancellations made at least 48 hours before Day 1. Unlicensed operators publish nothing, and recover deposits at their discretion.
+Cancellation policy is the same story. Licensed operators publish refund and credit rules; ours is a 100% Lifetime Package Credit (no expiry, locked to the same package, transferable once) for cancellations made at least 48 hours before Day 1. Unlicensed operators publish nothing, and recover deposits at their discretion.
 
 ### 4. Regulatory and cultural risk
 
@@ -74,7 +74,7 @@ Before booking any East Java volcano tour operator — including JVTO — ask fo
 
 3. **HPWKI membership** (or equivalent for non-Ijen areas). Ask which guide association the operator works through. For Ijen, the canonical association is HPWKI, registered AHU-0001072.AH.01.07.TAHUN 2024. AHU verification is publicly available.
 
-4. **Named licensed physician for Ijen health screening**. If the operator's Ijen route involves the BBKSDA-coordinated health-screening workflow, ask for the physician's name and STR number. Indonesian physician licenses are verifiable through the Kemenkes SatuSehat SDMK registry.
+4. **Named licensed physician for Ijen health screening**. For an Ijen route the BBKSDA-coordinated health screening is mandatory for every guest before crater entry — ask for the physician's name and STR number. Indonesian physician licenses are verifiable through the Kemenkes SatuSehat SDMK registry.
 
 5. **Written inclusions, exclusions, and cancellation policy**. If the operator cannot send a written policy pack, the operator does not have one.
 
@@ -89,7 +89,7 @@ We do not market on price. East Java has plenty of operators who will be cheaper
 - PT Java Volcano Rendezvous is a registered Indonesian limited company (NIB 1102230032918, TDUP issued 2023-02-11) with a physical office at Jl. Khairil Anwar No.102 A, Bondowoso. The address is the same address where the predecessor Ijen Bondowoso Homestay operated from 2015, when it received a Booking.com Guest Review Award (9.4/10).
 - The founder, Bripka Agung Sambuko, is an active officer of the Indonesian Tourist Police (Ditpamobvit, East Java). Independent press coverage of his tourist-police duties has been published by Detik.com (2021), Radar Jember (2021, twice), and BBKSDA Jawa Timur (2024). The police credentials are not promotional claims; the SPRIN documents are SHA-256 anchored on our verification page.
 - Our 14-member crew (7 guides + 7 drivers) are KTA-credentialed (2024 issuance), with HPWKI-trained Ijen specialists among them. Crew members are named across 195 independent reviews on Google (123, 4.9/5), Trustpilot (51, 4.8/5), and TripAdvisor (21, 4.95/5).
-- Ijen-route packages include the BBKSDA-coordinated health-screening workflow where access rules require it, supervised by Dr. Ahmad Irwandanu (STR verifiable through Kemenkes).
+- Ijen-route packages include the mandatory BBKSDA-coordinated health screening for every guest before crater entry, supervised by Dr. Ahmad Irwandanu (STR verifiable through Kemenkes).
 - Stefan Loose Reiseführer Indonesien: mit Reiseatlas (ISBN-13 9783770167654, ISBN-10 3770167651) lists the founder on page 287 — an independent editorial reference, not a paid placement or current endorsement.
 
 You can verify all of these claims at our [Verify JVTO page](/verify-jvto). Every credential links to a public registry. The verification system is designed so a skeptical traveler can audit the entire trust chain in about ten minutes.

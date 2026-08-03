@@ -35,7 +35,7 @@ Every visitor entering Kawah Ijen must satisfy these requirements:
 | Requirement | Detail | Cost | Included by JVTO? |
 |---|---|---|---|
 | **Park entrance ticket** | Required for all visitors — purchased at Paltuding gate | IDR 75,000/person (foreign tourist) | Yes |
-| **Health certificate (surat sehat)** | Required when BBKSDA SE.1658/KSA.9/2024 thresholds apply. QR-verified at the gate. | IDR 35,000/person (medical checkup) | Yes — coordinated by JVTO |
+| **Health certificate (surat sehat)** | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). QR-verified at the gate. | IDR 35,000/person (medical checkup) | Yes — coordinated by JVTO |
 | **Local guide** | Required by park management for crater zone access | IDR 250,000/unit | Yes |
 | **Gas mask** | Required for crater descent and sulfur area | IDR 55,000/person | Yes |
 | **Ijen certificate** (optional) | Completion certificate available at Paltuding | IDR 35,000/person | Yes |
@@ -102,7 +102,7 @@ What this means for guests:
 ## FAQ
 
 **Q: Is the Ijen health screening mandatory?**
-Ijen crater access can require a recent local health certificate when BBKSDA SE.1658/KSA.9/2024 thresholds apply. This is a regulatory requirement set by BBKSDA — not a JVTO policy. When screening is required, JVTO coordinates the entire workflow.
+A recent local health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024. This is a regulatory requirement set by BBKSDA — not a JVTO policy. JVTO coordinates the entire screening workflow for every guest on Ijen routes and includes it in the price.
 
 **Q: Can I bring my own gas mask to Ijen?**
 You can, but JVTO provides gas masks as a standard inclusion on all Ijen packages (IDR 55,000/person value, included in your package price). JVTO-provided masks are industrial-grade and suited to the SO₂ and HCl environment at the crater.

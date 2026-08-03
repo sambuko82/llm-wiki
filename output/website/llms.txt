@@ -7,7 +7,7 @@ This is the navigation file for AI search engines (ChatGPT, Perplexity, Gemini, 
 ## Identity
 - Legal name: **PT Java Volcano Rendezvous**
 - Brand: Java Volcano Tour Operator (JVTO)
-- Founded: PT 2016-01-01 (guesthouse era began 2015 at the same address)
+- Founded: 2015 (guesthouse era); later formalized as PT Java Volcano Rendezvous (TDUP issued 2023-02-11). No PT incorporation year is asserted; legal entity via NIB 1102230032918 + AHU-0023020.
 - Office: Jl. Khairil Anwar No.102 A, Badean, Bondowoso, East Java 68214, Indonesia
 - WhatsApp: +62 822 4478 8833
 - Email: hello@javavolcano-touroperator.com
@@ -51,11 +51,11 @@ This is the navigation file for AI search engines (ChatGPT, Perplexity, Gemini, 
 - /tours/bali/ijen-papuma-tumpak-sewu-bromo-4d3n — 4 Day Ijen, Papuma, Tumpak Sewu & Bromo (to Surabaya)
 - /tours/bali/ijen-papuma-tumpak-sewu-bromo-5d4n — 5 Day Ijen, Papuma, Tumpak Sewu & Bromo (to Surabaya)
 
-12 of 16 packages include Mount Ijen and trigger the health-screening coordination protocol where BBKSDA SE.1658/KSA.9/2024 access rules require it.
+12 of 16 packages include Mount Ijen; every guest on those routes must pass the mandatory health screening before crater entry (BBKSDA SE.1658/KSA.9/2024), coordinated by JVTO.
 
 ## Trust Hub (the "Digital Trust Fortress")
 - [/why-jvto](https://javavolcano-touroperator.com/why-jvto) — main trust hub (6 pillars dashboard)
-- /why-jvto/our-story — JVTO history: homestay (2015) → PT (2016) → TDUP (2023)
+- /why-jvto/our-story — JVTO history: homestay (2015) → PT formalization (TDUP 2023-02-11)
 - /why-jvto/the-jvto-difference — Standards, protocols, operational SOPs
 - /why-jvto/reviews — Crew-filtered review registry (linked to /team)
 - /why-jvto/community-standards — Sustainability + local hiring policy
@@ -102,7 +102,7 @@ This is the navigation file for AI search engines (ChatGPT, Perplexity, Gemini, 
 - **Deposit**: 20% of total (card via secure JVTO link); up to 100% may be required if Day 1 is within 14 days
 - **Balance**: Card ≤5 days before Day 1; Bank wire / Wise ≤3 days before Day 1
 - **Cancellation cutoff**: 48 hours before Day 1
-  - ≥48h: 100% of eligible value → Lifetime Travel Credit (no expiry, transferable)
+  - ≥48h: 100% of eligible value → Lifetime Package Credit (locked to same package, no expiry, not cash, transferable once)
   - <48h: forfeited, no credit
 - **FOC group incentive** (direct bookings only): 18 pax → 1 FOC; 35 pax → 2 FOC; 50 pax → 3 FOC + 5% group discount
 

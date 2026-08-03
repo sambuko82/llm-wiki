@@ -27,9 +27,9 @@ Agung Sambuko — Mr. Sam — grew up in Bondowoso, the town closest to Kawah Ij
 
 He was already an active officer in the Indonesian National Police, assigned to Ditpamobvit — the directorate responsible for security at vital tourist objects including the Ijen Crater area. Managing the guesthouse meant he saw both sides of East Java volcano tourism: the visitor experience and the operational safety gaps.
 
-### 2016 — PT Java Volcano Rendezvous
+### PT Java Volcano Rendezvous
 
-PT Java Volcano Rendezvous was incorporated on 2016-01-01. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the 2016 incorporation or to address continuity.)
+The guesthouse operator grew into a licensed company, PT Java Volcano Rendezvous. No incorporation year is asserted — the legal entity is evidenced by NIB 1102230032918 and AHU-0023020 (company registry), verifiable through Indonesia's AHU and OSS systems. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the company registration or to address continuity.)
 
 ### 2023 — TDUP Formalization
 
@@ -53,8 +53,8 @@ These are third-party records documenting the operator's history from 2015 to to
 - **Stefan Loose Reiseführer Indonesien: mit Reiseatlas, p. 287** — ISBN-13 9783770167654 · ISBN-10 3770167651. "Agung" identified in connection with the Ijen Bondowoso Homestay and tour arrangements; independent German-language guidebook (historical reference). Page image: https://javavolcano-touroperator.com/history/stefan-loose-ijen-bondowoso-page.png · Mr. Sam holding the book with guests: https://javavolcano-touroperator.com/history/guest-visit-ijen-bondowoso-homestay-stefan-loose-inspired.jpg
 - **Detik.com 2021-03-14** — "Bripka Agung Sambuko" named in Tourist Police duties in the Bondowoso area. Independent news coverage.
 - **Radar Jember 2021-03-24** — Tourist Police formation for Ijen Geopark. "Bripka Agung Sambuko" named.
-- **PT Java Volcano Rendezvous incorporation** — 2016-01-01. NIB 1102230032918.
-- **TDUP formalization** — 2023. Verifiable at /verify-jvto/legal.
+- **PT Java Volcano Rendezvous registration** — NIB 1102230032918 · AHU-0023020 (no incorporation year asserted).
+- **TDUP formalization** — 2023 (TDUP issued 2023-02-11). Verifiable at /verify-jvto/legal.
 
 These third-party and official records support a historical continuity narrative linking Agung Sambuko, Ijen Bondowoso Homestay, Bondowoso address records, and the later PT Java Volcano Rendezvous registration.
 

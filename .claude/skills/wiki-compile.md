@@ -76,7 +76,7 @@ Run these Grep patterns (case-insensitive) against `output/_verify_temp.md`:
 |---|---|
 | `(?i)blue fire guaranteed` | Over-promise on natural phenomenon |
 | `(?i)100% blue fire` | Same |
-| `(?i)mandatory health screening` | Must have conditional qualifier |
+| `(?i)(access rules can require\|when access rules require\|thresholds apply)` | Conditional Ijen-screening framing is forbidden — screening is mandatory for every guest |
 | `(?i)JVTO provides police escort` | Must include conditional group-size context |
 | `(?i)safety.focused guide` | Use "Tourist Police officer" instead |
 | `(?i)world.class\|best in class\|unforgettable\|hidden gem\|amazing experience` | Forbidden superlatives |
@@ -110,13 +110,13 @@ Every factual claim in the output must trace to a wiki source. Scan for:
 
 Run Grep for `4\.8|4\.9|51 reviews|47 reviews` to find any rating/count claims, then confirm they match the wiki canonical.
 
-### 4E — Ijen-specific conditional check (only if output covers Kawah Ijen)
+### 4E — Ijen-specific mandatory-screening check (only if output covers Kawah Ijen)
 
 ```
 Grep: (?i)(health screening|medical screening|health certificate)
 ```
 
-Every match must be surrounded by conditional language: "when access rules require", "can require", "coordinates when". A bare "health screening is required" or "health screening is included" is a violation.
+Every match must use the mandatory wording — a health certificate is mandatory for every guest before Kawah Ijen crater entry, with BBKSDA SE.1658/KSA.9/2024 cited as supporting authority (not a conditional trigger). Threshold/conditional framing ("when access rules require", "can require", "thresholds apply") is a violation (adjudicated 2026-07-06).
 
 ---
 
@@ -131,7 +131,7 @@ VERIFICATION REPORT
 4B Price format:      [N violations / CLEAN]
 4C Placeholders:      [N violations / CLEAN]
 4D Citation check:    [N violations / CLEAN]
-4E Ijen conditional:  [N violations / CLEAN] (if applicable)
+4E Ijen mandatory:    [N violations / CLEAN] (if applicable)
 
 Violations found: [total]
 ```

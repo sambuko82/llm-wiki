@@ -29,7 +29,7 @@ If you are not yet an ISIC cardholder, cards are issued through national student
 
 ## How ISIC Verification Works at JVTO
 
-1. Share your ISIC card number when booking via WhatsApp.
+1. Enter your ISIC card number during website checkout when you book (booking is website-only; WhatsApp and email are support channels for any questions).
 2. JVTO runs an Alive Verify API check against the ISIC database.
 3. If the card returns valid, student pricing is confirmed for your booking.
 4. Card must be valid on the date of verification — not just on travel date.

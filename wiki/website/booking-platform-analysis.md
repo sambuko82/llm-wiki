@@ -14,7 +14,7 @@ stale_after_days: 60
 **Source**: R065 → [[sources/tango-workflow-jvto-website-booking]]
 **Price point captured**: IDR 3,350,000 (likely 2 pax, `ijen-bromo-madakaripura-3d2n`)
 
-**Key framing**: This is the **Instant Book / self-checkout** path on javavolcano-touroperator.com — parallel to, not replacing, the WhatsApp-assisted booking flow in [[products/packages-overview]] §booking-flow.
+**Key framing**: This is the **Instant Book / self-checkout** path on javavolcano-touroperator.com. Bookings are created, confirmed, modified, cancelled, and transferred **only on the official website**; WhatsApp and email are pre-booking inquiry / support channels, never a booking channel. The WhatsApp inquiry path in [[products/packages-overview]] §booking-flow helps guests with questions and custom arrangements, then hands them back to the website to complete the booking.
 
 ---
 
@@ -63,7 +63,7 @@ stale_after_days: 60
 | Step | Action | Wiki Parallel | Notes |
 |------|--------|---------------|-------|
 | 14 | Click "REVIEW & PAYMENT…" | Payment details entry | Card entry, billing address |
-| 15 | Check "I agree to Terms & Conditions and Cancellation Policy" | JVTO Travel Credit policy | **CRITICAL**: Terms text must display JVTO Travel Credit (100% credit ≥48h, forfeited <48h) — verify UI text matches [[website/faq-master]] Q17 |
+| 15 | Check "I agree to Terms & Conditions and Cancellation Policy" | JVTO Lifetime Package Credit policy | **CRITICAL**: Terms text must display JVTO Lifetime Package Credit (100% credit ≥48h, forfeited <48h) — verify UI text matches [[website/faq-master]] Q17 |
 | 16 | Click "PAY IDR 3.350.000" | Deposit charged (20% or full per close-dep rule) | Price anomaly: see §Critical Gaps |
 
 ---
@@ -85,13 +85,13 @@ stale_after_days: 60
 
 - **Package selection** (Steps 1–6) → dates, origin, group size confirmed before payment
 - **Payment** (Step 16) → deposit via secure JVTO checkout
-- **Terms acceptance** (Step 15) → JVTO policy checkbox (must show Travel Credit terms)
+- **Terms acceptance** (Step 15) → JVTO policy checkbox (must show Lifetime Package Credit terms)
 - **E-Voucher** (Step 18) → full trip details + pre-trip guide
 
 ### Critical Gaps ⚠
 
 1. **Terms Checkbox Content** (Step 15)
-   - **Required**: Display JVTO Travel Credit (Q17: 100% credit ≥48h notice, forfeited <48h)
+   - **Required**: Display JVTO Lifetime Package Credit (Q17: 100% credit ≥48h notice, forfeited <48h)
    - **Risk**: If boilerplate or outdated text shown, guest has wrong cancellation expectations
    - **Action**: UI audit — verify exact text of Terms & Cancellation Policy shown at Step 15
 
@@ -109,10 +109,10 @@ stale_after_days: 60
    - Self-checkout flow has no health screening step — presumably collected post-booking via WhatsApp
    - **Action**: Confirm health screening trigger: Is it a post-booking automated WA message? Is pre-screening data collected anywhere in this flow?
 
-5. **packages-overview §booking-flow Stale** (structural)
-   - Current page describes 6-step WA-assisted flow ("Inquiry via WhatsApp" as Step 1)
-   - Self-checkout / Instant Book path exists and is not documented
-   - **Action**: Add "Instant Book path" to [[products/packages-overview]] §booking-flow alongside WA-assisted path
+5. **packages-overview §booking-flow** (structural)
+   - Prior page described a WhatsApp-inquiry-led flow ("Inquiry via WhatsApp" as Step 1); booking is website-only, so WhatsApp is the pre-booking inquiry/support entry point, not a booking channel
+   - Self-checkout / Instant Book path exists and should be documented as the on-website booking path
+   - **Action**: Ensure [[products/packages-overview]] §booking-flow documents the Instant Book path alongside the WhatsApp inquiry/support path
 
 ---
 
@@ -120,7 +120,7 @@ stale_after_days: 60
 
 **For Sam** (Agung Sambuko):
 - [ ] Verify IDR 3,350,000 price — what pax tier/discount applies?
-- [ ] Confirm Terms & Conditions text at Step 15 shows JVTO Travel Credit policy
+- [ ] Confirm Terms & Conditions text at Step 15 shows JVTO Lifetime Package Credit policy
 - [ ] Audit JVTO website checkout upsells (Medewi transport + any others) vs authorised add-ons
 - [ ] Confirm health screening data collection method for Instant Book Ijen routes
 - [ ] Test full e2e flow (Instant Book → e-voucher → WhatsApp handoff → pick-up confirmation)
@@ -130,4 +130,4 @@ stale_after_days: 60
 
 ### Trust Anchors
 
--> [[website/faq-master]] (Q15: booking flow, Q16: payments, Q17: Travel Credit/cancellation) | -> [[products/packages-overview]] (booking-flow, payment-rules, inclusions) | -> [[destinations/kawah-ijen]] (health-screening requirement) | -> [[people/dr-ahmad-irwandanu]] (screening protocol) | -> [[sources/tango-workflow-jvto-website-booking]] (source PDF, R065)
+-> [[website/faq-master]] (Q15: booking flow, Q16: payments, Q17: Lifetime Package Credit/cancellation) | -> [[products/packages-overview]] (booking-flow, payment-rules, inclusions) | -> [[destinations/kawah-ijen]] (health-screening requirement) | -> [[people/dr-ahmad-irwandanu]] (screening protocol) | -> [[sources/tango-workflow-jvto-website-booking]] (source PDF, R065)

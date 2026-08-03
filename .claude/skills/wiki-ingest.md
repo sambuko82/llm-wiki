@@ -154,7 +154,7 @@ Grep every file written or edited this session for forbidden phrases:
 |---|---|
 | `(?i)blue fire guaranteed` | Natural phenomenon — conditional framing only |
 | `(?i)100% blue fire` | Same |
-| `(?i)mandatory health screening` | Must include conditional qualifier |
+| `(?i)(access rules can require\|when access rules require\|thresholds apply)` | Conditional Ijen-screening framing forbidden — screening is mandatory for every guest (BBKSDA cited as supporting authority) |
 | `(?i)JVTO provides police escort` | Must include group-size/formal-request context |
 
 **Tool**: `Grep` with `output_mode: content`, case-insensitive, across each edited file path.

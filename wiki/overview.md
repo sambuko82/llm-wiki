@@ -14,13 +14,13 @@ stale_after_days: 60
 - **Legal name**: PT Java Volcano Rendezvous
 - **Brand name**: Java Volcano Tour Operator (JVTO)
 - **Entity type**: Perseroan Terbatas (PT) — Indonesian Limited Company
-- **Founding date (PT)**: 2016-01-01 (per [[sources/ssot-v6]] §1_1)
+- **Founding (brand)**: 2015 — guesthouse era (Booking.com Ijen Bondowoso Homestay award). PT formalization 2023 (TDUP issued 2023-02-11). **No PT incorporation year is asserted** — the previously-cited 2016-01-01 date has no authoritative AHU incorporation document (only a generic registry search URL), so it is dropped. The legal entity is evidenced by NIB 1102230032918 + AHU-0023020, no year.
 - **NIB / TDUP**: 1102230032918 (TDUP issued 2023-02-11)
 - **KBLI codes**: 79121 (Travel Agency), 79911 (Tour Operator), 62019, 79120, 79921
 - **AHU registry**: https://ahu.go.id/pencarian/perseroan
 - **Schema.org type**: TravelAgency
 
-> Contradiction with project CLAUDE.md: CLAUDE.md states "Founded 2015 (guesthouse era), PT formal 2023." SSOT §1_1 records `founding_date: 2016-01-01`. The 2015 date is documented in [[credentials/trust-signals]] as the Booking.com Ijen Bondowoso Homestay award; PT Java Volcano Rendezvous as the legal entity dates to 2016 per SSOT, with TDUP issued 2023-02-11. Recommended framing distinguishes three eras: **guesthouse (2015–)**, **JVTO operational launch (2016)**, **TDUP formalization (2023)**.
+> Founding-date framing (owner-adjudicated 2026-08-03): the timeline has **two eras** — **guesthouse (2015–)**, anchored by the Booking.com Ijen Bondowoso Homestay award (documented in [[credentials/trust-signals]]), and **PT formalization (2023)**, with TDUP issued 2023-02-11. **No PT incorporation year is asserted**: the previously-cited 2016-01-01 date has no authoritative AHU incorporation document (only a generic ahu.go.id registry search URL), so it is dropped. The legal entity is evidenced by NIB 1102230032918 + AHU-0023020 (no year). Schema `foundingDate` = `2015` (brand era), matching jvto-web.
 
 ## Address & Contact
 
@@ -74,7 +74,7 @@ See [[people/agung-sambuko]] for the full evidence chain. Full police integratio
 
 | Destination | Elevation / Height | Region | Ijen-relevant |
 |---|---|---|---|
-| [[destinations/kawah-ijen]] | 2,386 m | Banyuwangi / Bondowoso | yes (health-screening coordination when BBKSDA rules apply) |
+| [[destinations/kawah-ijen]] | 2,386 m | Banyuwangi / Bondowoso | yes (mandatory health screening for every guest before crater entry) |
 | [[destinations/mount-bromo]] | 2,329 m | Probolinggo (Tengger caldera) | no |
 | [[destinations/tumpak-sewu]] | ~120 m (waterfall) | Lumajang | no |
 | [[destinations/madakaripura]] | tallest in Java; height under reconciliation | Probolinggo | no |
@@ -86,7 +86,7 @@ See [[people/agung-sambuko]] for the full evidence chain. Full police integratio
 - Surabaya 12: 11 standard + 1 specialty (`taman-safari-prigen-bromo-madakaripura-3d2n`). Confirmed by [[sources/sitemap-2026-05]] (resolved 2026-05-12).
 - Durations: 1D1N → 6D5N
 - All packages: private vehicle, dedicated guide & driver, full inclusions per [[products/packages-overview]]
-- 12 packages include Ijen and therefore require health-screening coordination per [[credentials/medical-screening]] (protocol, doctor, facilities) when BBKSDA SE.1658/KSA.9/2024 thresholds apply
+- 12 packages include Ijen; every guest must pass a mandatory health screening before crater entry per [[credentials/medical-screening]] (protocol, doctor, facilities), with BBKSDA SE.1658/KSA.9/2024 cited as the supporting authority
 
 See [[products/packages-overview]] for full list.
 
@@ -106,23 +106,23 @@ Cross-platform sameAs URLs: Trustpilot, Tripadvisor, Google Maps CID, GetYourGui
 
 ## Voice Invariants — Critical
 
-Forbidden phrases (per [[sources/ssot-v6]] §2_4):
+Forbidden phrases:
 
 - ❌ "Blue Fire guaranteed"
 - ❌ "100% Blue Fire visible"
-- ❌ "mandatory health screening" (without conditional qualifier)
 - ❌ "JVTO provides police escort" (without conditional context)
+- ❌ conditional Ijen-screening framing ("can require", "when access rules require", "thresholds apply", "when required") — screening is mandatory for every guest
 
 Approved language for Ijen content:
 
-- ✅ "Ijen access rules can require a recent local health certificate"
+- ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024"
+- ✅ "Every guest is screened before crater entry; JVTO coordinates the clinic workflow and includes it in the price"
 - ✅ "Blue Fire is a natural phenomenon subject to weather and gas activity"
-- ✅ "JVTO coordinates clinic workflow when access rules require it"
 - ✅ "Gas masks provided by JVTO"
 
 **Price format**: `IDR X,XXX,XXX/person` — Rupiah only, comma thousand separators. No USD/EUR.
 
-> Contradiction with project CLAUDE.md: CLAUDE.md "Core differentiators" line 3 says "Medical Screening — Mandatory Ijen health check by Dr. Ahmad Irwandanu, included in price." SSOT explicitly forbids "mandatory health screening" without conditional qualifier. The correct framing is **conditional**: required only when BBKSDA SE.1658/KSA.9/2024 thresholds apply, and JVTO **coordinates** the screening workflow (not unilaterally imposes it). Use approved phrasing in all customer-facing content. See [[website/brand-voice]] for the canonical voice rules.
+> Ijen health screening (owner-adjudicated 2026-07-06, re-locked 2026-08-03): **mandatory for every guest** before Kawah Ijen crater entry — coordinated by JVTO with Dr. Ahmad Irwandanu and included in the price, matching CLAUDE.md "Core differentiators" line 3. BBKSDA SE.1658/KSA.9/2024 is cited as **supporting authority, not a conditional trigger**; no "can require / when access rules require / thresholds apply" framing. See [[website/brand-voice]] and [[credentials/medical-screening]] for the canonical voice rules.
 
 ## Crew
 
@@ -155,7 +155,7 @@ See [[credentials/press-coverage]] for full analysis (entity linking, content an
 
 ## Standard Inclusions (all packages)
 
-Transport (private vehicle + driver), accommodation with breakfast, English-speaking guide, entrance fees, water, parking, fuel, road tolls, gas masks on Ijen routes, Bromo jeep on Bromo-inclusive routes, health-screening coordination on Ijen routes when BBKSDA rules apply.
+Transport (private vehicle + driver), accommodation with breakfast, English-speaking guide, entrance fees, water, parking, fuel, road tolls, gas masks on Ijen routes, Bromo jeep on Bromo-inclusive routes, mandatory health screening on Ijen routes (every guest, before crater entry).
 
 Standard exclusions: international flights, travel insurance, personal trekking gear, alcohol, optional extras, guest-side medical expenses, tips.
 
@@ -167,7 +167,7 @@ See [[products/packages-overview]] §inclusions for full lists.
 - **Card balance**: ≤5 days before Day 1.
 - **Bank wire balance**: ≤3 days before Day 1.
 - **Cancellation cutoff**: 48 hours before Day 1.
-  - At least 48h: 100% of eligible value → Lifetime Travel Credit (non-expiring, transferable).
+  - At least 48h: 100% of eligible value → Lifetime Package Credit (locked to the same package, original pax and price; non-expiring; not cash; transferable once).
   - Less than 48h: fully forfeited, no credit.
 
 See [[products/packages-overview]] for full rules.
@@ -175,7 +175,7 @@ See [[products/packages-overview]] for full rules.
 ## Content Priorities (handoff signals)
 
 1. **Police-led safety** as headline differentiator → [[website/aeo-claims]] (C1, C7)
-2. **Ijen health-screening coordination** uniqueness, conditional framing → [[website/faq-master]] (C4)
+2. **Ijen health-screening coordination** uniqueness, mandatory for every guest → [[website/faq-master]] (C4)
 3. **All-inclusive vs hidden costs** transparency → [[website/brand-voice]] (C3)
 4. **Crew credibility** — KTA + named individuals from reviews → [[reviews/trustpilot-compilation]] (C7)
 5. **Verifiable proof** — SHA-256 hashes, live registry URLs → [[credentials/legal-licenses]] (C5)
