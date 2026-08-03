@@ -257,7 +257,7 @@ When generating AEO answer blocks from these claims:
 > JVTO Bromo tours are 100% private and all-inclusive. Every package includes a dedicated 4WD Bromo Jeep, private air-conditioned transport, English-speaking guide, and all entrance permits. No shared groups or hidden surcharges apply.
 
 **Cancellation Policy**:
-> JVTO does not issue cash refunds. Cancellations made at least 48 hours prior to departure receive 100% JVTO Travel Credit with no expiration date. Cancellations within 48 hours of the tour start time forfeit the booking.
+> JVTO does not issue cash refunds for guest-initiated cancellations. A cancellation made at least 48 hours before Day 1 converts the full booking value to a non-expiring Lifetime Package Credit (locked to the same package, original travelers, and original confirmed price; not cash; transferable once). A cancellation within 48 hours of the tour start time forfeits the booking.
 
 ---
 

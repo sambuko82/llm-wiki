@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "compiled_at": "2026-08-01T21:01:12+00:00",
+  "compiled_at": "2026-08-03T12:48:29+00:00",
   "claims": [
     {
       "id": "C1",
@@ -351,10 +351,10 @@
           "topic": "founding_year_canonical",
           "final_value": {
             "marketing_founding_year": 2015,
-            "legal_incorporation_year": 2016,
+            "legal_incorporation_year": null,
             "tdup_issued_year": 2023
           },
-          "decided_at": "2026-05-28"
+          "decided_at": "2026-08-03"
         },
         {
           "decision_id": "DEC-003",

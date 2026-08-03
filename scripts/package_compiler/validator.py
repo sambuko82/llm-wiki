@@ -47,11 +47,19 @@ def validate(sources) -> list[dict]:
     ov = sources.overview_text
 
     # --- document-level wording probes (shared across per-package checks) ---
-    health_conditional = (
+    health_mandatory = (
         (_has(ov, "health-screening") or _has(ov, "health screening"))
-        and (_has(ov, "bbksda") or _has(ov, "conditional"))
+        and _has(ov, "mandatory for every guest")
+        and _has(ov, "bbksda")
     )
-    health_mandatory_bad = _has(ov, "universally mandatory")
+    # conditional/threshold framing is forbidden (adjudicated 2026-07-06): the
+    # Ijen health certificate is mandatory for every guest, with BBKSDA
+    # SE.1658/KSA.9/2024 cited as supporting authority, not a trigger.
+    health_conditional_bad = bool(
+        re.search(r"thresholds?\s+apply", ov, re.I)
+        or re.search(r"health[^.\n]{0,25}conditional", ov, re.I)
+        or re.search(r"when[^.\n]{0,20}access rules[^.\n]{0,20}(apply|require)", ov, re.I)
+    )
     ferry_ok = _has(ov, "ferry") and _has(ov, "gilimanuk")
     helmet_caveat_ok = _has(ov, "helmet") and _has(ov, "not a jvto inclusion")
     helmet_bad = bool(
@@ -91,12 +99,14 @@ def validate(sources) -> list[dict]:
                 "PKG-05", WARN, pid, "itinerary",
                 "no parseable itinerary day table found in packages-itineraries"))
 
-        # PKG-07 Ijen packages require conditional health-screening wording
-        if pk.visits_ijen and (not health_conditional or health_mandatory_bad):
+        # PKG-07 Ijen packages require MANDATORY health-screening wording
+        # (adjudicated 2026-07-06; conditional/threshold framing is forbidden)
+        if pk.visits_ijen and (not health_mandatory or health_conditional_bad):
             findings.append(_finding(
                 "PKG-07", ERROR, pid, "health_screening",
-                "Ijen package missing conditional health-screening wording "
-                "or wording asserts 'universally mandatory'"))
+                "Ijen package must state health screening is mandatory for every "
+                "guest (BBKSDA SE.1658/KSA.9/2024 as supporting authority) and must "
+                "not use conditional/threshold framing"))
 
         # PKG-08 Bali-origin packages require ferry inclusion
         if pk.origin == "bali" and not ferry_ok:
