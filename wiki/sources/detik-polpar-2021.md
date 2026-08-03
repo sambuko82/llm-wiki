@@ -45,7 +45,7 @@ pages_updated: [wiki/credentials/police-integration, wiki/credentials/press-cove
 2. **Active field duty**: Quote confirms overnight deployment at the Ijen highland area — not an administrative or desk role.
 3. **Tourist safety orientation**: His stated motivation — "yang penting, masyarakat yang berwisata aman" — directly maps to JVTO's safety-led founding narrative.
 4. **Unit / jurisdiction**: Polisi Pariwisata Bondowoso — specialized unit under Polres Bondowoso, assigned to tourist objects. Trained in tourism and language skills (article confirms English + other language training for Polpar officers).
-5. **Temporal context**: March 2021. JVTO PT was operational (incorporated 2016). This article pre-dates TDUP formalization (2023) but confirms active police status during the JVTO operational period.
+5. **Temporal context**: March 2021. The article pre-dates the PT's TDUP formalization (2023) but confirms active police status during the JVTO operational period. (The earlier "incorporated 2016" phrasing is **superseded 2026-08-03** — no PT incorporation year is asserted pending a verifiable AHU document.)
 6. **Polpar unit characteristics** (from article): officers trained in English and other languages; wear police uniform with maroon accents; stationed permanently at tourist objects during peak periods.
 
 ## Cross-Reference

@@ -114,7 +114,7 @@ Rendered as a summary table.
 
 | Label | Target | Notes |
 |---|---|---|
-| Book This Tour | WhatsApp / booking flow | Primary CTA |
+| Book This Tour | Website booking flow (Instant Book) | Primary CTA — booking is website-only; WhatsApp/email are support channels |
 | Verify JVTO | /trust | Secondary CTA |
 | Browse All Tours | /tours | Tertiary CTA |
 

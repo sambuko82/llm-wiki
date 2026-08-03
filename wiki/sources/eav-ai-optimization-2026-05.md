@@ -44,7 +44,7 @@ EAV = Entity → Attribute → Value. The method for making JVTO data machine-re
 | `alternateName` | "Java Volcano Tour Operator (JVTO)" | Brand name — declare `alternateName` |
 | `identifier` (NIB) | "1102230032918" | Hard verifiable data for AI cross-reference with OSS portal |
 | `identifier` (NIB-historical) | "0220001393513" | Possibly legacy OSS record — flag as historical |
-| `foundingDate` | "2016-01-01" | PT incorporation date |
+| `foundingDate` | "2016-01-01" | PT incorporation date — **superseded 2026-08-03: use `foundingDate` = "2015" (brand / guesthouse era); the 2016-01-01 incorporation date is dropped, not asserted pending a verifiable AHU document** |
 | `founder.jobTitle` | "Active Tourist Police Officer" | NOT "Founder" — the police role is the AI trust signal |
 
 ### Entity: Tour Package

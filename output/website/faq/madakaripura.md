@@ -92,7 +92,7 @@ The 2 Day Bromo Sunrise Adventure from Surabaya is the shortest and lowest-price
 
 ### Can I visit Madakaripura from Bali?
 
-Yes. The 3 Day Ijen, Bromo & Madakaripura Journey departs from Bali and finishes in Surabaya. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included. Pricing from IDR 4,050,000/person (2 pax) to IDR 2,850,000/person (11+ pax). This package also includes Kawah Ijen — gas masks and health-screening coordination for the Ijen segment are included where current BBKSDA access rules require it. Plan onward transport from Surabaya before booking. See [[products/packages-full-pricing]].
+Yes. The 3 Day Ijen, Bromo & Madakaripura Journey departs from Bali and finishes in Surabaya. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included. Pricing from IDR 4,050,000/person (2 pax) to IDR 2,850,000/person (11+ pax). This package also includes Kawah Ijen — gas masks and mandatory health-screening coordination for every guest on the Ijen segment are included (BBKSDA SE.1658/KSA.9/2024). Plan onward transport from Surabaya before booking. See [[products/packages-full-pricing]].
 
 ### Is Madakaripura visited on the same day as Mount Bromo?
 
@@ -128,7 +128,7 @@ Send your dates, group size, origin (Surabaya or Bali), and preferred package to
 
 ### What are the cancellation terms?
 
-JVTO uses a Lifetime Travel Credit system for guest-initiated cancellations. Cancel ≥ 48 hours before Day 1: 100% of eligible booking value converts to Lifetime Travel Credit (no expiry, transferable — may be gifted or sold). Cancel < 48 hours before Day 1: payment is fully forfeited, no Travel Credit. One free reschedule is available if requested ≥ 48 hours before Day 1. Cash refunds are not offered for guest-initiated cancellations. See [[products/packages-overview]] §cancellation.
+JVTO uses a Lifetime Package Credit system for guest-initiated cancellations. Cancel ≥ 48 hours before Day 1: 100% of eligible booking value converts to Lifetime Package Credit (locked to the same package, original pax and price; no expiry; not cash; transferable once). Cancel < 48 hours before Day 1: payment is fully forfeited, no Lifetime Package Credit. One free reschedule is available if requested ≥ 48 hours before Day 1. Cash refunds are not offered for a full guest-initiated cancellation. See [[products/packages-overview]] §cancellation.
 
 ---
 

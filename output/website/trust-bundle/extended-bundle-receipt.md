@@ -53,10 +53,10 @@ Generated: 2026-06-01 | Method: jvto-verified-output skill (Steps 1–4)
 
 ## Policy Wording Verification
 
-All conditional wording verified against SSOT:
-- ✅ Health screening: conditional framing with BBKSDA SE.1658/KSA.9/2024 reference
+All policy wording verified against SSOT:
+- ✅ Health screening: mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024 cited as supporting authority, not a conditional trigger)
 - ✅ Cancellation: 48-hour threshold explicit in both the `on_time` and `late` objects
-- ✅ Travel Credit: non-expiring, IDR-denominated, transferable with written confirmation
+- ✅ Lifetime Package Credit: non-expiring, not cash, locked to the same package (original pax and price), transferable once with written confirmation
 - ✅ FOC tiers: 18/35/50 pax canonical per jvto-policy-pack-v6.md
 - ✅ Vehicle allocation: 2-3 MPV / 4-9 Hiace / 10-11 Hiace+MPV per policy pack
 - ✅ Blue fire: no guarantee language anywhere in destinations.json

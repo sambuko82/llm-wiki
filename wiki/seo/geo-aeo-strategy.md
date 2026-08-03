@@ -31,7 +31,7 @@ Two disciplines:
    - `"@type": ["TravelAgency", "LocalBusiness"]`
    - `"name": "PT Java Volcano Rendezvous"` with `"alternateName": "Java Volcano Tour Operator (JVTO)"`
    - `"identifier"`: NIB 1102230032918 as `PropertyValue`
-   - `"foundingDate": "2016-01-01"`
+   - `"foundingDate": "2015"` (brand / guesthouse era — no PT incorporation year asserted)
    - `"telephone": "+6282244788833"`
    - `"email": "hello@javavolcano-touroperator.com"`
    - Google Maps CID: `1266403973589689021`

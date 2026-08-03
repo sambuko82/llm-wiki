@@ -51,7 +51,7 @@ Published copy (verbatim):
 >
 > Today, we act as a bridge between wild adventure and professional safety standards."
 
-This confirms the **2015 guesthouse → police-led operator** narrative. Reconciles with [[overview]] founding-date discussion: the "humble local guesthouse" anchors to 2015, separate from the 2016 PT entity launch (per [[sources/ssot-v6]] §1_1) and 2023 TDUP issuance.
+This confirms the **2015 guesthouse → police-led operator** narrative. Reconciles with [[overview]] founding-date discussion: the "humble local guesthouse" anchors to 2015, separate from the later PT formalization (TDUP issued 2023-02-11). (The earlier "2016 PT entity launch" phrasing is **superseded 2026-08-03** — no PT incorporation year is asserted pending a verifiable AHU document.)
 
 ## Trust Bar (as visible to users)
 

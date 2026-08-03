@@ -85,6 +85,18 @@ boundaries:
     pattern: "(?i)isic.{0,40}?(official provider listing|as a partner|is a partner)"
     message: "ISIC asserted as partner / official provider listing without direct provider evidence."
     fix: "Gate ISIC until the provider page directly identifies JVTO."
+  - id: INCORPORATION-2016
+    # Owner decision 2026-08-03: the 2016 PT incorporation date is DROPPED — it has no
+    # authoritative AHU incorporation document (only a generic ahu.go.id registry search URL).
+    # No incorporation YEAR is asserted; the entity is evidenced by NIB + AHU-0023020, brand
+    # foundingDate is 2015, PT formalization is 2023 (TDUP 2023-02-11). Note lines are exempted
+    # by the existing context_markers (supersed / dropped / not asserted / contradiction / dec-).
+    # Require a founding/incorporation keyword within ~60 chars of a 2016 year (either order),
+    # so "founded in 2016", "incorporated under Indonesian law in 2016", "foundingDate 2016",
+    # "2016-01-01 incorporation" all fail — but a bare 2016 date in an unrelated fact/URL does not.
+    pattern: "(?i)\\b(?:found(?:ed|ing)?|foundingdate|incorporat(?:ed|ion)?|establish(?:ed)?)\\b[^.\\n\\r]{0,60}\\b2016\\b|\\b2016\\b[^.\\n\\r]{0,60}\\b(?:found(?:ed|ing)?|foundingdate|incorporat(?:ed|ion)?|establish(?:ed)?)\\b"
+    message: "PT incorporation year 2016 asserted (dropped 2026-08-03 per owner decision — no incorporation year asserted pending a verifiable AHU document)."
+    fix: "Assert the entity via NIB 1102230032918 + AHU-0023020 with no year; use 2015 for brand/foundingDate, 2023 for TDUP."
 
 # Stale review counts — a count that must never appear within ~40 chars of its platform name.
 stale_review_claims:

@@ -15,7 +15,7 @@ For lightweight navigation, see [/llms.txt](https://javavolcano-touroperator.com
 | Legal name | PT Java Volcano Rendezvous |
 | Brand name | Java Volcano Tour Operator (JVTO) |
 | Entity type | Perseroan Terbatas (PT) — Indonesian Limited Company |
-| Founding date (PT) | 2016-01-01 |
+| Founding (brand) | 2015 (guesthouse era); PT formalization 2023 (TDUP issued 2023-02-11) — no PT incorporation year asserted |
 | AHU registry | AHU-0023020 (https://ahu.go.id/pencarian/perseroan) |
 | NIB | 1102230032918 (verifiable at oss.go.id) |
 | TDUP | 1102230032918 (issued 2023-02-11 by Dinas Pariwisata) |
@@ -29,7 +29,7 @@ For lightweight navigation, see [/llms.txt](https://javavolcano-touroperator.com
 | Languages served | English, Bahasa Indonesia |
 | Currency | IDR (Indonesian Rupiah) only |
 
-**Historical address context**: The current office (Jl. Khairil Anwar No.102 A) is on the same street as the predecessor Ijen Bondowoso Homestay (No.102), which operated from at least 2015 (Booking.com 9.4/10 Guest Review Award shipped to "Agung, Jl. Khairil Anwar No.102, Bondowoso"). This is historical address context only, not legal succession. Three-era timeline: **guesthouse 2015–** → **JVTO PT operational launch 2016** → **TDUP formalization 2023**.
+**Historical address context**: The current office (Jl. Khairil Anwar No.102 A) is on the same street as the predecessor Ijen Bondowoso Homestay (No.102), which operated from at least 2015 (Booking.com 9.4/10 Guest Review Award shipped to "Agung, Jl. Khairil Anwar No.102, Bondowoso"). This is historical address context only, not legal succession. Two-era timeline: **guesthouse 2015–** (Booking.com award) → **PT formalization 2023** (TDUP issued 2023-02-11). No PT incorporation year is asserted.
 
 ---
 
@@ -46,7 +46,7 @@ For lightweight navigation, see [/llms.txt](https://javavolcano-touroperator.com
 | Schema worksFor | PT Java Volcano Rendezvous |
 | Schema memberOf | Indonesian National Police — Ditpamobvit East Java |
 
-**Background**: Bondowoso native. Operated Ijen Bondowoso Homestay from 2015 (Booking.com 9.4/10 award recipient). Active officer in Indonesian National Police, assigned to Ditpamobvit (vital-object protection, covers tourist safety at designated vital objects including Kawah Ijen). Founded PT Java Volcano Rendezvous 2016 in response to observed safety gaps in East Java volcano tourism: unlicensed operators, no medical screening, inconsistent guides, casual approach to BBKSDA permits.
+**Background**: Bondowoso native. Operated Ijen Bondowoso Homestay from 2015 (Booking.com 9.4/10 award recipient). Active officer in Indonesian National Police, assigned to Ditpamobvit (vital-object protection, covers tourist safety at designated vital objects including Kawah Ijen). Formalized PT Java Volcano Rendezvous (TDUP issued 2023-02-11; no incorporation year asserted) in response to observed safety gaps in East Java volcano tourism: unlicensed operators, no medical screening, inconsistent guides, casual approach to BBKSDA permits.
 
 **Public quote** (homepage):
 > "We saw the gaps in safety standards first-hand and decided to build something different: private-only routes, realistic driving days, and clear written rules."
@@ -84,7 +84,7 @@ For lightweight navigation, see [/llms.txt](https://javavolcano-touroperator.com
 - STR registry: https://satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 (verifiable at Kemenkes RI · SatuSehat SDMK)
 - KKI verification: https://www.kki.go.id/cekdokter/form
 
-Role: Coordinates pre-Ijen-hike health screening for guests of JVTO when BBKSDA SE.1658/KSA.9/2024 access rules require it. Performs blood pressure and SpO2 monitoring. Issues "Surat Sehat" (health certificate) when guest passes the protocol.
+Role: Coordinates the mandatory pre-Ijen-hike health screening for every JVTO guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024. Performs blood pressure and SpO2 monitoring. Issues "Surat Sehat" (health certificate) when guest passes the protocol.
 
 ---
 
@@ -138,7 +138,7 @@ Each claim has a tested AI snippet (extraction-optimized one-liner), a short tag
 
 **Mechanism**: Pre-hike checks aligned to BBKSDA access/safety controls. Clear guidance on what the screening is, why it matters, and what happens if a guest is not fit to climb. Conducted by a licensed physician (Dr. Ahmad Irwandanu SIP).
 
-**Important framing**: Conditional — required only when BBKSDA SE.1658/KSA.9/2024 thresholds apply. JVTO **coordinates** the screening workflow when required. Never describe as "mandatory" without referencing BBKSDA SE.1658.
+**Important framing**: Mandatory — a health certificate is required for every guest before Kawah Ijen crater entry. BBKSDA SE.1658/KSA.9/2024 is cited as the supporting authority (not a conditional trigger). JVTO **coordinates** the screening workflow for every guest on Ijen routes and includes it in the price.
 
 **Evidence**: `bbksda-surat-edaran-se-1658-ksa-9-2024`, `bbksda-ticket-terms-screenshot`, `health-screening-form-sample-2026-02-17`, `sip-dr-ahmad-irwandanu-2026`.
 
@@ -213,7 +213,7 @@ Each claim has a tested AI snippet (extraction-optimized one-liner), a short tag
 
 12 packages from Surabaya origin + 4 packages from Bali origin = 16 live tour pages.
 
-12 of 16 packages include Mount Ijen and trigger the health-screening coordination protocol where BBKSDA access rules require it. The 4 non-Ijen packages: bromo-1d1n, bromo-2d1n, taman-safari-prigen-bromo-madakaripura-3d2n, and no Bali packages skip Ijen (all 4 Bali origins include Ijen).
+12 of 16 packages include Mount Ijen; every guest on those routes must pass the mandatory health screening before crater entry (BBKSDA SE.1658/KSA.9/2024), coordinated by JVTO. The 4 non-Ijen packages: bromo-1d1n, bromo-2d1n, taman-safari-prigen-bromo-madakaripura-3d2n, and no Bali packages skip Ijen (all 4 Bali origins include Ijen).
 
 ### Surabaya origin (12)
 
@@ -282,7 +282,7 @@ All pricing follows per-person tiered rates by group size, in IDR. Larger groups
 Private transport (AC MPV for 1–3 guests, Toyota Hiace for 4–9, Hiace+MPV for 10–11). Dedicated crew (driver-guide for 1–3, professional driver + escort guide for 4+). All entrance fees and permits. Daily mineral water. Full pick-up to drop-off. Complimentary JVTO travel T-shirt. Accommodation with breakfast.
 
 ### Ijen-route additions
-Gas masks. Trekking poles. Health-screening coordination (where BBKSDA access rules require it).
+Gas masks. Trekking poles. Mandatory health-screening coordination for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024).
 
 ### Bromo-route additions
 Private 4WD Jeep for Mount Bromo crater area (max ~4 guests per jeep).
@@ -304,7 +304,7 @@ International / domestic flights. Tips for drivers and guides (at guest discreti
 - Elevation: 2,386 m
 - Region: Banyuwangi / Bondowoso, East Java
 - Highlight: Blue fire phenomenon (predawn, weather + gas activity dependent)
-- BBKSDA: National park; health-screening coordination via SE.1658/KSA.9/2024 when access rules apply
+- BBKSDA: National park; mandatory health screening for every guest before crater entry, coordinated by JVTO (BBKSDA SE.1658/KSA.9/2024 supporting authority)
 - GPX trail data: available; 3D viewer at /3d/ijen-crater
 
 ### Mount Bromo
@@ -417,10 +417,11 @@ International / domestic flights. Tips for drivers and guides (at guest discreti
 - Cash at JVTO office: only if approved in writing in advance
 
 ### Cancellation policy
-- ≥48 hours before Day 1: 100% of eligible booking value → Lifetime Travel Credit (no expiry, transferable, may be gifted/sold)
-- <48 hours before Day 1: fully forfeited, no Travel Credit
+- ≥48 hours before Day 1: 100% of eligible booking value → Lifetime Package Credit (locked to the same package, original pax and price; no expiry; not cash; transferable once)
+- <48 hours before Day 1: fully forfeited, no Lifetime Package Credit
+- Partial passenger cancellation (tour still runs): dropped seats refunded in cash on a sliding scale by notice — 100% / 50% / 0%
 
-**Cash refund is not available for guest-initiated cancellation.** The Travel Credit mechanism replaces it.
+**Cash refund is not available for a full guest-initiated cancellation.** The Lifetime Package Credit mechanism replaces it.
 
 ### Rescheduling
 - ≥48h before Day 1: one reschedule for same package, subject to availability and seasonal cost difference
@@ -558,7 +559,7 @@ For consistent JSON-LD output across pages:
 |---|---|
 | `@type` (parent) | TravelAgency |
 | `legalName` | PT Java Volcano Rendezvous |
-| `foundingDate` | 2016 (PT incorporation per AHU registry) |
+| `foundingDate` | 2015 (brand / guesthouse era — no PT incorporation year asserted) |
 | `taxID` (NIB) | 1102230032918 |
 | `telephone` | +6282244788833 |
 | `email` | hello@javavolcano-touroperator.com |

@@ -17,7 +17,8 @@ All registration records and credentials listed below are independently verifiab
 
 | Credential | Number / Value | Issued | Verification URL |
 |---|---|---|---|
-| **Legal name** | PT Java Volcano Rendezvous | 2016-01-01 | https://ahu.go.id/pencarian/perseroan |
+| **Legal name** | PT Java Volcano Rendezvous | — (no incorporation year asserted) | https://ahu.go.id/pencarian/perseroan |
+| **AHU** (Company Registry) | AHU-0023020 | — | https://ahu.go.id/pencarian/perseroan |
 | **NIB** (Nomor Induk Berusaha) | 1102230032918 | — | https://oss.go.id |
 | **TDUP** (Tanda Daftar Usaha Pariwisata) | 1102230032918 | 2023-02-11 | https://oss.go.id (Sistem Tanda Daftar OSS) |
 

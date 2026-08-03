@@ -79,7 +79,7 @@ Separate narrative pages (SEO + emotion) from evidence registries (entity author
 - NOT a sales page — a credentials page
 
 ### /why-jvto/our-story (Narrative Spoke 1)
-- "Golden Thread" narrative: Ijen Bondowoso Homestay 2015 → PT Java Volcano Rendezvous 2016+
+- "Golden Thread" narrative: Ijen Bondowoso Homestay 2015 → PT Java Volcano Rendezvous 2016+ — **2016 superseded 2026-08-03: no PT incorporation year is asserted; the timeline is two eras (2015 guesthouse → 2023 PT formalization)**
 - Embeds HIST-001-BOOKING2015 plaque image + HIST-002-STEFANLOOSE page
 - Each artifact links back to /verify-jvto for forensic inspection
 

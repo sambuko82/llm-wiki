@@ -84,7 +84,7 @@ Per the `output/<domain>/<bundle>/` convention in -> [[ops/transformation-map]].
 | `package-pricing.json` | Per package: `pax_tiers[]` each `{min_pax, max_pax, idr_per_person}`, `currency: "IDR"`, `ferry_included` (bool, Bali only) |
 | `package-itineraries.json` | Per package: `days[]` each `{day, title, meals[], hotel}`; meal codes B/L/D normalised |
 | `package-operational-days.json` | **(v1.3)** One record per package-day: `package_id, slug, day, title, meal_codes, hotel_label, overnight_status, source_basis, missing_fields, notes`. Explicit, conservative operational semantics for downstream `jvto-itinerary-core` Phase 6 — see §5.1 |
-| `booking-compatibility.json` | Per package: `instant_book` (bool), `whatsapp_assisted` (bool, always true), `booking_paths[]`, notes on add-ons / health-screening collection requirement |
+| `booking-compatibility.json` | Per package: `instant_book` (bool), `whatsapp_assisted` (bool, always **false** — bookings are created/confirmed/modified/cancelled/transferred on the official website only; WhatsApp/email are support channels), `booking_paths[]`, notes on add-ons / health-screening collection requirement |
 | `gap-report.json` | All findings: `{rule_id, severity, package_id, field, wiki_value, reference_value, message}`. The primary deliverable. |
 | `_manifest.json` | Compile metadata: source file hashes, canonical count asserted, counts emitted per file, rule pass/fail summary, generated-by, schema_version. Mirrors trust-bundle `_manifest.json` shape. |
 
@@ -127,10 +127,10 @@ Each rule has an ID (`PKG-01`…), a severity (`error` blocks a clean compile un
 | PKG-04 | error | **Pricing tier exists** — every package has ≥1 pax tier with a positive IDR per-person value; tier ranges are contiguous and non-overlapping |
 | PKG-05 | error | **Itinerary exists** — every package has `days[]` count == duration; each day has a title; meals only from {B,L,D}; min breakfast present |
 | PKG-06 | warn | **Inclusions/exclusions aligned** — package inclusion/exclusion set is consistent with the standard list + its route additions; count sanity vs DB `package_includes`/`package_excludes` |
-| PKG-07 | error | **Ijen health-screening wording conditional** — any package whose route includes Ijen carries the conditional health-screening line; wording is conditional ("where BBKSDA rules require"), never "universally mandatory" (per -> [[ops/policy-source-ownership]]) |
+| PKG-07 | error | **Ijen health-screening wording mandatory** — any package whose route includes Ijen carries the mandatory health-screening line: a health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024 cited as supporting authority, not a conditional trigger). Threshold/conditional framing ("where BBKSDA rules require", "when access rules require") is **forbidden** (adjudicated 2026-07-06, per -> [[ops/policy-source-ownership]]) |
 | PKG-08 | error | **Bali-origin ferry inclusion** — every Bali-origin package lists the Gilimanuk–Ketapang ferry as included |
 | PKG-09 | error | **Madakaripura helmet NOT a JVTO inclusion** — no package that visits Madakaripura lists a helmet as a JVTO-provided inclusion (local site management only) |
-| PKG-10 | error | **Booking path compatibility documented** — every package records both booking paths; `whatsapp_assisted` true for all; `instant_book` recorded; deprecated wording (WA-only, Trip.com) absent |
+| PKG-10 | error | **Booking path compatibility documented** — every package records the website booking path; `whatsapp_assisted` **false** for all (booking is website-only; WhatsApp/email are support channels, never a booking channel); `instant_book` recorded; deprecated wording (WA-only booking, Trip.com) absent |
 | PKG-11 | warn | **DB count reconciliation** — emitted canonical count == 16; canonical+student == DB `packages` (22); price-row and itinerary-day counts within tolerance of DB snapshot (143 / 99) |
 | PKG-12 | warn | **Forbidden-phrase scan** — no package text contains deprecated wording from -> [[ops/policy-source-ownership]] §deprecated (Blue Fire guaranteed, helmet-included, police-escort-default, 50% fee, cash-refund) |
 

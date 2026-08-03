@@ -128,7 +128,7 @@ Send your dates, group size, origin (Surabaya or Bali), and preferred package to
 
 ### What are the cancellation terms for Tumpak Sewu packages?
 
-JVTO uses a Lifetime Travel Credit system for guest-initiated cancellations. Cancel ≥ 48 hours before Day 1: 100% of eligible booking value converts to Lifetime Travel Credit (no expiry, transferable — may be gifted or sold). Cancel < 48 hours before Day 1: payment is fully forfeited, no Travel Credit. One free reschedule is available if requested ≥ 48 hours before Day 1. Cash refunds are not offered for guest-initiated cancellations. See [[products/packages-overview]] §cancellation.
+JVTO uses a Lifetime Package Credit system for guest-initiated cancellations. Cancel ≥ 48 hours before Day 1: 100% of eligible booking value converts to Lifetime Package Credit (locked to the same package, original pax and price; no expiry; not cash; transferable once). Cancel < 48 hours before Day 1: payment is fully forfeited, no Lifetime Package Credit. One free reschedule is available if requested ≥ 48 hours before Day 1. Cash refunds are not offered for a full guest-initiated cancellation. See [[products/packages-overview]] §cancellation.
 
 ---
 

@@ -47,7 +47,7 @@ All packages are **100% private**. No shared groups, no join-in tours. Each book
 | 15 | `bali/ijen-papuma-tumpak-sewu-bromo-4d3n` | 4 Day Ijen, Papuma Beach, Tumpak Sewu & Bromo Expedition from Bali to Surabaya | 4D3N | Y |
 | 16 | `bali/ijen-papuma-tumpak-sewu-bromo-5d4n` | 5 Day Ijen, Papuma Beach, Tumpak Sewu & Bromo Discovery from Bali to Surabaya | 5D4N | Y |
 
-**Summary**: 12 of 16 packages are Ijen-relevant → trigger health-screening coordination per [[destinations/kawah-ijen]] when BBKSDA SE.1658/KSA.9/2024 thresholds apply. Only `bromo-1d1n`, `bromo-2d1n`, and `taman-safari-prigen-bromo-madakaripura-3d2n` operate without Ijen health-screening workflow.
+**Summary**: 12 of 16 packages are Ijen-relevant → include the mandatory Ijen health-screening coordination per [[destinations/kawah-ijen]] (a health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/KSA.9/2024). Only `bromo-1d1n`, `bromo-2d1n`, and `taman-safari-prigen-bromo-madakaripura-3d2n` operate without the Ijen health-screening workflow.
 
 ## Pricing Structure
 
@@ -221,7 +221,7 @@ At least 2 paying travellers (and ≥ 50% of the original paying pax) must remai
 
 ## Free-of-Charge (FOC) Group Incentive
 
-JVTO **direct bookings only** (website + WhatsApp). Not applicable to GetYourGuide, Booking.com, or other third-party platforms.
+JVTO **direct website bookings only**. Not applicable to GetYourGuide, Booking.com, or other third-party platforms. (WhatsApp/email are support channels, not booking channels.)
 
 | Paying pax | FOC seats | Additional benefit |
 |---|---|---|
@@ -234,7 +234,7 @@ Rules:
 - 5% group discount at the 50+ tier applies to the total package price for all paying guests.
 - FOC applies to same package, same dates as the group booking.
 - Must be agreed in writing during booking confirmation.
-- Direct bookings only (website + WhatsApp). Not applicable to GetYourGuide, Booking.com, or other third-party platforms.
+- Direct website bookings only. Not applicable to GetYourGuide, Booking.com, or other third-party platforms.
 
 ## Anti-Fraud Policy
 

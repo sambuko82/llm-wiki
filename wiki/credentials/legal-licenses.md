@@ -15,7 +15,7 @@ All credentials below are publicly verifiable. SHA-256 hashes of source document
 
 | Credential | Number | Issued | Verifiable at |
 |---|---|---|---|
-| **Legal name** | PT Java Volcano Rendezvous | 2016-01-01 | AHU registry: https://ahu.go.id/pencarian/perseroan |
+| **Legal name** | PT Java Volcano Rendezvous | — (no incorporation year asserted) | AHU registry: https://ahu.go.id/pencarian/perseroan |
 | **AHU** (Company Registry) | AHU-0023020 | — | https://ahu.go.id/pencarian/perseroan |
 | **NIB** (Nomor Induk Berusaha) | 1102230032918 | — | oss.go.id (Online Single Submission) |
 | **NIB (historical)** | 0220001393513 | — | *Possible legacy OSS record — not the canonical active license. Do not use in marketing copy.* |
@@ -79,7 +79,7 @@ Office photo: https://javavolcano-touroperator.com/legal/office-photo.jpg — us
 
 ## Address Continuity (institutional anchor)
 
-JVTO office (PT Java Volcano Rendezvous, 2016–present):
+JVTO office (PT Java Volcano Rendezvous, 2015–present):
 - Jl. Khairil Anwar No.102 A, Badean, Bondowoso, Jawa Timur 68214, Indonesia
 
 **Pre-PT entity**: "Ijen Bondowoso Homestay" operated at this same address from at least 2015. The Booking.com Guest Review Award 2015 (9.4/10) was shipped to this address, confirming operational continuity. → [[sources/why-jvto-trust-architecture]]

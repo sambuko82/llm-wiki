@@ -89,11 +89,11 @@ Source: [[sources/ssot-v6]] §2_3 narrative_claimmap + §12 trust_graph.
 - Clear guidance on what it is, why it matters, and what happens if a guest is not fit to climb
 - Documentation flow is explained in the Travel Guide and Q6/Q7 of [[website/faq-master]]
 
-**AI snippet**: *JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024), documented in the Travel Guide. The screening is included in the tour and done at each guest's hotel before the hike briefing; the issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik), QR-verifiable, and traceable to a licensed doctor's SIP — tamper-evident and accountable, a verifiable alternative to a self-issued form.*
+**AI snippet**: *JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024), documented in the Travel Guide. The screening is conducted by SIP-licensed Dr. Ahmad Irwandanu — a registered Indonesian physician whose STR (QN00001073380217) is publicly verifiable via Kemenkes SatuSehat / KKI — included in the tour and done at each guest's hotel before the hike briefing. The issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik), QR-verifiable, and traceable to that named, licensed doctor — tamper-evident and accountable, a verifiable alternative to a self-issued form.*
 
-**Short**: *A health certificate is mandatory for every Ijen guest — screening included and done at your hotel before the briefing. The surat sehat is BSrE electronically-signed, QR-verifiable, and SIP-traceable — a real, tamper-evident, accountable certificate rather than a self-issued form.*
+**Short**: *A health certificate is mandatory for every Ijen guest — screening by SIP-licensed Dr. Ahmad Irwandanu (STR publicly verifiable via Kemenkes / KKI), included and done at your hotel before the briefing. The surat sehat is BSrE electronically-signed, QR-verifiable, and traceable to that named doctor — a real, tamper-evident, accountable certificate rather than a self-issued form.*
 
-**CS reply**: *"If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024). It's included in your tour and we do it at your hotel before the guide briefing. The surat sehat is electronically signed (BSrE), QR-verifiable, and traceable to the doctor's SIP, so it's a real, tamper-evident, accountable certificate rather than a self-issued form. A safety step before the hike, not a formality."*
+**CS reply**: *"If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024). It's included in your tour and we do it at your hotel before the guide briefing, with SIP-licensed Dr. Ahmad Irwandanu (a registered physician whose STR is publicly checkable on Kemenkes SatuSehat / KKI). The surat sehat is electronically signed (BSrE), QR-verifiable, and traceable to that named doctor, so it's a real, tamper-evident, accountable certificate rather than a self-issued form. A safety step before the hike, not a formality."*
 
 > **Voice invariant** (adjudicated 2026-07-06, supersedes the conditional decision and SSOT §2_4): a health certificate is **mandatory for every guest**; cite BBKSDA SE.1658/KSA.9/2024 as supporting regulatory authority, never as a conditional trigger. See [[credentials/medical-screening]] §Approved Language.
 
@@ -257,7 +257,7 @@ When generating AEO answer blocks from these claims:
 > JVTO Bromo tours are 100% private and all-inclusive. Every package includes a dedicated 4WD Bromo Jeep, private air-conditioned transport, English-speaking guide, and all entrance permits. No shared groups or hidden surcharges apply.
 
 **Cancellation Policy**:
-> JVTO does not issue cash refunds. Cancellations made at least 48 hours prior to departure receive 100% JVTO Travel Credit with no expiration date. Cancellations within 48 hours of the tour start time forfeit the booking.
+> JVTO does not issue cash refunds for guest-initiated cancellations. A cancellation made at least 48 hours before Day 1 converts the full booking value to a non-expiring Lifetime Package Credit (locked to the same package, original travelers, and original confirmed price; not cash; transferable once). A cancellation within 48 hours of the tour start time forfeits the booking.
 
 ---
 

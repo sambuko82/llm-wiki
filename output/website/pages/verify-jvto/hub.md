@@ -17,7 +17,7 @@ Every credential on this page is publicly verifiable. SHA-256 hashes for all cre
 
 ### Legal Registration
 
-JVTO operates as PT Java Volcano Rendezvous, incorporated 2016-01-01 under the AHU registry. NIB 1102230032918 is registered in the Online Single Submission (OSS) system at oss.go.id. TDUP 1102230032918 was issued 2023-02-11 by the Tourism Service (Dinas Pariwisata) via the OSS system. Five KBLI activity codes cover travel agency, tour operator, tour guide, and related services. All registration records are queryable at oss.go.id and ahu.go.id.
+JVTO operates as PT Java Volcano Rendezvous, a limited company registered under the AHU registry (AHU-0023020) — no incorporation year is asserted. NIB 1102230032918 is registered in the Online Single Submission (OSS) system at oss.go.id. TDUP 1102230032918 was issued 2023-02-11 by the Tourism Service (Dinas Pariwisata) via the OSS system. Five KBLI activity codes cover travel agency, tour operator, tour guide, and related services. All registration records are queryable at oss.go.id and ahu.go.id.
 
 [→ /verify-jvto/legal]
 
@@ -33,7 +33,7 @@ Four independent articles — published by Detik.com (national), Radar Jember / 
 
 ### History & Artifacts
 
-Operational continuity of the operator is documented from 2015 to the present. The Booking.com 2015 Guest Review Award (9.4 / 10) shipping label was addressed to Agung at Jl. Khairil Anwar No.102, Bondowoso; PT Java Volcano Rendezvous was later incorporated at AHU on 2016-01-01, and the current office uses No.102A on the same address line — this is historical address context only, not proof of address continuity or legal succession. Separately, the Stefan Loose Reiseführer Indonesien guidebook (ISBN-13 9783770167654, p. 287) identifies "Agung" in connection with the Ijen Bondowoso Homestay and tour arrangements — historical operator evidence at a different Bondowoso address, not address continuity. TDUP was formalized in 2023. These records provide historical context, not legal succession.
+Operational continuity of the operator is documented from 2015 to the present. The Booking.com 2015 Guest Review Award (9.4 / 10) shipping label was addressed to Agung at Jl. Khairil Anwar No.102, Bondowoso; PT Java Volcano Rendezvous was later registered at AHU (AHU-0023020, no incorporation year asserted), and the current office uses No.102A on the same address line — this is historical address context only, not proof of address continuity or legal succession. Separately, the Stefan Loose Reiseführer Indonesien guidebook (ISBN-13 9783770167654, p. 287) identifies "Agung" in connection with the Ijen Bondowoso Homestay and tour arrangements — historical operator evidence at a different Bondowoso address, not address continuity. TDUP was formalized in 2023. These records provide historical context, not legal succession.
 
 [→ /verify-jvto/history-artifacts]
 

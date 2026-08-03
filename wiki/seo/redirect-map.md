@@ -32,6 +32,7 @@ stale_after_days: 60
 | `/blog` | `/travel-guide` | |
 | `/packages/surabaya/3d2n/1` → `/packages/surabaya/3d2n/{N}` | Map each `{N}` to specific `/tours/from-surabaya/{slug}` | Requires individual mapping — see tour slug table below |
 | `/packages/yogyakarta` | `/tours` (interim) or `/tours/from-yogyakarta` (future) | Yogyakarta origin not in SSOT canonical yet |
+| `/why-jvto/lifetime-travel-credit` | `/why-jvto/lifetime-package-credit` | Credit renamed 2026-08-03: "Lifetime Travel Credit" → "Lifetime Package Credit" (same-package, one-transfer, no-cash). Page `redirect_from` set. |
 
 ---
 
