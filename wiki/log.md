@@ -2528,3 +2528,5 @@ schema JSON, social). Anti-fraud now rests on the BSrE (BSSN) electronic signatu
 CHECKED at the crater gate (BBKSDA). Kept mandatory-for-every-guest + hotel-based + included-in-package.
 Added regression guard NO-HEALTH-CERT-QR (claim_boundaries.yml) + test. Recompiled trust-bundle + policy-bundle.
 verify_claims --all clean; pytest 117 passed.
+
+## [2026-08-06] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings

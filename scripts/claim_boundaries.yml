@@ -108,10 +108,14 @@ boundaries:
     # BBKSDA. Mirrors the same retirement applied downstream in jvto-web. NOT the reverse of the
     # removed MEDICAL-UNIVERSAL rule (~L70-76): that banned the "no valid QR = no access" mandatory
     # framing; this bans the QR mechanism itself while the mandatory framing stays required. The
-    # legal AHU/SABH association-registry `qrcode` URL token (…/qrcode/?kode=) does NOT match (no
-    # separator / no health word); the prose "AHU QR code link" on verify-jvto/legal.md is allowed
-    # above as legitimate legal-verification context.
-    pattern: "(?i)QR[- ]code|QR[- ]?verif|QR[- ]?based|QR[- ]?coded|digital QR|valid QR\\b|QR verification|QR reader|no valid QR"
+    # legal AHU/SABH association-registry `qrcode` URL token (…/qrcode/?kode=) does NOT match.
+    # Fires on a BARE \\bQR\\b only when a health-cert / surat-sehat / crater / BBKSDA / Ijen token
+    # sits within ~80 chars (either order): catches every construction — "QR code", "scan the
+    # certificate's QR", "verify by scanning its QR", "QR-verifiable", "no valid QR" — not just
+    # QR+suffix; and does NOT fire on an unrelated ticket / booking / payment QR (Codex OKF #41
+    # P1+P2, applied here too). The prose "AHU QR code link" on verify-jvto/legal.md carries no
+    # health token so it no longer matches; the allow entry above stays as belt-and-suspenders.
+    pattern: "(?i)(?:surat[- ]?sehat|surat keterangan sehat|suket sehat|health[- ]?(?:certificate|cert|screening|clearance)|medical[- ]?(?:certificate|screening)|crater|bbksda|ijen)[^.\\n]{0,80}\\bQR\\b|\\bQR\\b[^.\\n]{0,80}(?:surat[- ]?sehat|surat keterangan sehat|suket sehat|health[- ]?(?:certificate|cert|screening|clearance)|medical[- ]?(?:certificate|screening)|crater|bbksda|ijen)"
     message: "QR verification asserted in the Ijen health-cert / surat-sehat flow (retired per owner decision 2026-08-06; no evidence of a guest QR flow or QR acceptance at the gate)."
     fix: "Rest the anti-fraud claim on the BSrE (BSSN) electronic signature + SIP traceability; the certificate is CHECKED at the crater gate (BBKSDA). Use 'no valid health certificate = no crater-zone access', not 'no valid QR'."
 
