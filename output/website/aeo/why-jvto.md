@@ -74,7 +74,7 @@ For Ijen-inclusive packages, JVTO coordinates health-screening when BBKSDA SE.16
 Dr. Ahmad Irwandanu is JVTO's licensed medical officer for Ijen health-screening coordination. His SIP credentials are publicly verifiable at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 and kki.go.id/cekdokter/form before booking.
 
 ### What does the Ijen health certificate involve?
-Screening records SpO2, blood pressure, heart rate, and respiratory history. A QR-verified surat sehat is issued by Dr. Irwandanu. BBKSDA verifies the QR code at the crater access gate. No valid QR code means no crater access.
+Screening records SpO2, blood pressure, heart rate, and respiratory history. A BSrE-signed surat sehat is issued by Dr. Irwandanu — electronically signed (Balai Sertifikasi Elektronik) and traceable to his SIP. BBKSDA checks the certificate at the crater access gate. No valid health certificate means no crater-zone access.
 
 ---
 

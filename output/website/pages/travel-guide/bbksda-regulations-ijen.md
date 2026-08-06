@@ -35,7 +35,7 @@ Every visitor entering Kawah Ijen must satisfy these requirements:
 | Requirement | Detail | Cost | Included by JVTO? |
 |---|---|---|---|
 | **Park entrance ticket** | Required for all visitors — purchased at Paltuding gate | IDR 75,000/person (foreign tourist) | Yes |
-| **Health certificate (surat sehat)** | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). QR-verified at the gate. | IDR 35,000/person (medical checkup) | Yes — coordinated by JVTO |
+| **Health certificate (surat sehat)** | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). Checked at the crater access gate. | IDR 35,000/person (medical checkup) | Yes — coordinated by JVTO |
 | **Local guide** | Required by park management for crater zone access | IDR 250,000/unit | Yes |
 | **Gas mask** | Required for crater descent and sulfur area | IDR 55,000/person | Yes |
 | **Ijen certificate** (optional) | Completion certificate available at Paltuding | IDR 35,000/person | Yes |
@@ -52,10 +52,10 @@ The health certificate requirement is set by **BBKSDA**, not by tour operators. 
 
 1. A licensed medical doctor measures vitals: oxygen saturation (SpO₂), blood pressure, heart rate, and respiratory history
 2. Results are recorded digitally into the Ijen Digital Health Security System (health.mountijen.com)
-3. A QR-verified **surat sehat** is issued if the guest passes
-4. BBKSDA staff scan the QR code at the crater access gate
+3. A BSrE-signed **surat sehat** is issued if the guest passes — electronically signed (Balai Sertifikasi Elektronik) and traceable to the doctor's SIP
+4. BBKSDA staff check the certificate at the crater access gate
 
-**No valid QR code = no access to the crater zone.** This is a hard gate — not a formality.
+**No valid health certificate = no crater-zone access.** This is a hard gate — not a formality.
 
 JVTO's Ijen health screenings are conducted by Dr. Ahmad Irwandanu, a licensed medical doctor (Dokter Umum) whose STR credential (QN00001073380217) is publicly verifiable through Kemenkes RI (SatuSehat SDMK) and KKI. Screening takes place at the guest's hotel before departure or at a local partner clinic.
 

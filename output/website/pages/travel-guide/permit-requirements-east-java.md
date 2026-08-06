@@ -35,7 +35,7 @@ Most tourists don't think about permits until they're at the gate. A licensed op
 | Requirement | Detail | Cost | Included by JVTO? |
 |---|---|---|---|
 | Park entrance ticket | Required for all visitors — Paltuding gate | IDR 75,000/person (foreign tourist) | Yes |
-| Health certificate (surat sehat) | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). QR-verified at gate. | IDR 35,000/person | Yes — coordinated by JVTO |
+| Health certificate (surat sehat) | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). Checked at the crater access gate. | IDR 35,000/person | Yes — coordinated by JVTO |
 | Local guide | Required by park management for crater zone access | IDR 250,000/unit | Yes |
 | Gas mask | Required for crater descent and sulfur area | IDR 55,000/person | Yes |
 | Ijen certificate (optional) | Completion certificate at Paltuding | IDR 35,000/person | Yes |

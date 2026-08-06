@@ -1,6 +1,6 @@
 # Evidence Registry — JVTO LLM Wiki
 # Track evidence supporting claims C1-C9
-# last_updated: 2026-05-25
+# last_updated: 2026-08-06
 
 evidence:
   # C1 — Safety-Led Operations
@@ -74,7 +74,7 @@ evidence:
     claim: C4
     source_file: wiki/credentials/surat-sehat.md
     evidence_type: 2  # JVTO-verified internal
-    description: "Sample JVTO health-screening certificate (surat keterangan sehat / FORMULIR SKRINING KESEHATAN) — a bilingual ID/EN Health Screening Form recording guest vitals (blood pressure, SpO2) and the fitness result. Bears a BSSN/BSrE (Balai Sertifikasi Elektronik) certified electronic signature — banner 'DOKUMEN INI DITANDATANGANI SECARA ELEKTRONIK ... diterbitkan oleh Balai Sertifikasi Elektronik' — plus a QR verification code, issued under SIP-licensed medical supervision (see E007). Directly evidences the per-certificate electronic-signature format (upgrades the prior 'corroborated' status). Representative sample received 2026-08-01; the guest PII in the stored document is not reproduced in any published/derived text. Physical document on file: raw/evidence/credentials/surat-sehat-sample.pdf (sha256 d10b9f8a0837cc30992d9d5d0cf8f4cb40c909d5df56869615d4967d4ad04c27)."
+    description: "Sample JVTO health-screening certificate (surat keterangan sehat / FORMULIR SKRINING KESEHATAN) — a bilingual ID/EN Health Screening Form recording guest vitals (blood pressure, SpO2) and the fitness result. Bears a BSSN/BSrE (Balai Sertifikasi Elektronik) certified electronic signature — banner 'DOKUMEN INI DITANDATANGANI SECARA ELEKTRONIK ... diterbitkan oleh Balai Sertifikasi Elektronik' — issued under SIP-licensed medical supervision (see E007). Directly evidences the per-certificate electronic-signature format (upgrades the prior 'corroborated' status). Representative sample received 2026-08-01; the guest PII in the stored document is not reproduced in any published/derived text. Physical document on file: raw/evidence/credentials/surat-sehat-sample.pdf (sha256 d10b9f8a0837cc30992d9d5d0cf8f4cb40c909d5df56869615d4967d4ad04c27)."
     verification_status: verified
     last_verified: 2026-08-01
     proof_ids: [surat-sehat-sample]
@@ -186,3 +186,110 @@ evidence:
     verification_status: verified
     last_verified: 2026-05-16
     proof_ids: [press-detik-polisi-pariwisata-2021-03-14, press-radarjember-polpar-ijen-geopark-2021-03-24]
+
+  # ──────────────────────────────────────────────────────────────────────────
+  # Ijen health-cert fraud + requirement — historical press evidence (C4)
+  # Four Indonesian press items (Jan 2024): the BBKSDA mandatory-health-certificate
+  # requirement for every TWA Ijen visitor, and the counterfeit-surat-sehat episode
+  # traced to a FORMER Puskesmas Kabat employee, plus the Dinkes crackdown. These are
+  # machine-readable anchors for wiki/credentials/surat-sehat.md §"Why real screening
+  # matters"; NOT wired into any claim's evidence_ids whitelist (context/anchor only).
+  # Boundaries: attribute forgery only to "a former Puskesmas Kabat employee"; no claim
+  # that other tour operators forge certificates.
+  - evidence_id: E020
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: TIMES Indonesia (Banyuwangi)
+    date: 2024-01-05
+    url: https://banyuwangi.times.co.id/news/peristiwa/e1oqyrujmv/pengunjung-kawah-ijen-wajib-bawa-surat-keterangan-sehat
+    description: "Historical press evidence — 'Pengunjung Kawah Ijen Wajib Bawa Surat Keterangan Sehat' (TIMES Indonesia, 2024-01-05)."
+    supports: "Since 6 Jan 2024 BBKSDA Jawa Timur requires every TWA Ijen visitor to carry a doctor-issued surat keterangan sehat; visitors must be physically and mentally fit and free of conditions such as asthma or heart disease."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-times-ijen-suket-wajib-2024-01-05]
+
+  - evidence_id: E021
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: Portal Kabar Banyuwangi
+    date: 2024-01-21
+    url: https://kabarbanyuwangi.co.id/suket-sehat-diduga-abalabal-beredar-digunakan-wisatawan-masuk-ke-twa-ijen
+    description: "Historical press evidence — 'Suket Sehat Diduga Abal-abal Beredar Digunakan Wisatawan Masuk ke TWA Ijen' (Kabar Banyuwangi, 2024-01-21)."
+    supports: "Counterfeit surat sehat were found in circulation and used by tourists to enter TWA Ijen; traced to a former Puskesmas Kabat employee who scanned a doctor's signature onto certificates bearing the clinic letterhead; Dinkes issued a circular banning certificates without a genuine exam."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-kabar-banyuwangi-suket-abalabal-2024-01-21]
+
+  - evidence_id: E022
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: Liputan6 (Surabaya)
+    date: 2024-01-22
+    url: https://www.liputan6.com/surabaya/read/5510716/terkuak-pemalsu-surat-sehat-ke-kawah-ijen-adalah-mantan-pegawai-puskesmas-kabat-banyuwangi
+    description: "Historical press evidence — 'Terkuak, Pemalsu Surat Sehat ke Kawah Ijen Adalah Mantan Pegawai Puskesmas Kabat Banyuwangi' (Liputan6, 2024-01-22)."
+    supports: "BBKSDA/TWA ticket staff flagged two forged certificates; the Banyuwangi Health Office verified the doctor signatures were not genuine; forger identified as a former Puskesmas Kabat employee. Requirement purpose: keep people who are sick or have a poor health history from forcing the ascent."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-liputan6-pemalsu-surat-sehat-ijen-2024-01-22]
+
+  - evidence_id: E023
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: BWI24JAM
+    date: 2024-01-23
+    url: https://bwi24jam.co.id/temukan-dugaan-pemalsuan-sks-untuk-mendaki-kawah-ijen-dinkes-banyuwangi-beri-peringatan
+    description: "Historical press evidence — 'Temukan Dugaan Pemalsuan SKS untuk Mendaki Kawah Ijen, Dinkes Banyuwangi Beri Peringatan' (BWI24JAM, 2024-01-23)."
+    supports: "Dinkes Banyuwangi (Acting Head Amir Hidayat) issued a circular to all health facilities banning any health certificate issued without a genuine medical examination; the individual was summoned and reprimanded; TWA/BBKSDA coordinated with police."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-bwi24jam-dinkes-sks-peringatan-2024-01-23]
+
+  # ──────────────────────────────────────────────────────────────────────────
+  # Ijen climber fatalities — historical press evidence (C4)
+  # Three separately reported deaths on the Ijen ascent/descent, each attributed by
+  # authorities to exhaustion + a respiratory / pre-existing-illness component. These
+  # support the GENERAL hazard/fitness rationale for a real screening ONLY. DISCIPLINE:
+  # none of these death sources mentions a health certificate — never bridge a fatality
+  # to a certificate (genuine, missing, or fake). Ages/nationalities only, no full names.
+  - evidence_id: E024
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: detikNews
+    date: 2015-10-09
+    url: https://news.detik.com/berita-jawa-timur/d-3040438/lagi-wisatawan-asal-bogor-meninggal-saat-mendaki-gunung-ijen
+    description: "Historical press evidence — 'Lagi, Wisatawan asal Bogor Meninggal Saat Mendaki Gunung Ijen' (detikNews, 2015-10-09)."
+    supports: "Hazard/fitness rationale only. A male tourist, 49, from Bogor collapsed on the ascent (~2 km from start); cause per examination: breathlessness and exhaustion. No certificate is mentioned in the source."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-detiknews-ijen-death-bogor-2015-10-09]
+
+  - evidence_id: E025
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: detikJatim
+    date: 2023-12-30
+    url: https://www.detik.com/jatim/wisata/d-7116796/wisatawan-asal-jakarta-meninggal-usai-daki-kawah-ijen-banyuwangi
+    description: "Historical press evidence — 'Wisatawan Asal Jakarta Meninggal Usai Daki Kawah Ijen Banyuwangi' (detikJatim, 2023-12-30)."
+    supports: "Hazard/fitness rationale only. A male tourist, 64, from Jakarta collapsed on the descent near Pos 3 toward Paltuding; authorities cite exhaustion, oxygen depletion, and pre-existing illness. No certificate is mentioned in the source."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-detikjatim-ijen-death-jakarta-2023-12-30]
+
+  - evidence_id: E026
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — historical press evidence
+    publisher: kumparanNews
+    date: 2024-02-16
+    url: https://kumparan.com/kumparannews/turis-asal-polandia-tewas-saat-mendaki-kawah-ijen-diduga-kelelahan-22B6m8T4WRj
+    description: "Historical press evidence — 'Turis Asal Polandia Tewas saat Mendaki Kawah Ijen, Diduga Kelelahan' (kumparanNews, 2024-02-16)."
+    supports: "Hazard/fitness rationale only. A male tourist, 53, a Bali-based Polish national, collapsed on the ascent between Pondok Bunder and the summit; authorities cite exhaustion and medical history. No certificate is mentioned in the source."
+    verification_status: verified
+    last_verified: 2026-08-06
+    proof_ids: [press-kumparan-ijen-death-polandia-2024-02-16]

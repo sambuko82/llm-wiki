@@ -41,7 +41,7 @@
         "required": true,
         "conditional": true,
         "regulation": "BBKSDA SE.1658/KSA.9/2024",
-        "gate_rule": "No Valid QR Code = No Crater Zone Access"
+        "gate_rule": "No valid health certificate = no crater-zone access"
       },
       "jvto_packages": [
         "ijen-2d1n", "ijen-bromo-madakaripura-3d2n", "bromo-madakaripura-ijen-3d2n",

@@ -42,7 +42,7 @@
           "item": {
             "@type": "Trip",
             "name": "Day 3 — Bromo Sunrise and Transfer to the Ijen Side",
-            "description": "02:00 departure for Penanjakan viewpoint. Bromo stargazing and sunrise over the Tengger caldera. Private 4WD jeep to the crater base. Transfer east to Bondowoso. Mandatory Ijen health screening conducted the same evening by licensed medical staff as required under BBKSDA SE.1658/KSA.9/2024 (SpO2, blood pressure, heart rate). QR-coded certificate required for BBKSDA crater access gate. Overnight at Riverside Homestay."
+            "description": "02:00 departure for Penanjakan viewpoint. Bromo stargazing and sunrise over the Tengger caldera. Private 4WD jeep to the crater base. Transfer east to Bondowoso. Mandatory Ijen health screening conducted the same evening by licensed medical staff as required under BBKSDA SE.1658/KSA.9/2024 (SpO2, blood pressure, heart rate). BSrE-signed certificate required for the BBKSDA crater access gate. Overnight at Riverside Homestay."
           }
         },
         {
@@ -115,7 +115,7 @@
         "name": "How does the Ijen health screening work on this tour?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For tours that include the Ijen night hike, JVTO arranges health-screening coordination — conducted by licensed medical staff — as required under BBKSDA access regulations for the Ijen crater zone (Surat Edaran SE.1658/KSA.9/2024). Vitals measured digitally include SpO2, blood pressure, heart rate, and respiratory history. The certificate carries a QR code verified by BBKSDA at the crater access gate. No valid QR code means no access to the crater zone. On this tour, screening is coordinated the evening of Day 3 in Bondowoso after the Bromo transfer."
+          "text": "For tours that include the Ijen night hike, JVTO arranges health-screening coordination — conducted by licensed medical staff — as required under BBKSDA access regulations for the Ijen crater zone (Surat Edaran SE.1658/KSA.9/2024). Vitals measured digitally include SpO2, blood pressure, heart rate, and respiratory history. The surat sehat carries a BSrE (Balai Sertifikasi Elektronik) electronic signature traceable to the doctor's SIP, and a valid certificate is checked by BBKSDA at the crater access gate. No valid health certificate means no crater-zone access. On this tour, screening is coordinated the evening of Day 3 in Bondowoso after the Bromo transfer."
         }
       },
       {

@@ -36,7 +36,7 @@ All JVTO packages include: private air-conditioned vehicle, dedicated crew (driv
 ## Ijen
 
 ### How does the Ijen health screening work?
-For tours that include the Ijen night hike, JVTO coordinates health-screening with licensed medical staff as required under BBKSDA access regulations (Surat Edaran SE.1658/KSA.9/2024). The aim is to reduce the risk of sending unfit guests into a demanding environment with sulphur gas and steep trails. Vitals measured include SpO2, blood pressure, heart rate, and respiratory history. The result carries a QR code verified by BBKSDA checkpoint staff at the crater access gate. No valid QR code means no crater zone access.
+For tours that include the Ijen night hike, JVTO coordinates health-screening with licensed medical staff as required under BBKSDA access regulations (Surat Edaran SE.1658/KSA.9/2024). The aim is to reduce the risk of sending unfit guests into a demanding environment with sulphur gas and steep trails. Vitals measured include SpO2, blood pressure, heart rate, and respiratory history. The surat sehat is BSrE (Balai Sertifikasi Elektronik) electronically signed and traceable to the doctor's SIP, and a valid certificate is checked by BBKSDA checkpoint staff at the crater access gate. No valid health certificate means no crater-zone access.
 
 ### Is the health screening mandatory?
 A health certificate is mandatory for every guest under BBKSDA SE.1658/KSA.9/2024. JVTO coordinates the mandatory clinic workflow. The requirement is regulatory — set by BBKSDA East Java — not unilaterally imposed by JVTO. The nurse visits your hotel the evening before the hike for the screening session.

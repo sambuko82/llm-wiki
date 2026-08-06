@@ -165,10 +165,10 @@
       "process": [
         "Nurse/doctor visits guest hotel evening before hike",
         "Vitals recorded: SpO2, blood pressure, resting heart rate, respiratory history",
-        "QR-verified surat sehat issued by Dr. Ahmad Irwandanu SIP",
-        "Certificate presented at crater gate for BBKSDA QR verification"
+        "surat sehat issued by Dr. Ahmad Irwandanu SIP — BSrE electronically signed, traceable to his SIP",
+        "A valid certificate is checked by BBKSDA at the crater access gate"
       ],
-      "gate_rule": "No Valid QR Code = No Crater Zone Access",
+      "gate_rule": "No valid health certificate = no crater-zone access",
       "failure_protocol": "Climb cancelled for individual (not group). Screening cost non-refundable.",
       "system_url": "https://health.mountijen.com"
     },
