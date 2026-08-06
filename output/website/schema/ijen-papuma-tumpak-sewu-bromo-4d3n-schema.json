@@ -24,7 +24,7 @@
           "item": {
             "@type": "Trip",
             "name": "Day 1 — Surabaya to Bondowoso for Ijen Staging",
-            "description": "Private transfer from Surabaya to Bondowoso. Check-in and mandatory Ijen health screening conducted the same evening by licensed medical staff (SpO2, blood pressure, heart rate). QR-coded certificate required for BBKSDA crater access gate. Overnight at Riverside Homestay."
+            "description": "Private transfer from Surabaya to Bondowoso. Check-in and mandatory Ijen health screening conducted the same evening by licensed medical staff (SpO2, blood pressure, heart rate). BSrE-signed certificate required for the BBKSDA crater access gate. Overnight at Riverside Homestay."
           }
         },
         {
@@ -122,7 +122,7 @@
         "name": "How does the Ijen health screening work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For tours that include the Ijen night hike, JVTO arranges health-screening coordination — conducted by licensed medical staff — as required under BBKSDA access regulations for the Ijen crater zone (Surat Edaran SE.1658/KSA.9/2024). Vitals measured digitally include SpO2, blood pressure, heart rate, and respiratory history. The certificate carries a QR code verified by BBKSDA at the crater access gate. No valid QR code means no access to the crater zone. Screening is coordinated the evening of Day 1 in Bondowoso."
+          "text": "For tours that include the Ijen night hike, JVTO arranges health-screening coordination — conducted by licensed medical staff — as required under BBKSDA access regulations for the Ijen crater zone (Surat Edaran SE.1658/KSA.9/2024). Vitals measured digitally include SpO2, blood pressure, heart rate, and respiratory history. The surat sehat carries a BSrE (Balai Sertifikasi Elektronik) electronic signature traceable to the doctor's SIP, and a valid certificate is checked by BBKSDA at the crater access gate. No valid health certificate means no crater-zone access. Screening is coordinated the evening of Day 1 in Bondowoso."
         }
       },
       {

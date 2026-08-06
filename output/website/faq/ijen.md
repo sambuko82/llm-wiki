@@ -76,7 +76,7 @@ For tours that include the Ijen night hike, JVTO coordinates health-screening wh
 
 ### What does the Ijen health screening involve?
 
-The screening session takes place at your hotel the evening before the hike. A nurse records four data points: oxygen saturation (SpO2), blood pressure (systolic/diastolic), resting heart rate, and a respiratory history check for conditions such as asthma or bronchitis. A QR-verified surat sehat (health certificate) is issued by Dr. Ahmad Irwandanu. BBKSDA verifies the QR code at the crater access gate. No valid QR code means no crater zone access.
+The screening session takes place at your hotel the evening before the hike. A nurse records four data points: oxygen saturation (SpO2), blood pressure (systolic/diastolic), resting heart rate, and a respiratory history check for conditions such as asthma or bronchitis. A BSrE-signed surat sehat (health certificate) is issued by Dr. Ahmad Irwandanu — electronically signed (Balai Sertifikasi Elektronik) and traceable to his SIP. BBKSDA checks the certificate at the crater access gate. No valid health certificate means no crater-zone access.
 
 ### What happens if I do not pass the health screening?
 
@@ -88,7 +88,7 @@ The screening protocol is the same. The location differs: for Surabaya-origin pa
 
 ### Can I verify the doctor's credentials before booking?
 
-Yes. Dr. Ahmad Irwandanu's medical credentials are publicly auditable. STR lookup: satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217. KKI license: kki.go.id/cekdokter/form. The surat sehat certificate carries a SIP number and a BBKSDA-verifiable QR code — the certificate cannot be issued without a valid licensed doctor's identity. See [[people/dr-ahmad-irwandanu]].
+Yes. Dr. Ahmad Irwandanu's medical credentials are publicly auditable. STR lookup: satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217. KKI license: kki.go.id/cekdokter/form. The surat sehat certificate carries a SIP number and a BSrE (Balai Sertifikasi Elektronik) electronic signature — the certificate cannot be issued without a valid licensed doctor's identity. See [[people/dr-ahmad-irwandanu]].
 
 ---
 

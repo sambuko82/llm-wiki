@@ -57,8 +57,8 @@ JVTO coordinates the mandatory protocol per **Ijen Digital Health Security Syste
 
 1. JVTO coordinates the pre-hike health check for every Ijen guest — **automatically included, scaled to the number of participants**; conducted **at the guest's hotel** (standard location, no clinic detour) **before the Ijen guide's hike briefing**, by authorized medical personnel
 2. Guest vitals recorded digitally
-3. QR-verified surat sehat (health certificate) issued under licensed doctor **Dr. Ahmad Irwandanu**; each issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a forgery
-4. Certificate presented at crater access gate for BBKSDA QR verification
+3. surat sehat (health certificate) issued under licensed doctor **Dr. Ahmad Irwandanu**; each issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a forgery
+4. A valid certificate is checked by BBKSDA at the crater access gate
 
 > **JVTO administration:** JVTO staff handle the bundled Ijen paperwork for the guest (entrance tickets, screening results, entry documentation); the Ijen guide accompanies and assists throughout. Document legitimacy rests on Dr. Irwandanu's SIP (on file, evidence E007; STR/KKI publicly verifiable) plus the BSrE e-signature carried on every issued surat sehat — now **directly evidenced** by a BSrE-signed sample certificate on file (evidence E019). Full document detail: -> [[credentials/surat-sehat]].
 
@@ -75,7 +75,7 @@ JVTO coordinates the mandatory protocol per **Ijen Digital Health Security Syste
 
 ### Logic Gate
 
-> **No Valid QR Code = No Access to Crater Zone**
+> **No valid health certificate = no crater-zone access**
 
 ### Failure Protocol
 
@@ -91,7 +91,7 @@ This is regulatory, not JVTO discretion. See [[sources/ssot-v6]] §7_2 health_sc
 | Puskesmas Licin | Banyuwangi | Government health centre | Official government-run facility — Ijen screening partner (Dinkes Banyuwangi) |
 | **Dr. Ahmad Irwandanu** | Bondowoso | Licensed medical professional | STR + KKI registry (URLs above) |
 
-This multi-facility chain matters because the surat sehat carries a SIP number and BBKSDA-verifiable QR code — **the certificate cannot be faked without a valid licensed doctor's identity behind it**. The doctor and the clinic are independently auditable.
+This multi-facility chain matters because the surat sehat carries a SIP number and a BSrE (Balai Sertifikasi Elektronik) electronic signature, and a valid certificate is checked by BBKSDA at the crater access gate — **the certificate cannot be faked without a valid licensed doctor's identity behind it**. The doctor and the clinic are independently auditable.
 
 ## Proof Assets
 

@@ -117,12 +117,12 @@ Excluded by default: international or domestic flights, visas, long-distance tra
 ---
 
 **Q: How does the Ijen health screening work at JVTO?**
-For tours that include the Ijen night hike, JVTO arranges health-screening coordination — conducted by licensed medical staff — as required under BBKSDA access regulations (SE.1658/KSA.9/2024). Results are stored digitally with a QR code verified at crater access gates. → [[sources/jvto-travel-guide-en]] §4; [[website/aeo-claims]] C4
+For tours that include the Ijen night hike, JVTO arranges health-screening coordination — conducted by licensed medical staff — as required under BBKSDA access regulations (SE.1658/KSA.9/2024). Results are stored digitally, and the surat sehat is issued with a BSrE (Balai Sertifikasi Elektronik) electronic signature; a valid certificate is checked by BBKSDA at the crater access gate. → [[sources/jvto-travel-guide-en]] §4; [[website/aeo-claims]] C4
 
 ---
 
-**Q: What does the Ijen QR screening certificate prove?**
-The digital QR code on an Ijen health certificate confirms that a real medical screening was conducted at an approved facility. Staff at crater access checkpoints verify the QR code on-site, reducing reliance on paper letters that can be forged. → [[sources/jvto-travel-guide-en]] §4.3
+**Q: What does the Ijen health screening certificate prove?**
+The BSrE (Balai Sertifikasi Elektronik) electronic signature on an Ijen health certificate confirms that a real medical screening was conducted at an approved facility, traceable to the licensed doctor's SIP. BBKSDA staff check the certificate at crater access checkpoints, reducing reliance on paper letters that can be forged. → [[sources/jvto-travel-guide-en]] §4.3
 
 ---
 

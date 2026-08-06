@@ -45,6 +45,9 @@ allow:
   - {rule: BOOKING-CONTINUITY, path: "wiki/credentials/legal-licenses.md", text: "demonstrating continuous operational presence"}
   # The medical-screening Avoid column deliberately quotes the superseded conditional phrase.
   - {rule: MEDICAL-CONDITIONAL, path: "wiki/credentials/medical-screening.md", text: "implies optional"}
+  # The legal AHU/SABH association-registry QR (HPWKI registration verification) is NOT the
+  # retired Ijen health-cert QR — it stays as legitimate legal-verification context.
+  - {rule: NO-HEALTH-CERT-QR, path: "output/website/pages/verify-jvto/legal.md", text: "AHU QR code link above (SABH association registry)"}
 
 # Boundary rules — an affirmative match on an active line fails the content.
 boundaries:
@@ -97,6 +100,20 @@ boundaries:
     pattern: "(?i)\\b(?:found(?:ed|ing)?|foundingdate|incorporat(?:ed|ion)?|establish(?:ed)?)\\b[^.\\n\\r]{0,60}\\b2016\\b|\\b2016\\b[^.\\n\\r]{0,60}\\b(?:found(?:ed|ing)?|foundingdate|incorporat(?:ed|ion)?|establish(?:ed)?)\\b"
     message: "PT incorporation year 2016 asserted (dropped 2026-08-03 per owner decision — no incorporation year asserted pending a verifiable AHU document)."
     fix: "Assert the entity via NIB 1102230032918 + AHU-0023020 with no year; use 2015 for brand/foundingDate, 2023 for TDUP."
+  - id: NO-HEALTH-CERT-QR
+    # Owner decision 2026-08-06: the Ijen surat-sehat / health-certificate flow asserts NO QR
+    # verification — there is no evidence of a guest-facing QR flow or QR acceptance at the crater
+    # gate. Rest the anti-fraud point on the BSrE (BSSN / Balai Sertifikasi Elektronik) electronic
+    # signature + SIP traceability; a valid certificate is CHECKED (not QR-verified) at the gate by
+    # BBKSDA. Mirrors the same retirement applied downstream in jvto-web. NOT the reverse of the
+    # removed MEDICAL-UNIVERSAL rule (~L70-76): that banned the "no valid QR = no access" mandatory
+    # framing; this bans the QR mechanism itself while the mandatory framing stays required. The
+    # legal AHU/SABH association-registry `qrcode` URL token (…/qrcode/?kode=) does NOT match (no
+    # separator / no health word); the prose "AHU QR code link" on verify-jvto/legal.md is allowed
+    # above as legitimate legal-verification context.
+    pattern: "(?i)QR[- ]code|QR[- ]?verif|QR[- ]?based|QR[- ]?coded|digital QR|valid QR\\b|QR verification|QR reader|no valid QR"
+    message: "QR verification asserted in the Ijen health-cert / surat-sehat flow (retired per owner decision 2026-08-06; no evidence of a guest QR flow or QR acceptance at the gate)."
+    fix: "Rest the anti-fraud claim on the BSrE (BSSN) electronic signature + SIP traceability; the certificate is CHECKED at the crater gate (BBKSDA). Use 'no valid health certificate = no crater-zone access', not 'no valid QR'."
 
 # Stale review counts — a count that must never appear within ~40 chars of its platform name.
 stale_review_claims:

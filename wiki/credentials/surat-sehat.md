@@ -22,7 +22,7 @@ The **surat sehat** (surat keterangan sehat) is the health-clearance certificate
 ## How it is signed and verified
 
 - Every issued certificate carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — the document bears the banner *"DOKUMEN INI DITANDATANGANI SECARA ELEKTRONIK MENGGUNAKAN Sertifikat Elektronik yang diterbitkan oleh Balai Sertifikasi Elektronik."* Under UU ITE 2008 (Pasal 5 ayat 1) this is a legally valid, government-recognised electronic document — not a self-printed or forged form.
-- It carries a **QR verification code**, scanned at the crater access gate by BBKSDA staff. **No valid QR = no crater access.**
+- A valid certificate is **checked at the crater access gate by BBKSDA staff** — a BBKSDA access requirement. **No valid health certificate = no crater-zone access.**
 - The signature is traceable to a licensed SIP-holder, and the certificate ties to a doctor + clinic that are independently auditable.
 
 ## Where it sits in the JVTO tour
@@ -34,7 +34,7 @@ On JVTO tours that include Ijen, the screening that produces this certificate is
 Around Ijen, a real risk is a **fake or self-issued *surat sehat*** — a certificate printed carelessly, with no accountable doctor behind it. JVTO's certificate is **accountable and verifiable by design**:
 
 - **Tamper-evident** — the BSrE electronic signature is a national-CA cryptographic seal, not a printed logo that can be copied.
-- **QR-verifiable** — the BSrE electronic signature can be checked by scanning the certificate's QR against the national CA, so a copied or self-issued form does not hold up.
+- **Verifiable** — the BSrE electronic signature can be checked against the national Certificate Authority (BSSN), so a copied or self-issued form does not hold up.
 - **Traceable** — it carries a real SIP number, so the issuing doctor's licence is checkable in the public registries.
 
 A certificate cannot be produced this way without a valid licensed doctor's identity behind it — which is precisely what a "asal terbit," unaccountable form lacks.

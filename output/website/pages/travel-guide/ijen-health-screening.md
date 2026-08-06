@@ -17,7 +17,7 @@ BBKSDA Jawa Timur — the government conservation agency responsible for the Kaw
 
 **A health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024).** JVTO coordinates the mandatory clinic workflow.
 
-The certificate requirement is regulatory, set by BBKSDA East Java. It is not unilaterally imposed by JVTO. Whether and when it applies depends on current BBKSDA directives, which JVTO monitors. At the crater access gate, checkpoint staff verify the QR code on the certificate. No valid QR code means no crater zone access.
+The certificate requirement is regulatory, set by BBKSDA East Java. It is not unilaterally imposed by JVTO. Whether and when it applies depends on current BBKSDA directives, which JVTO monitors. At the crater access gate, checkpoint staff check the health certificate. No valid health certificate means no crater-zone access.
 
 ---
 
@@ -30,9 +30,9 @@ The health screening is conducted by licensed medical staff. Vitals measured inc
 - Heart rate
 - Respiratory history
 
-Results are recorded digitally and generate a QR code. The QR code allows BBKSDA checkpoint staff at the crater gate to verify that a real screening was completed by a licensed provider — not a paper copy that could be forged.
+Results are recorded digitally, and the surat sehat carries a BSrE (Balai Sertifikasi Elektronik) electronic signature traceable to the licensed provider who completed the screening — so a valid certificate can be told apart from a paper copy that could be forged.
 
-The QR system is available beyond JVTO guests: participating clinics and hotels in the Ijen area can provide the same screening to non-JVTO travellers. This is not a competitive restriction — it raises the safety standard for all visitors.
+The digital screening system is available beyond JVTO guests: participating clinics and hotels in the Ijen area can provide the same screening to non-JVTO travellers. This is not a competitive restriction — it raises the safety standard for all visitors.
 
 ---
 
@@ -42,8 +42,8 @@ For the mandatory health-certificate screening, JVTO arranges the following sequ
 
 1. **The nurse visits your hotel** the evening before the Ijen hike — in the Bondowoso or Banyuwangi area.
 2. **Vitals are checked** at your accommodation. No travel to a clinic is required.
-3. **The digital certificate with QR code is issued** for verified guests.
-4. **At the Paltuding trailhead**, BBKSDA checkpoint staff scan the QR code before permitting crater zone access.
+3. **The BSrE-signed digital certificate is issued** for guests who pass screening.
+4. **At the Paltuding trailhead**, BBKSDA checkpoint staff check the certificate before permitting crater-zone access.
 
 The entire session takes place at your hotel before departure, not on the trail.
 

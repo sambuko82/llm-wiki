@@ -36,7 +36,7 @@ Most operators in East Java lack one or more of these. JVTO publishes SHA-256 ha
 | Requirement | Detail | Cost | Handled by JVTO? |
 |-------------|--------|------|-------------------|
 | Park entrance ticket | Required for all visitors — purchased at Paltuding gate | IDR 75,000/person (foreign tourist) | ✅ Included |
-| Health certificate (surat sehat) | Required when BBKSDA SE.1658/KSA.9/2024 thresholds apply. QR-verified at gate. | IDR 35,000/person (medical checkup) | ✅ Coordinated by JVTO |
+| Health certificate (surat sehat) | Required when BBKSDA SE.1658/KSA.9/2024 thresholds apply. Checked at the crater access gate. | IDR 35,000/person (medical checkup) | ✅ Coordinated by JVTO |
 | Local guide | Required by park management for crater zone access | IDR 250,000/unit | ✅ Included |
 | Gas mask | Required for crater descent/sulfur area | IDR 55,000/person | ✅ Included |
 | Ijen certificate (optional) | Completion certificate available at Paltuding | IDR 35,000/person | ✅ Included |

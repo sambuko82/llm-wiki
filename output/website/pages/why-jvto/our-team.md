@@ -39,7 +39,7 @@ Dr. Irwandanu holds a valid SIP (Surat Izin Praktik) issued by Kemenkes RI. His 
 - SatuSehat SDMK: https://satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217
 - KKI (Konsil Kedokteran Indonesia): https://www.kki.go.id/cekdokter/form
 
-When BBKSDA access rules require a health certificate for Ijen crater access, Dr. Irwandanu issues the QR-verified surat sehat (health certificate) required at the gate. The certificate carries his SIP number and is independently scannable by BBKSDA at the point of entry. Based in Bondowoso, East Java.
+When BBKSDA access rules require a health certificate for Ijen crater access, Dr. Irwandanu issues the BSrE-signed surat sehat (health certificate) required at the gate. The certificate carries his SIP number and a BSrE (Balai Sertifikasi Elektronik) electronic signature traceable to it, and a valid certificate is checked by BBKSDA at the point of entry. Based in Bondowoso, East Java.
 
 ---
 

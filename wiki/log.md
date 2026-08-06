@@ -2514,3 +2514,17 @@ Owner supplied Dr. Ahmad Irwandanu's SIP (Surat Izin Praktik Dokter Umum **No. 5
 ## [2026-08-03] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
 
 ## [2026-08-03] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-06] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-06] fix | Ijen health-cert — retire QR verification (keep BSrE + hotel + included + anti-fraud)
+Owner decision 2026-08-06: no QR in the Ijen surat-sehat / health-screening flow (no evidence of a
+guest QR flow or QR acceptance at the gate). Sources updated (aeo-claims.md C4, faq-master.md Q6,
+evidence-registry E019, surat-sehat.md, medical-screening.md, dr-ahmad-irwandanu.md, operational-facts.md,
+website-context-master.md, permit-requirements.md, index.md) + authored-in-place output (2 blog posts,
+trust-bundle policies/destinations/operational JSON, travel-guide/why-jvto/aeo/faq pages, 13 per-package
+schema JSON, social). Anti-fraud now rests on the BSrE (BSSN) electronic signature + SIP traceability;
+"No valid QR code = no access" → "No valid health certificate = no crater-zone access"; the certificate is
+CHECKED at the crater gate (BBKSDA). Kept mandatory-for-every-guest + hotel-based + included-in-package.
+Added regression guard NO-HEALTH-CERT-QR (claim_boundaries.yml) + test. Recompiled trust-bundle + policy-bundle.
+verify_claims --all clean; pytest 117 passed.

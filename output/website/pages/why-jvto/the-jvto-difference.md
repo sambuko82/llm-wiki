@@ -49,7 +49,7 @@ What is included is written on the official tour page and the E-Voucher PDF. Wha
 
 On itineraries that include Mount Ijen, JVTO coordinates a health-screening step when BBKSDA access rules require it. This is not a JVTO-imposed formality — it is a regulatory requirement under BBKSDA Surat Edaran SE.1658/KSA.9/2024.
 
-JVTO coordinates the clinic workflow through Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI, independently verifiable at satusehat.kemkes.go.id/sdmk). The process issues a QR-verified surat sehat (health certificate) required at the crater access gate. Oxygen saturation, blood pressure, heart rate, and respiratory history are recorded. No valid QR code means no access to the crater zone — that rule is BBKSDA's, not ours.
+JVTO coordinates the clinic workflow through Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI, independently verifiable at satusehat.kemkes.go.id/sdmk). The process issues a BSrE-signed surat sehat (health certificate) — electronically signed (Balai Sertifikasi Elektronik) and traceable to the doctor's SIP — and a valid certificate is required at the crater access gate. Oxygen saturation, blood pressure, heart rate, and respiratory history are recorded. No valid health certificate means no crater-zone access — that rule is BBKSDA's, not ours.
 
 **Verifiable credential**: BBKSDA SE.1658/KSA.9/2024 · Dr. Ahmad Irwandanu SIP at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 · Full protocol at /travel-guide/ijen-health-screening
 

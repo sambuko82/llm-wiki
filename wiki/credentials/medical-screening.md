@@ -51,10 +51,10 @@ Digital system: **Ijen Digital Health Security System** — https://health.mount
 
 1. JVTO coordinates the pre-hike health check for every Ijen guest — **automatically included, scaled to the number of participants**. For JVTO guests it is conducted **at the guest's hotel** (the standard location — no clinic queue or detour), **before the Ijen guide delivers the hike briefing**. The certified partner clinics below remain the institutional anchor for the workflow.
 2. Guest vitals recorded digitally into the system by the authorized medical personnel
-3. QR-verified **surat sehat** (health clearance certificate) issued under **SIP-licensed Dr. Ahmad Irwandanu**; every issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a self-printed or forged form
-4. Certificate QR code scanned at crater access gate by BBKSDA staff
+3. **surat sehat** (health clearance certificate) issued under **SIP-licensed Dr. Ahmad Irwandanu**; every issued document carries a **BSrE (Balai Sertifikasi Elektronik / BSSN) certified electronic signature** — a legally recognized e-document, not a self-printed or forged form
+4. A valid certificate is checked at the crater access gate by BBKSDA staff
 
-**Logic gate**: No valid QR code = no access to the crater zone.
+**Logic gate**: No valid health certificate = no crater-zone access.
 
 > **Document legitimacy:** the surat sehat is issued under Dr. Ahmad Irwandanu's SIP (publicly verifiable — see §Medical Personnel) and electronically signed via **BSrE (Balai Sertifikasi Elektronik, the national Electronic Certification Authority under BSSN)** on every issued document — a legally valid, government-recognized e-document, not a forgery. The per-certificate BSrE signature is **directly evidenced**: a BSrE-signed sample certificate is on file (evidence E019). Full document detail — fields, verification, anti-fraud basis: -> [[credentials/surat-sehat]].
 
@@ -104,7 +104,7 @@ Full profile: [[people/dr-ahmad-irwandanu]]
 | **Puskesmas Licin** | Banyuwangi | Government health centre (Dinkes Banyuwangi) | Official government-run facility; Ijen-screening partner |
 | **JVTO office / hotel session** | Bondowoso or Banyuwangi partner hotel | Mobile session by Dr. Irwandanu | Screening can happen at the guest's hotel before departure |
 
-The multi-facility chain matters because the surat sehat carries a SIP number and BBKSDA-verifiable QR code. It is institutionally anchored — not a printout JVTO self-issued.
+The multi-facility chain matters because the surat sehat carries a SIP number and a BSrE (Balai Sertifikasi Elektronik) electronic signature, and a valid certificate is checked by BBKSDA at the crater access gate. It is institutionally anchored — not a printout JVTO self-issued.
 
 ---
 
@@ -159,7 +159,7 @@ Source: [[sources/ijen-tourist-accidents]] (6 media references, evidence weight 
 
 3. **"Screening happens at your hotel"** — Two screening photos show the hotel lobby. The experience is not a clinic detour — it's done at the hotel before you leave. Use for: Ijen package descriptions, FAQs about logistics.
 
-4. **"QR code checked at the gate"** — The surat sehat is BBKSDA-verified at the access gate, not just issued and ignored. The system has a hard gate. Use for: AEO C4, "why does JVTO take this seriously" angle.
+4. **"Certificate checked at the gate"** — The surat sehat is checked by BBKSDA at the crater access gate, not just issued and ignored. The system has a hard gate. Use for: AEO C4, "why does JVTO take this seriously" angle.
 
 5. **"If you're unfit, you don't climb — the rest of the group does"** — Reinforces that screening is a real safety gate, not theater. Individual result, no group penalty. Use for: FAQ (what happens if I fail), safety-first framing.
 
@@ -169,7 +169,7 @@ Source: [[sources/ijen-tourist-accidents]] (6 media references, evidence weight 
 
 **Q: Is Ijen health screening mandatory with JVTO?**
 
-> Yes. A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024 — this is a regulatory requirement, not a JVTO policy. JVTO coordinates the clinic workflow with Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes-verifiable). The surat sehat carries a QR code checked at the BBKSDA gate.
+> Yes. A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024 — this is a regulatory requirement, not a JVTO policy. JVTO coordinates the clinic workflow with Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes-verifiable). The surat sehat is BSrE electronically signed and traceable to the doctor's SIP; a valid certificate is checked at the BBKSDA crater gate.
 
 **Q: Who does the health screening for JVTO Ijen tours?**
 
@@ -177,7 +177,7 @@ Source: [[sources/ijen-tourist-accidents]] (6 media references, evidence weight 
 
 **Q: What does the Ijen health screening check?**
 
-> Oxygen saturation (SpO2), blood pressure, heart rate, and respiratory history. Results are recorded digitally. A QR-verified surat sehat (health clearance) is issued by Dr. Irwandanu if you pass. The certificate is scanned at the crater access gate.
+> Oxygen saturation (SpO2), blood pressure, heart rate, and respiratory history. Results are recorded digitally. A BSrE-signed surat sehat (health clearance) is issued by Dr. Irwandanu if you pass. A valid certificate is checked at the crater access gate.
 
 ---
 

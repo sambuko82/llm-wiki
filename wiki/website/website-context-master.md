@@ -152,9 +152,9 @@ The screening is **not JVTO-imposed**. It is regulatory, and it is **mandatory f
 **Screening process** (when applicable):
 1. Nurse/doctor visits guest hotel evening before hike (Bondowoso / Banyuwangi area)
 2. Vitals recorded: SpO2, blood pressure, heart rate, respiratory history
-3. QR-verified surat sehat issued by Dr. Ahmad Irwandanu SIP
-4. Certificate presented at crater gate for BBKSDA QR verification
-5. **No Valid QR Code = No Crater Zone Access**
+3. surat sehat issued by Dr. Ahmad Irwandanu SIP — BSrE (Balai Sertifikasi Elektronik) electronically signed, traceable to his SIP
+4. A valid certificate is checked by BBKSDA at the crater access gate
+5. **No valid health certificate = no crater-zone access**
 
 ---
 

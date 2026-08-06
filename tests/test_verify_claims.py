@@ -40,6 +40,7 @@ def test_each_boundary_fails():
         "BOOKING-CONTINUITY": "This is the address-continuity evidence.",
         "DETIK-IJEN": "Detik names him in duties at Ijen.",
         "STALE-REVIEW": "Google Maps 4.90 / 92 reviews.",
+        "NO-HEALTH-CERT-QR": "A QR-verified surat sehat is scanned at the crater gate.",
     }
     for rule, text in cases.items():
         r = _run_stdin(text + "\n")
@@ -48,8 +49,9 @@ def test_each_boundary_fails():
 
 
 def test_medical_attributed_to_bbksda_passes():
-    # The QR rule attributed to BBKSDA (not presented as JVTO's universal mandate) is allowed.
-    r = _run_stdin("No valid QR code means no access — that rule is BBKSDA's, not ours.\n")
+    # A BBKSDA-attributed mandatory gate statement (QR-free, per the 2026-08-06 health-cert QR
+    # retirement) is allowed — it is not framed as a JVTO universal mandate.
+    r = _run_stdin("No valid health certificate means no crater-zone access — that rule is BBKSDA's, not ours.\n")
     assert r.returncode == 0, r.stderr
 
 
