@@ -336,11 +336,24 @@ def build_customer_copy(cancellation_policy: dict) -> dict:
             f"flight, your package can be reactivated once for a {recovery}% Recovery Fee of the "
             "original confirmed package price."
         ),
-        "destination_force_majeure": (
-            "If a verified official event affects your destination and the whole tour is impossible, "
-            "you can choose Lifetime Package Credit or a cash refund less any non-recoverable vendor "
-            "cost. If only part is affected, JVTO first offers an alternative route, then a refund of "
-            "the affected component."
+        # Split by WHEN the closure lands, not just what it affects — a closure
+        # discovered before Day 1 (the trip cannot start at all) and a closure
+        # that interrupts a trip already underway carry genuinely different
+        # remedies, and conflating them into one paragraph let a hand-edit on
+        # `live` silently drop the Lifetime Package Credit option for the
+        # before-Day-1 case (2026-08-09, uncaught because no test asserted the
+        # two cases were distinct). Each is now independently generated and
+        # independently testable.
+        "destination_force_majeure_full_tour": (
+            "If a verified official event affects your destination before Day 1 and makes the whole "
+            "tour impossible, you can choose Lifetime Package Credit or a cash refund less any "
+            "non-recoverable vendor cost."
+        ),
+        "destination_force_majeure_partial_tour": (
+            "If a verified official event affects your destination after Day 1 has begun and only "
+            "part of the tour is affected, JVTO first offers an alternative route or activity of "
+            "equal standard. If no suitable alternative is available, a refund of the affected "
+            "component applies."
         ),
         "package_transfer": (
             f"Package Credit may be transferred {transfer_word} to another person. The old credit "
