@@ -101,7 +101,8 @@ class RendererTests(unittest.TestCase):
             "after_48_full_cancellation",
             "partial_cancellation",
             "flight_disruption",
-            "destination_force_majeure",
+            "destination_force_majeure_full_tour",
+            "destination_force_majeure_partial_tour",
             "package_transfer",
             "package_redemption",
         ):
@@ -109,6 +110,41 @@ class RendererTests(unittest.TestCase):
         self.assertIn("48 hours", self.customer_copy["package_guarantee_summary"])
         self.assertIn("50%", self.customer_copy["flight_disruption"])
         self.assertIn("not cash", self.customer_copy["before_48_full_cancellation"])
+
+    def test_force_majeure_temporal_cases_are_distinct(self):
+        """The 2026-08-09 live incident: a hand-edit collapsed the before-Day-1
+        (whole trip impossible -> Lifetime Package Credit) and after-Day-1
+        (partial disruption -> alternative then refund) remedies into one
+        sentence and then dropped the credit option entirely. These must be
+        two independently generated, independently correct answers so that
+        can never again happen silently.
+        """
+        full_tour = self.customer_copy["destination_force_majeure_full_tour"]
+        partial_tour = self.customer_copy["destination_force_majeure_partial_tour"]
+
+        self.assertNotEqual(full_tour, partial_tour)
+
+        # Before Day 1 / whole tour impossible -> credit or refund, no
+        # "alternative activity" framing (that belongs to the partial case).
+        self.assertIn("Lifetime Package Credit", full_tour)
+        self.assertIn("cash refund", full_tour)
+        self.assertNotIn("alternative", full_tour)
+
+        # After Day 1 / partial disruption -> alternative first, refund only
+        # as the fallback; must NOT offer Lifetime Package Credit (the trip
+        # already happened in part, so the credit-for-a-fresh-trip remedy
+        # does not apply).
+        self.assertIn("alternative", partial_tour)
+        self.assertIn("refund", partial_tour)
+        self.assertNotIn("Lifetime Package Credit", partial_tour)
+
+        # Both must be traceable to the same schema-level distinction so the
+        # copy can never drift from the machine-readable rule.
+        fm_rules = self.decision_matrix["rules"]
+        self.assertIn("force_majeure_full_tour", fm_rules)
+        self.assertIn("force_majeure_partial_tour", fm_rules)
+        self.assertIn("lifetime_package_credit", fm_rules["force_majeure_full_tour"]["options"])
+        self.assertEqual(fm_rules["force_majeure_partial_tour"]["first_remedy"], "alternative_route")
 
     def test_deprecated_report_clean_on_current_sources(self):
         self.assertEqual(self.deprecated["summary"]["total_findings"], 0)
