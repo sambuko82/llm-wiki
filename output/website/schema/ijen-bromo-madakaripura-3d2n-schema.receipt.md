@@ -17,7 +17,7 @@ tour_url: /tours/from-surabaya/ijen-bromo-madakaripura-3d2n
 | `ratingValue` (TouristTrip) | `4.8` | trust-signals.md §Schema Canonical Values | 2026-05-18 | Medium |
 | `reviewCount` (Trustpilot) | `51` | trust-signals.md §Schema Canonical Values | 2026-05-18 | **High** |
 | Itinerary Day 1–3 | SUB→Bondowoso·Ijen·Bromo+Madakaripura→SUB | packages-itineraries.md:58–60 | — | None |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | faq-master.md:58 | — | Low |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | faq-master.md:58 | — | Low |
 | FAQ Q6+Q7 | Conditional Ijen health-screening wording | faq-master.md (health_wording_mode:conditional) | — | None |
 | NIB in provider | `1102230032918` | legal-licenses.md | — | None |
 | Inclusion list | Transport, crew, fees, jeep, gas masks, screening, water, breakfast, T-shirt | packages-overview.md:113–126 | — | Low |

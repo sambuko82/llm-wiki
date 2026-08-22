@@ -36,7 +36,7 @@ All JVTO tours are 100% private. Your group receives a dedicated vehicle, driver
 ---
 
 **Q: Does the JVTO Ijen tour require a health certificate?**
-Yes. A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024. JVTO coordinates the mandatory clinic workflow. The screening is conducted by Dr. Ahmad Irwandanu, whose SIP license is verifiable via Kemenkes/KKI.
+Yes. A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. JVTO coordinates the mandatory clinic workflow. The screening is conducted by Dr. Ahmad Irwandanu, whose SIP license is verifiable via Kemenkes/KKI.
 
 ---
 

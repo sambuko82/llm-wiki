@@ -34,7 +34,7 @@ Company Registry number for PT Java Volcano Rendezvous. Publicly verifiable at a
 
 ### 2. SE Full Reference
 
-**SE.1658/K2/BIDTEK.1/KSA/9/2024** — more complete reference number for the Surat Edaran governing TWA Kawah Ijen SOPs. Existing wiki uses shorter form SE.1658/KSA.9/2024. Both refer to same document.
+**SE.1658/K2/BIDTEK.1/KSA/9/2024** — the full reference number for the Surat Edaran governing TWA Kawah Ijen SOPs, and the canonical form across this wiki since 2026-08-22. The wiki previously used the abbreviated `SE.1658/KSA.9/2024`, which dropped the `K2/BIDTEK.1` segment; both name the same document. The abbreviated form survives only in `wiki/log.md` and `wiki/sources/ssot-v6.md`, which are dated historical records and are not rewritten.
 
 ### 3. RKW Jurisdictions
 

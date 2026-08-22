@@ -1,14 +1,15 @@
 {
   "schema_version": "policy-bundle/v2.0",
   "generated_by": "scripts/compile_policy_bundle.py",
-  "generated_at": "2026-06-26T12:24:15.285055+00:00",
+  "generated_at": "2026-08-22T19:49:05.397431+00:00",
   "dry_run": false,
   "cancellation_policy_version": "2026-07",
   "cancellation_policy_hash": "7118ef3b7689",
   "source_hashes": {
-    "policy-source-ownership": "fb3a6e84deb5",
-    "packages-overview": "c27b40068df6",
-    "faq-master": "0745a418ced1"
+    "policy-source-ownership": "546d94a634cb",
+    "packages-overview": "f110f19d6fc4",
+    "faq-master": "0f651036ab95",
+    "cancellation-package-credit": "7118ef3b7689"
   },
   "policy_domains": 9,
   "deprecated_checks": 13,

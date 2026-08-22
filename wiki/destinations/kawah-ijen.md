@@ -18,7 +18,7 @@ stale_after_days: 60
 
 ## Entity Summary (50-word, SSOT §9_4)
 
-Kawah Ijen is an active volcano at 2,386 m with the world's highest-volume acidic crater lake. Famous for the pre-dawn "blue fire" sulfuric-gas phenomenon — visible only in suitable weather and gas conditions. Access from Paltuding trailhead via a steep ~3 km night hike. BBKSDA East Java is the regulatory authority. Health-certificate coordination is mandatory for every guest, per BBKSDA SE.1658/KSA.9/2024.
+Kawah Ijen is an active volcano at 2,386 m with the world's highest-volume acidic crater lake. Famous for the pre-dawn "blue fire" sulfuric-gas phenomenon — visible only in suitable weather and gas conditions. Access from Paltuding trailhead via a steep ~3 km night hike. BBKSDA East Java is the regulatory authority. Health-certificate coordination is mandatory for every guest, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.
 
 ## Quick Facts
 
@@ -45,12 +45,12 @@ Visible pre-dawn in suitable conditions only. **Not guaranteed.** Originates fro
 
 ## Health-Screening Coordination — Approved Language
 
-Adjudicated 2026-07-06 (supersedes the 2026-07-05 conditional decision): a health certificate is **mandatory for every guest** before Kawah Ijen crater entry. **BBKSDA SE.1658/KSA.9/2024** (Surat Edaran) is cited as the supporting regulatory authority/evidence, not as a conditional trigger. JVTO coordinates the screening workflow for guests on Ijen-relevant packages.
+Adjudicated 2026-07-06 (supersedes the 2026-07-05 conditional decision): a health certificate is **mandatory for every guest** before Kawah Ijen crater entry. **BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024** (Surat Edaran) is cited as the supporting regulatory authority/evidence, not as a conditional trigger. JVTO coordinates the screening workflow for guests on Ijen-relevant packages.
 
 Approved framings:
 
 - ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry."
-- ✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024."
+- ✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 - ✅ "Health-certificate screening coordination is required for every Ijen guest."
 
 ❌ Forbidden: "Ijen access rules can require a recent local health certificate" or any phrasing that reduces the requirement to a threshold-conditional trigger. The screening is **mandatory**, with BBKSDA authority cited as supporting evidence — not unilaterally imposed by JVTO, but not conditional either.
@@ -141,7 +141,7 @@ See [[products/packages-overview]].
 ## Content Angles
 
 - "Blue Fire is a natural phenomenon subject to weather and gas activity — we plan around the window, not the promise."
-- "A health certificate is mandatory for every guest — JVTO coordinates the screening under BBKSDA SE.1658/KSA.9/2024, and Dr. Irwandanu's SIP is publicly verifiable."
+- "A health certificate is mandatory for every guest — JVTO coordinates the screening under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, and Dr. Irwandanu's SIP is publicly verifiable."
 - "Highest-volume acidic crater lake on Earth — pH near 0, turquoise color, visible from the rim."
 - "Sulfur miners share the trail with you. Our guides brief the etiquette before departure."
 

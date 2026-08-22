@@ -25,11 +25,11 @@ Today, we act as a bridge between wild adventure and professional safety standar
 
 Agung Sambuko — Mr. Sam — grew up in Bondowoso, the town closest to Kawah Ijen. In 2015 he opened the Ijen Bondowoso Homestay on Jl. Khairil Anwar No.102, Bondowoso. JVTO's current office is documented separately as No.102A on the same street, with adjacent numbering — historical address context only, not legal succession. Booking.com guests rated the property 9.4 / 10 — an award that was shipped to the Bondowoso address that year.
 
-He was already an active officer in the Indonesian National Police, assigned to Ditpamobvit — the directorate responsible for security at vital tourist objects including the Ijen Crater area. Managing the guesthouse meant he saw both sides of East Java volcano tourism: the visitor experience and the operational safety gaps.
+He was already an active officer in the Indonesian National Police, assigned to POLPAR Bondowoso — the directorate responsible for security at vital tourist objects including the Ijen Crater area. Managing the guesthouse meant he saw both sides of East Java volcano tourism: the visitor experience and the operational safety gaps.
 
 ### PT Java Volcano Rendezvous
 
-PT Java Volcano Rendezvous was incorporated on 2016-01-01. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the 2016 incorporation or to address continuity.)
+PT Java Volcano Rendezvous is registered at AHU (AHU-0023020); no incorporation year is asserted. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the 2016 incorporation or to address continuity.)
 
 ### 2023 — TDUP Formalization
 

@@ -44,7 +44,7 @@ Six things that separate JVTO from every other operator in East Java.
 
 **1. Police-Led**
 
-Mr. Sam — Bripka Agung Sambuko — is an active officer of the Indonesian Tourist Police (Ditpamobvit, East Java). No other licensed tour operator in East Java is founded and led by an active Polpar officer. His police authorization documents are publicly SHA-256 anchored.
+Mr. Sam — Bripka Agung Sambuko — is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso, East Java). No other licensed tour operator in East Java is founded and led by an active Polpar officer. His police authorization documents are publicly SHA-256 anchored.
 
 *Source: [[people/agung-sambuko]] · [[credentials/legal-licenses]] SPRIN POLPAR · [[website/aeo-claims]] C1*
 
@@ -68,7 +68,7 @@ Entrance fees, the Bromo 4WD jeep, accommodation, breakfast, gas masks, and tran
 
 **4. Ijen Health-Screening Coordination**
 
-A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024. JVTO coordinates the mandatory clinic workflow — before the hike, not as an afterthought. Dr. Ahmad Irwandanu holds a verified SIP license (Kemenkes RI, checkable at satusehat.kemkes.go.id).
+A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. JVTO coordinates the mandatory clinic workflow — before the hike, not as an afterthought. Dr. Ahmad Irwandanu holds a verified SIP license (Kemenkes RI, checkable at satusehat.kemkes.go.id).
 
 *Source: [[website/aeo-claims]] C4 · [[destinations/kawah-ijen]] §health-screening · [[people/dr-ahmad-irwandanu]] · Voice invariant: mandatory framing (adjudicated 2026-07-06) per [[website/brand-voice]]*
 
@@ -211,7 +211,7 @@ Every license on this page is publicly verifiable. We publish SHA-256 hashes for
 NIB 1102230032918 — verifiable at oss.go.id. TDUP (Tourism Business Registration) 1102230032918 — Dinas Pariwisata. PT Java Volcano Rendezvous — AHU registry at ahu.go.id.
 
 **2. Founder's police status**
-Bripka Agung Sambuko — active officer, Ditpamobvit (Tourist Police), East Java. SPRIN documents SHA-256 anchored. Corroborated by Detik.com (2021), Radar Jember (2021 × 2), and BBKSDA Jatim (2024) — independent press coverage, not JVTO-authored.
+Bripka Agung Sambuko — active officer, POLPAR Bondowoso (Tourist Police), East Java. SPRIN documents SHA-256 anchored. Corroborated by Detik.com (2021), Radar Jember (2021 × 2), and BBKSDA Jatim (2024) — independent press coverage, not JVTO-authored.
 
 **3. Guide association and park clearance**
 HPWKI membership AHU-0001072.AH.01.07.TAHUN 2024 — Ijen specialist guide association, state-recognized, BBKSDA-supervised training. BBKSDA operator clearance: Bromo Tengger Semeru National Park + Ijen.
@@ -271,7 +271,7 @@ WhatsApp: +62 822 4478 8833 · hello@javavolcano-touroperator.com
 
 ## PRODUCTION NOTES
 
-- **Voice invariants in effect**: Blue Fire uses conditional language throughout. Health screening uses mandatory framing — a health certificate is mandatory for every guest, BBKSDA SE.1658/KSA.9/2024 cited as supporting authority (adjudicated 2026-07-06). No forbidden phrases used.
+- **Voice invariants in effect**: Blue Fire uses conditional language throughout. Health screening uses mandatory framing — a health certificate is mandatory for every guest, BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as supporting authority (adjudicated 2026-07-06). No forbidden phrases used.
 - **Package count**: 16 packages (confirmed via [[sources/sitemap-2026-05]]). Taman Safari Prigen package omitted from the tours table — pricing and itinerary not yet ingested. Add when [[products/packages-full-pricing]] is updated.
 - **Bali finish note**: the "does not loop back to Bali" warning is sourced from [[sources/ssot-v6]] §6_1 itinerary termination points. Confirm this is still accurate before publishing.
 - **Review counts**: verified 2026-05-09 per [[reviews/trustpilot-compilation]]. Re-verify before publish if more than 30 days have elapsed.

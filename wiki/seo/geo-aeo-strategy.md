@@ -39,7 +39,7 @@ Two disciplines:
 
 2. **Founder Person schema** — Agung Sambuko
    - `"jobTitle": "Active Tourist Police Officer"` (NOT "Founder" — the police role is the trust signal)
-   - Link to Ditpamobvit / Indonesian National Police (Wikidata if available)
+   - Link to POLPAR Bondowoso / Indonesian National Police (Wikidata if available)
 
 3. **Staff Person schemas** — each crew card
    - Guide members: link to HPWKI license, BBKSDA training

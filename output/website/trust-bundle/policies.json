@@ -146,14 +146,14 @@
       "note": "Pax = paying guests only. FOC seats not counted toward threshold. 5% discount at 50+ tier applies to entire group total."
     },
     "health_screening": {
-      "regulatory_basis": "BBKSDA Surat Edaran SE.1658/KSA.9/2024",
+      "regulatory_basis": "BBKSDA Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024",
       "applies_to": "Ijen-relevant packages only",
-      "wording_rule": "MANDATORY (adjudicated 2026-07-06, supersedes the conditional decision) — a health certificate is mandatory for every guest before Kawah Ijen crater entry; cite BBKSDA SE.1658/KSA.9/2024 as supporting authority, never as a conditional trigger",
+      "wording_rule": "MANDATORY (adjudicated 2026-07-06, supersedes the conditional decision) — a health certificate is mandatory for every guest before Kawah Ijen crater entry; cite BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 as supporting authority, never as a conditional trigger",
       "approved_phrases": [
-        "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024.",
-        "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024.",
+        "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.",
+        "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.",
         "Health-certificate screening coordination is required for every Ijen guest.",
-        "Health screening is mandatory under BBKSDA SE.1658/KSA.9/2024, cited here as supporting authority."
+        "Health screening is mandatory under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, cited here as supporting authority."
       ],
       "forbidden_phrases": [
         "Ijen access rules can require a recent local health certificate (or any threshold-conditional framing — superseded 2026-07-06)",
@@ -188,7 +188,7 @@
       "global": [
         {"phrase": "Blue Fire guaranteed", "reason": "Weather-dependent, cannot be promised"},
         {"phrase": "100% Blue Fire visible", "reason": "Same"},
-        {"phrase": "Ijen access rules can require a health certificate (or any threshold-conditional screening framing)", "reason": "Superseded 2026-07-06 — screening is mandatory for every guest; BBKSDA SE.1658/KSA.9/2024 is supporting authority, not a conditional trigger"},
+        {"phrase": "Ijen access rules can require a health certificate (or any threshold-conditional screening framing)", "reason": "Superseded 2026-07-06 — screening is mandatory for every guest; BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 is supporting authority, not a conditional trigger"},
         {"phrase": "JVTO provides police escort (unconditional)", "reason": "Conditional on group size and approval"},
         {"phrase": "Full refund", "reason": "A full cancellation issues Lifetime Package Credit, not cash"},
         {"phrase": "Travel Credit / Lifetime Travel Credit", "reason": "Retired — use Lifetime Package Credit"},

@@ -9,7 +9,7 @@ voice: Style A
 
 # Verify JVTO — Police Safety
 
-JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist Police (Ditpamobvit East Java). This is a verifiable institutional fact — not a self-reported claim. Two official police documents are on file, each with a published SHA-256 hash. Three independent press articles corroborate active field duty at the Ijen area.
+JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist Police (POLPAR Bondowoso). This is a verifiable institutional fact — not a self-reported claim. Two official police documents are on file, each with a published SHA-256 hash. Three independent press articles corroborate active field duty at the Ijen area.
 
 ---
 
@@ -18,12 +18,12 @@ JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist
 | Field | Detail |
 |---|---|
 | **Name (press / police rank)** | Bripka Agung Sambuko |
-| **Unit** | Ditpamobvit — Direktorat Pengamanan Objek Vital (Directorate of Vital Object Security) |
+| **Unit** | Polisi Pariwisata (POLPAR) Bondowoso — Tourist Police, Polres Bondowoso |
 | **Assignment** | East Java Tourist Police Unit |
-| **Statutory scope** | Tourist safety at designated vital objects — includes Kawah Ijen crater area |
+| **Statutory scope** | Tourist safety in the Bondowoso area — includes the Kawah Ijen crater area |
 | **Employer** | Indonesian National Police (Polri) |
 
-Ditpamobvit's mandate covers tourist safety at designated vital objects, which includes Kawah Ijen. Tourist safety at Ijen is within the unit's professional jurisdiction — not a personal initiative of the founder.
+POLPAR Bondowoso's mandate covers tourist safety in the Bondowoso area, which includes Kawah Ijen. Tourist safety at Ijen is within the unit's professional jurisdiction — not a personal initiative of the founder.
 
 ---
 
@@ -82,7 +82,7 @@ Source: [[sources/ssot-image-asset-map]] `field_operations` + `police_authority_
 
 ## What This Means Operationally
 
-Visitor safety at Kawah Ijen falls within the professional jurisdiction of Ditpamobvit. A founder assigned to that unit brings institutional training, institutional training standards, and formal accountability as a serving Polri officer — not a self-described "safety-focused" approach. The three independent press articles confirm the role is active field work: overnight crater deployments, sulfur-condition monitoring, and enforcement operations — not a ceremonial title.
+Visitor safety at Kawah Ijen falls within the professional jurisdiction of POLPAR Bondowoso. A founder assigned to that unit brings institutional training, institutional training standards, and formal accountability as a serving Polri officer — not a self-described "safety-focused" approach. The three independent press articles confirm the role is active field work: overnight crater deployments, sulfur-condition monitoring, and enforcement operations — not a ceremonial title.
 
 No other East Java volcano tour operator is led by a serving officer of the Tourist Police.
 

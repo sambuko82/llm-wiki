@@ -93,7 +93,7 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 
 ## Destinations
 
-- [[destinations/kawah-ijen]] — 2,386 m, blue fire, BBKSDA health-screening coordination (mandatory, per SE.1658/KSA.9/2024) · GPX trail data · 3D viewer /3d/ijen-crater
+- [[destinations/kawah-ijen]] — 2,386 m, blue fire, BBKSDA health-screening coordination (mandatory, per SE.1658/K2/BIDTEK.1/KSA/9/2024) · GPX trail data · 3D viewer /3d/ijen-crater
 - [[destinations/mount-bromo]] — 2,329 m, Tengger caldera, Penanjakan sunrise, BBKSDA clearance · GPX trail data + Pura Luhur Poten waypoint · 3D viewer /3d/mount-bromo
 - [[destinations/tumpak-sewu]] — Curtain waterfall ~120 m, Lumajang, canyon descent option · GPX trail data (rim trace) · 3D viewer /3d/tumpak-sewu-waterfall
 - [[destinations/madakaripura]] — Tallest waterfall in Java (height under reconciliation — see page note), Probolinggo · GPX trail data · 3D viewer /3d/madakaripura-waterfall
@@ -111,8 +111,8 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 
 ## People
 
-- [[people/agung-sambuko]] — Mr. Sam, founder, active Tourist Police officer (Ditpamobvit East Java) — full evidence chain (police docs SHA-256, press, historical)
-- [[people/dr-ahmad-irwandanu]] — Medical Officer, Ijen health-screening coordination (SIP-licensed; mandatory screening per SE.1658/KSA.9/2024)
+- [[people/agung-sambuko]] — Mr. Sam, founder, active Tourist Police officer (POLPAR Bondowoso) — full evidence chain (police docs SHA-256, press, historical)
+- [[people/dr-ahmad-irwandanu]] — Medical Officer, Ijen health-screening coordination (SIP-licensed; mandatory screening per SE.1658/K2/BIDTEK.1/KSA/9/2024)
 - [[people/crew-registry]] — 14-member field team (7 guides + 7 drivers), 11 KTA-credentialed (2024 issuance), HPWKI/BBKSDA training chain, named guides linked to review excerpts
 
 ## Credentials
@@ -122,7 +122,7 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 - [[credentials/press-coverage]] — 4 independent press items (Detik, Radar Jember ×2, BBKSDA) + Stefan Loose guidebook p. 287 (ISBN-13 9783770167654, CONF-001 resolved); entity linking analysis; AEO snippets for C9
 - [[credentials/medical-screening]] — Ijen health-screening system: BBKSDA SE.1658 regulatory basis, 4-step protocol, Dr. Irwandanu (SIP-verifiable), partner facilities, 5 screening photos + BBKSDA terms screenshot; AEO snippets for C4
 - [[credentials/surat-sehat]] — the Ijen health certificate itself: bilingual Health Screening Form, BSrE (Balai Sertifikasi Elektronik) e-signature, included-at-hotel context, anti-fraud basis; BSrE-signed sample on file (evidence E019). Backs C4
-- [[credentials/police-integration]] — Full evidence chain: SPRIN POLPAR + SPRIN WAL-TRAVEL (SHA-256), 3 police escort photos + Geopark briefing, 3-article press corroboration, Ditpamobvit unit details, Traffic Police escort mechanics; AEO snippets for C1/C5
+- [[credentials/police-integration]] — Full evidence chain: SPRIN POLPAR + SPRIN WAL-TRAVEL (SHA-256), 3 police escort photos + Geopark briefing, 3-article press corroboration, POLPAR Bondowoso unit details, Traffic Police escort mechanics; AEO snippets for C1/C5
 - [[credentials/permit-requirements]] — Operator permits (NIB, TDUP, KBLI, BBKSDA, HPWKI) + visitor entry requirements per destination (Ijen, Bromo, Tumpak Sewu, Madakaripura, Papuma) with costs. Backs Silo 3 permit-requirements output.
 
 ## Reviews
@@ -143,7 +143,7 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 - [[website/hotels]] — 23 hotel partners registry; organized by itinerary phase (Bondowoso/Banyuwangi, Bromo, Tumpak Sewu, Malang, Surabaya finish)
 - [[website/schema-templates]] — JSON-LD schema reference: page-type → schema map, field rules, BreadcrumbList patterns, numeric verification checklist
 - [[website/booking-platform-analysis]] — JVTO website self-checkout (Instant Book) flow analysis (18 steps, 4 PDF pages). Identifies 5 critical gaps: terms checkbox content, price anomaly (IDR 3,350,000 vs SSOT), add-on validation, missing health-screening step, packages-overview booking-flow stale. Owner tasks for Sam.
-- [[website/website-context-master]] — **NEW** Single implementation reference: working values table (review counts, credential IDs, contact), business logic rules (health screening mandatory per SE.1658/KSA.9/2024, cancellation, FOC, vehicle allocation), approved/forbidden wording, schema requirements per page type, open gaps. Does not duplicate HANDOFF.md — supplements it with logic and verified values.
+- [[website/website-context-master]] — **NEW** Single implementation reference: working values table (review counts, credential IDs, contact), business logic rules (health screening mandatory per SE.1658/K2/BIDTEK.1/KSA/9/2024, cancellation, FOC, vehicle allocation), approved/forbidden wording, schema requirements per page type, open gaps. Does not duplicate HANDOFF.md — supplements it with logic and verified values.
 
 ## SEO & Strategy
 

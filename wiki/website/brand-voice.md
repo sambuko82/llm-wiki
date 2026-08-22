@@ -23,7 +23,7 @@ JVTO content lives in two registers. **Use the right one for the surface.**
 
 Dense, fact-led, citation-first. Optimized for LLM extraction and schema-eligible content.
 
-> "JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist Police (Ditpamobvit East Java). NIB 1102230032918 verifies operational legality. Health-screening coordination on Ijen routes follows BBKSDA SE.1658/KSA.9/2024."
+> "JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist Police (POLPAR Bondowoso). NIB 1102230032918 verifies operational legality. Health-screening coordination on Ijen routes follows BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 
 Use for: wiki vault, FAQ master, AEO answer blocks, schema.org descriptions, /verify-jvto pages.
 
@@ -42,7 +42,7 @@ Use for: homepage, marketing emails, "Why JVTO" pages, social posts.
 | Attribute | Good | Avoid |
 |---|---|---|
 | Direct | "All tours are 100% private." | "We pride ourselves on exclusive experiences." |
-| Evidence-led | "Led by Tourist Police officer (Ditpamobvit East Java)." | "Our safety-first approach sets us apart." |
+| Evidence-led | "Led by Tourist Police officer (POLPAR Bondowoso)." | "Our safety-first approach sets us apart." |
 | Transparent | "Cancel < 48h: payment forfeited. No Travel Credit." | "Flexible cancellation available." |
 | No fluff | "Gas masks are provided. Bromo 4WD jeep is included." | "We ensure your complete safety at all times." |
 
@@ -54,14 +54,14 @@ These rules are **non-negotiable** across all JVTO content. Any generated copy m
 
 ❌ **"Blue Fire guaranteed"** — Blue fire is weather-dependent
 ❌ **"100% Blue Fire visible"** — Same as above; over-promise
-❌ **"Ijen access rules can require a health certificate"** (or any threshold-conditional screening framing) — superseded 2026-07-06: the health certificate is **mandatory for every guest**; BBKSDA SE.1658/KSA.9/2024 is cited as supporting authority, not a conditional trigger (see [[credentials/medical-screening]])
+❌ **"Ijen access rules can require a health certificate"** (or any threshold-conditional screening framing) — superseded 2026-07-06: the health certificate is **mandatory for every guest**; BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 is cited as supporting authority, not a conditional trigger (see [[credentials/medical-screening]])
 ❌ **"JVTO provides police escort"** (without conditional context) — Police escort is a coordination service for qualifying group sizes, not a default inclusion
 
 ### Approved language — Ijen content
 
-✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024."
+✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 ✅ "Blue Fire is a natural phenomenon subject to weather and gas activity."
-✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024."
+✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 ✅ "Gas masks provided by JVTO."
 ✅ "Health-certificate screening coordination is required for every Ijen guest."
 
@@ -77,7 +77,7 @@ These rules are **non-negotiable** across all JVTO content. Any generated copy m
 ## Key Phrases (use often)
 
 - "Tourist Police-led" / "Police-led"
-- "Active Tourist Police officer" (with unit name: Ditpamobvit East Java)
+- "Active Tourist Police officer" (with unit name: POLPAR Bondowoso)
 - "100% private — no shared groups"
 - "Licensed operator, NIB 1102230032918"
 - "Health-screening coordination" (not "mandatory screening")
@@ -154,8 +154,8 @@ Google's E-E-A-T framework (Experience, Expertise, Authoritativeness, Trustworth
 | Dimension | JVTO signal | Content application |
 |---|---|---|
 | **Experience** | Founder deployed overnight at Kawah Wurung in 10°C fog (Detik 2021) | Use experiential verbs: "stayed on-site," "patrolled," "held hands on the crater descent" |
-| **Expertise** | HPWKI volcanic safety training, BBKSDA supervision, SE.1658/KSA.9/2024 compliance | Cite regulation numbers + training dates when describing safety procedures |
-| **Authoritativeness** | Tourist Police = formal institutional role (Ditpamobvit, SPRIN document) | Refer to "Ditpamobvit East Java" not just "tourist police" — unit name signals institutional authority |
+| **Expertise** | HPWKI volcanic safety training, BBKSDA supervision, SE.1658/K2/BIDTEK.1/KSA/9/2024 compliance | Cite regulation numbers + training dates when describing safety procedures |
+| **Authoritativeness** | Tourist Police = formal institutional role (POLPAR Bondowoso, SPRIN document) | Refer to "POLPAR Bondowoso" not just "tourist police" — unit name signals institutional authority |
 | **Trustworthiness** | NIB + TDUP on OSS, SHA-256 anchored docs, 4 independent press articles | Link to verifiable registries (/verify-jvto) — demonstrate trust, don't assert it |
 
 **Key principle**: `"Active Tourist Police Officer"` outperforms `"Founder"` as an E-E-A-T authority signal in both search and LLM contexts. Use as primary descriptor in AEO answer blocks and Organization schema `jobTitle`.

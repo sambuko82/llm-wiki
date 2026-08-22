@@ -136,7 +136,7 @@ Student packages carry the same inclusions as the canonical JVTO packages:
 - Parking, fuel, road tolls
 - Gas masks on Ijen-inclusive routes
 - Bromo 4WD jeep on Bromo-inclusive routes
-- Health-certificate screening coordination on Ijen routes when current BBKSDA access rules require it
+- Health-certificate screening coordination on Ijen routes as mandated for every guest by BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024
 
 **Not included**: international flights, travel insurance, personal trekking gear, tips, optional on-site extras (horse riding at Bromo, trolley ojek at Ijen).
 

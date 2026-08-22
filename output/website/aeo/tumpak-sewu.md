@@ -36,7 +36,7 @@ All JVTO tours are 100% private. Your group receives a dedicated vehicle, driver
 ---
 
 **Q: What is included in the Tumpak Sewu tour price?**
-Inclusions on Tumpak Sewu packages: private transport, dedicated driver and guide, all entrance fees, mineral water, meals as stated (minimum breakfast), and a JVTO travel T-shirt. On Ijen-inclusive packages: gas masks, trekking poles, and health-screening coordination when BBKSDA access rules require it.
+Inclusions on Tumpak Sewu packages: private transport, dedicated driver and guide, all entrance fees, mineral water, meals as stated (minimum breakfast), and a JVTO travel T-shirt. On Ijen-inclusive packages: gas masks, trekking poles, and health-screening coordination as mandated for every guest by BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.
 
 ---
 
@@ -56,6 +56,6 @@ Tumpak Sewu appears in six JVTO packages: Surabaya-origin routes (`ijen-papuma-t
 ---
 
 **Q: Is JVTO a licensed operator for Tumpak Sewu?**
-Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and HPWKI membership (AHU-0001072.AH.01.07.TAHUN 2024). The operator is founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (Ditpamobvit East Java). Trustpilot: 4.8/5 from 51 reviews.
+Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and HPWKI membership (AHU-0001072.AH.01.07.TAHUN 2024). The operator is founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (POLPAR Bondowoso). Trustpilot: 4.8/5 from 51 reviews.
 
 ---

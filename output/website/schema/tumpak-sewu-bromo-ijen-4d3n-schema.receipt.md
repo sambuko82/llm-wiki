@@ -19,7 +19,7 @@ tour_url: /tours/from-surabaya/tumpak-sewu-bromo-ijen-4d3n
 | `reviewCount` (Trustpilot) | `51` | SSOT pre-loaded 2026-05-18 | 2026-05-18 | **High** |
 | Itinerary Day 1–4 | SUB→Lumajang·Tumpak Sewu+Bromo transfer·Bromo+Bondowoso+screening·Ijen→Ketapang→Bali | user-supplied brief 2026-05-18 | — | None |
 | Hotels | Day 1: Artha Cottage · Day 2: Joglo Kecombrang Bromo · Day 3: Riverside Homestay | user-supplied brief 2026-05-18 | — | Low |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | SSOT pre-loaded 2026-05-18 | — | Low |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | SSOT pre-loaded 2026-05-18 | — | Low |
 | Health screening timing | Day 3 evening in Bondowoso (not Day 1) | user-supplied brief 2026-05-18 | — | None |
 | FAQ health-screening wording | Conditional (health_wording_mode:conditional) — Day 3 timing noted | user-supplied brief 2026-05-18 | — | None |
 | FAQ ends-in-bali | Clarifies drop-off is Bali, not return to Surabaya | user-supplied brief 2026-05-18 | — | None |

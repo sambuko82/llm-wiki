@@ -46,7 +46,7 @@ The why-jvto-ssot.json (v1.9) functions as a machine-readable dossier:
 
 1. **Temporal provenance**: `generated_iso` + `last_updated_iso` — prevents stale-data citations
 2. **Entity disambiguation**: `legal_name` (PT Java Volcano Rendezvous) ≠ `brand_name` (JVTO) — both declared with Google Maps CID `1266403973589689021`
-3. **Founder authority**: Agung Sambuko linked to Ditpamobvit (Indonesian National Police) with Wikidata references
+3. **Founder authority**: Agung Sambuko linked to POLPAR Bondowoso (Indonesian National Police) with Wikidata references
 4. **Cryptographic forensics**: SHA-256 hashes on NIB, TDUP, SPRIN POLPAR, SPRIN WAL-TRAVEL
 5. **Primary source citations**: `registry_url` fields pointing to ahu.go.id, bbksdajatim.org for autonomous AI fact-checking
 

@@ -47,7 +47,7 @@ Single source of truth for all live image assets on javavolcano-touroperator.com
 
 | Asset | Caption | URL |
 |---|---|---|
-| Agung Sambuko — formal portrait | Founder of JVTO and active member of the East Java Tourist Police Unit (Ditpamobvit) | https://javavolcano-touroperator.com/founder/agung_sambuko.jpg |
+| Agung Sambuko — formal portrait | Founder of JVTO and active member of the East Java Tourist Police Unit (POLPAR Bondowoso) | https://javavolcano-touroperator.com/founder/agung_sambuko.jpg |
 | Mr. Sam — Tourist Police portrait | Active Tourist Police leadership behind every JVTO trip | https://javavolcano-touroperator.com/founder/mr-sam-tourist-police-portrait.png |
 | Agung Sambuko — Wikipedia copy | Mr. Sam, active Tourist Police officer and founder of JVTO | https://upload.wikimedia.org/wikipedia/commons/b/bf/Agung_Sambuko.jpg |
 

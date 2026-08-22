@@ -48,7 +48,7 @@ pages_updated: [wiki/credentials/medical-screening, wiki/destinations/kawah-ijen
 
 The 2015 Swiss (68, exhaustion) and 2023 Indonesian (64, heart attack) fatalities were **fitness-related**. Both victims lacked the cardiovascular capacity for the ascent. This is the exact risk the BBKSDA health screening targets: screening SpO₂, blood pressure, heart rate, and respiratory history would flag high-risk individuals before they attempt the climb.
 
-**This data directly validates BBKSDA SE.1658/KSA.9/2024 health screening mandate.** → [[credentials/medical-screening]]
+**This data directly validates BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 health screening mandate.** → [[credentials/medical-screening]]
 
 ### Behavioral Deaths (1/4 = 25%)
 

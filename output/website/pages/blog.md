@@ -23,7 +23,7 @@ No sponsored content. No tour-aggregator rewrites. Just operational information 
 
 ### 1. Kawah Ijen — Conditions, Access Rules & the Blue Fire
 
-Blue Fire is a natural phenomenon driven by volcanic gas combustion. It is not guaranteed on any single visit — weather, gas levels, and BBKSDA access conditions all affect what you see. We cover: how BBKSDA SE.1658/KSA.9/2024 governs crater-zone access, what a valid health certificate means and why it matters, the monthly closure schedule (first Friday of every month), and how the mandatory health-certificate screening works (required for every guest, per BBKSDA SE.1658/KSA.9/2024).
+Blue Fire is a natural phenomenon driven by volcanic gas combustion. It is not guaranteed on any single visit — weather, gas levels, and BBKSDA access conditions all affect what you see. We cover: how BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 governs crater-zone access, what a valid health certificate means and why it matters, the monthly closure schedule (first Friday of every month), and how the mandatory health-certificate screening works (required for every guest, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024).
 
 ### 2. Mount Bromo — Sunrise, the Tengger Caldera & the Yadnya Kasada Festival
 
@@ -39,7 +39,7 @@ The descent to the Tumpak Sewu canyon floor involves steep, wet sections with fi
 
 ### 5. Packing Guides, Health Checks & What to Declare at Booking
 
-Across all East Java volcano tours, the recurring preparation mistakes are the same: wrong footwear, no warm layer for pre-dawn starts, dietary requirements not declared at booking. We publish destination-specific packing lists, explain how health-screening coordination works on Ijen routes (when BBKSDA access rules require it), and outline what dietary needs (vegetarian, vegan, gluten-free) must be confirmed before Day 1.
+Across all East Java volcano tours, the recurring preparation mistakes are the same: wrong footwear, no warm layer for pre-dawn starts, dietary requirements not declared at booking. We publish destination-specific packing lists, explain how health-screening coordination works on Ijen routes (mandatory for every guest), and outline what dietary needs (vegetarian, vegan, gluten-free) must be confirmed before Day 1.
 
 ---
 

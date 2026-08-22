@@ -11,7 +11,7 @@ stale_after_days: 60
 
 # Surat Sehat — the Ijen health-screening certificate
 
-The **surat sehat** (surat keterangan sehat) is the health-clearance certificate every guest must hold before crater access at Kawah Ijen — a health certificate is **mandatory for every guest** before Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024. This page is the single source of truth for the **document itself**: what it is, how it is signed, and why it is verifiable. The screening protocol, personnel, and partner facilities live in -> [[credentials/medical-screening]]; the licensed doctor behind it in -> [[people/dr-ahmad-irwandanu]].
+The **surat sehat** (surat keterangan sehat) is the health-clearance certificate every guest must hold before crater access at Kawah Ijen — a health certificate is **mandatory for every guest** before Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. This page is the single source of truth for the **document itself**: what it is, how it is signed, and why it is verifiable. The screening protocol, personnel, and partner facilities live in -> [[credentials/medical-screening]]; the licensed doctor behind it in -> [[people/dr-ahmad-irwandanu]].
 
 ## What the document is
 
@@ -65,6 +65,6 @@ The Ijen requirement — and JVTO's insistence on a *real* examination behind th
 
 - **E019** — a representative BSrE-signed sample certificate is on file (proof `surat-sehat-sample`; `raw/evidence/credentials/surat-sehat-sample.pdf`), directly evidencing the per-certificate electronic-signature format. Guest PII in the stored document is not reproduced in any published copy.
 - **E007** — the issuing doctor's SIP (on file; STR/KKI publicly verifiable).
-- **E006** — BBKSDA SE.1658/KSA.9/2024, the regulatory basis making the certificate mandatory.
+- **E006** — BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, the regulatory basis making the certificate mandatory.
 
 See also -> [[credentials/medical-screening]] · -> [[people/dr-ahmad-irwandanu]] · -> [[destinations/kawah-ijen]].

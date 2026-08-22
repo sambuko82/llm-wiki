@@ -92,7 +92,7 @@ See [[sources/competitor-design-analysis-2026-05]] for full analysis.
 |---|---|
 | **Tourist Police-led founder narrative** (Bripka Agung Sambuko / Polpar credential) | None have this |
 | **Verifiable government credentials** with public registry links (NIB, TDUP, HPWKI, BBKSDA) | Others claim "licensed" without specifics |
-| **Ijen health screening explained in detail** (BBKSDA SE.1658/KSA.9/2024, named doctor, Kemenkes link) | Most operators vague on this |
+| **Ijen health screening explained in detail** (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, named doctor, Kemenkes link) | Most operators vague on this |
 | **ISIC Provider partnership** (Provider 259268) | JVTO is the only ISIC volcano-tour provider in East Java |
 | **INDECON ecotourism membership** | None verified |
 | **SHA-256 document anchoring** of credentials | None — forensic-grade legitimacy proof |

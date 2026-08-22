@@ -47,7 +47,7 @@ All packages are **100% private**. No shared groups, no join-in tours. Each book
 | 15 | `bali/ijen-papuma-tumpak-sewu-bromo-4d3n` | 4 Day Ijen, Papuma Beach, Tumpak Sewu & Bromo Expedition from Bali to Surabaya | 4D3N | Y |
 | 16 | `bali/ijen-papuma-tumpak-sewu-bromo-5d4n` | 5 Day Ijen, Papuma Beach, Tumpak Sewu & Bromo Discovery from Bali to Surabaya | 5D4N | Y |
 
-**Summary**: 12 of 16 packages are Ijen-relevant → include the mandatory Ijen health-screening coordination per [[destinations/kawah-ijen]] (a health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/KSA.9/2024). Only `bromo-1d1n`, `bromo-2d1n`, and `taman-safari-prigen-bromo-madakaripura-3d2n` operate without the Ijen health-screening workflow.
+**Summary**: 12 of 16 packages are Ijen-relevant → include the mandatory Ijen health-screening coordination per [[destinations/kawah-ijen]] (a health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). Only `bromo-1d1n`, `bromo-2d1n`, and `taman-safari-prigen-bromo-madakaripura-3d2n` operate without the Ijen health-screening workflow.
 
 ## Pricing Structure
 
@@ -125,7 +125,7 @@ Some packages also have a `1 pax` solo tier (single-occupancy supplement).
 ### Ijen-route additions (Ijen-relevant packages only)
 
 - Gas masks and trekking poles for Ijen Crater hike
-- **Health screening coordination** — a health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/KSA.9/2024 (see [[destinations/kawah-ijen]])
+- **Health screening coordination** — a health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 (see [[destinations/kawah-ijen]])
 
 ### Bromo-route additions (Bromo-inclusive packages only)
 

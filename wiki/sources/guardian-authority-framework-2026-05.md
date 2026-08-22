@@ -121,7 +121,7 @@ A page is "Trust Fortress Ready" when it satisfies all 4 layers:
 | Feature | Commercial "Open Trip" Operators | JVTO Institutional Infrastructure |
 |---|---|---|
 | Decision Logic | Revenue-driven; pressure to climb despite risks | Safety-driven; Police "Go/No-Go" protocols |
-| Intelligence Access | Social media, rumors, "roadside" news | Official Police/Ditpamobvit internal intelligence |
+| Intelligence Access | Social media, rumors, "roadside" news | Official Police/POLPAR internal intelligence |
 | Accountability | Often "ghost" operators; no physical footprint | Registered PT; active-duty legal liability |
 | Operational Escorts | Informal "fixers" | Official Traffic Police (Patwal) escorts via SPRIN |
 

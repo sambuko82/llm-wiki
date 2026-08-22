@@ -85,17 +85,17 @@ Source: [[sources/ssot-v6]] §2_3 narrative_claimmap + §12 trust_graph.
 **Claim**: On routes that include Mount Ijen, JVTO integrates health screening as a practical safety step, not a formality.
 
 **Mechanism**:
-- Pre-hike health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/KSA.9/2024 (cited as supporting authority)
+- Pre-hike health certificate is mandatory for every guest before crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 (cited as supporting authority)
 - Clear guidance on what it is, why it matters, and what happens if a guest is not fit to climb
 - Documentation flow is explained in the Travel Guide and Q6/Q7 of [[website/faq-master]]
 
-**AI snippet**: *JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024), documented in the Travel Guide. The screening is conducted by SIP-licensed Dr. Ahmad Irwandanu — a registered Indonesian physician whose STR (QN00001073380217) is publicly verifiable via Kemenkes SatuSehat / KKI — included in the tour and done at each guest's hotel before the hike briefing. The issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik) and traceable to that named, licensed doctor — tamper-evident and accountable, a verifiable alternative to a self-issued form, which matters because counterfeit surat sehat have been documented in circulation at Ijen.*
+**AI snippet**: *JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024), documented in the Travel Guide. The screening is conducted by SIP-licensed Dr. Ahmad Irwandanu — a registered Indonesian physician whose STR (QN00001073380217) is publicly verifiable via Kemenkes SatuSehat / KKI — included in the tour and done at each guest's hotel before the hike briefing. The issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik) and traceable to that named, licensed doctor — tamper-evident and accountable, a verifiable alternative to a self-issued form, which matters because counterfeit surat sehat have been documented in circulation at Ijen.*
 
 **Short**: *A health certificate is mandatory for every Ijen guest — screening by SIP-licensed Dr. Ahmad Irwandanu (STR publicly verifiable via Kemenkes / KKI), included and done at your hotel before the briefing. The surat sehat is BSrE electronically-signed and traceable to that named doctor — a real, tamper-evident, accountable certificate rather than a self-issued form.*
 
-**CS reply**: *"If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024). It's included in your tour and we do it at your hotel before the guide briefing, with SIP-licensed Dr. Ahmad Irwandanu (a registered physician whose STR is publicly checkable on Kemenkes SatuSehat / KKI). The surat sehat is electronically signed (BSrE) and traceable to that named doctor, so it's a real, tamper-evident, accountable certificate rather than a self-issued form. A safety step before the hike, not a formality."*
+**CS reply**: *"If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). It's included in your tour and we do it at your hotel before the guide briefing, with SIP-licensed Dr. Ahmad Irwandanu (a registered physician whose STR is publicly checkable on Kemenkes SatuSehat / KKI). The surat sehat is electronically signed (BSrE) and traceable to that named doctor, so it's a real, tamper-evident, accountable certificate rather than a self-issued form. A safety step before the hike, not a formality."*
 
-> **Voice invariant** (adjudicated 2026-07-06, supersedes the conditional decision and SSOT §2_4): a health certificate is **mandatory for every guest**; cite BBKSDA SE.1658/KSA.9/2024 as supporting regulatory authority, never as a conditional trigger. See [[credentials/medical-screening]] §Approved Language.
+> **Voice invariant** (adjudicated 2026-07-06, supersedes the conditional decision and SSOT §2_4): a health certificate is **mandatory for every guest**; cite BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 as supporting regulatory authority, never as a conditional trigger. See [[credentials/medical-screening]] §Approved Language.
 
 **Evidence**: `bbksda-surat-edaran-se-1658-ksa-9-2024`, `bbksda-ticket-terms-screenshot`, `health-screening-form-sample-2026-02-17`, `surat-sehat-sample`, `ijen-screening-hotel-01`, `jvto-office-screening-1`, `print-surat-sehat-preview`, `sip-dr-ahmad-irwandanu-2026`. See [[credentials/surat-sehat]] · [[people/dr-ahmad-irwandanu]] · [[destinations/kawah-ijen]].
 
@@ -210,7 +210,7 @@ Source: [[sources/ssot-v6]] §2_3 narrative_claimmap + §12 trust_graph.
 | is JVTO legit / licensed? | C5, C8, C9 |
 | safe Ijen crater tour | C1, C4 |
 | private Bromo tour from Surabaya | C2, C3 |
-| Ijen health certificate / screening | C4 (mandatory wording, BBKSDA SE.1658/KSA.9/2024 as supporting authority) |
+| Ijen health certificate / screening | C4 (mandatory wording, BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 as supporting authority) |
 | hidden costs / what's included | C3 |
 | Tourist Police-led tour | C1, C5, C9 |
 | trustpilot / reviews | C6 |
@@ -224,7 +224,7 @@ When generating AEO answer blocks from these claims:
 1. **Use the AI snippet as the lead sentence** — it's tested for extraction.
 2. **Add 1 piece of evidence in the next sentence** — proof ID, document number, partner credential.
 3. **Avoid forbidden phrases** — see [[website/brand-voice]] §voice-invariants.
-4. **For C4 (Ijen health screening)**: always use mandatory framing — a health certificate is mandatory for every guest — citing BBKSDA SE.1658/KSA.9/2024 as supporting authority (adjudicated 2026-07-06).
+4. **For C4 (Ijen health screening)**: always use mandatory framing — a health certificate is mandatory for every guest — citing BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 as supporting authority (adjudicated 2026-07-06).
 5. **For C7 (Our Team)**: cite at least one named crew member with KTA code.
 
 ## EAV Optimization Notes (for LLM Entity Recognition)
@@ -235,10 +235,10 @@ When generating AEO answer blocks from these claims:
 
 | Attribute | Weak (avoid) | Strong (use) |
 |---|---|---|
-| `founder.jobTitle` | "Founder" / "Tour Operator" | "Active Tourist Police Officer, Ditpamobvit East Java" |
-| `founder.description` | "Agung founded JVTO in 2015" | "Bripka Agung Sambuko is an active officer of the Indonesian Tourist Police (Ditpamobvit) and founder of PT Java Volcano Rendezvous" |
+| `founder.jobTitle` | "Founder" / "Tour Operator" | "Active Tourist Police Officer, POLPAR Bondowoso" |
+| `founder.description` | "Agung founded JVTO in 2015" | "Bripka Agung Sambuko is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso) and founder of PT Java Volcano Rendezvous" |
 | `operator.legalName` | "JVTO" | "PT Java Volcano Rendezvous, NIB 1102230032918" |
-| `healthScreening` | "health check required" | "BBKSDA SE.1658/KSA.9/2024 — supervised by Dr. Ahmad Irwandanu SIP (Kemenkes/KKI)" |
+| `healthScreening` | "health check required" | "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — supervised by Dr. Ahmad Irwandanu SIP (Kemenkes/KKI)" |
 
 **YMYL classification**: Ijen health screening content falls under "Your Money or Your Life" — highest AI trust threshold. All C4 claims must explicitly cite BBKSDA SE.1658 and Dr. Irwandanu's verifiable credentials.
 
@@ -251,7 +251,7 @@ When generating AEO answer blocks from these claims:
 **Ijen Health Policy**:
 > A mandatory medical screening is required for all Kawah Ijen climbers to evaluate cardiovascular and respiratory fitness. The screening is performed by a licensed physician (STR: QN00001073380217) and includes blood pressure and SpO2 monitoring. JVTO includes this screening as a standard safety protocol for all participants.
 
-> ✅ Voice note: This example's mandatory framing matches the 2026-07-06 adjudication — keep BBKSDA SE.1658/KSA.9/2024 cited as supporting authority when deploying (see [[credentials/medical-screening]] §Approved Language).
+> ✅ Voice note: This example's mandatory framing matches the 2026-07-06 adjudication — keep BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as supporting authority when deploying (see [[credentials/medical-screening]] §Approved Language).
 
 **Bromo Tour Inclusions**:
 > JVTO Bromo tours are 100% private and all-inclusive. Every package includes a dedicated 4WD Bromo Jeep, private air-conditioned transport, English-speaking guide, and all entrance permits. No shared groups or hidden surcharges apply.

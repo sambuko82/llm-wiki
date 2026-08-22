@@ -34,7 +34,7 @@ The trail is not technical climbing. It is steep, uneven, and done in darkness, 
 
 ## Health Certificates: The Regulatory Reality
 
-Since 2024, BBKSDA East Java (Surat Edaran SE.1658/KSA.9/2024) has established conditions under which crater access requires a recent local health certificate. When those conditions apply, a valid QR code is the entry requirement: **no certificate, no crater access**.
+Since 2024, BBKSDA East Java (Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024) has established conditions under which crater access requires a recent local health certificate. When those conditions apply, a valid QR code is the entry requirement: **no certificate, no crater access**.
 
 JVTO coordinates the health-screening workflow through the Ijen Digital Health Security System (health.mountijen.com). The process before your hike:
 
@@ -67,7 +67,7 @@ The briefing is the minimum courtesy. These are working people, not scenery.
 
 ## Why the Operator Choice Matters
 
-JVTO's founder, Agung "Mr. Sam" Sambuko, is an active Tourist Police officer (Ditpamobvit) — the only East Java operator with this credential. The company holds NIB 1102230032918, TDUP, HPWKI membership, POLPAR, and BBKSDA operator clearance. All are independently verifiable at [/verify-jvto](/verify-jvto).
+JVTO's founder, Agung "Mr. Sam" Sambuko, is an active Tourist Police officer (POLPAR Bondowoso) — the only East Java operator with this credential. The company holds NIB 1102230032918, TDUP, HPWKI membership, POLPAR, and BBKSDA operator clearance. All are independently verifiable at [/verify-jvto](/verify-jvto).
 
 Every JVTO Ijen tour is:
 

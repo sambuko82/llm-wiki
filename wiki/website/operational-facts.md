@@ -80,7 +80,7 @@ Source: [[sources/ijen-safety-protocol]]
 - **Health screening location**: Nurse visits guest's hotel the evening before the hike (Bondowoso / Banyuwangi area)
 - **Trek difficulty**: Moderate — ~1.5–2 hours each way; steep rocky trail
 - **Gas mask**: Provided by JVTO as standard inclusion on all Ijen-relevant packages
-- **No valid health certificate = no crater-zone access** (per BBKSDA SE.1658/KSA.9/2024)
+- **No valid health certificate = no crater-zone access** (per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024)
 
 ---
 

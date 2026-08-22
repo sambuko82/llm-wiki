@@ -35,7 +35,7 @@ Most tourists don't think about permits until they're at the gate. A licensed op
 | Requirement | Detail | Cost | Included by JVTO? |
 |---|---|---|---|
 | Park entrance ticket | Required for all visitors — Paltuding gate | IDR 75,000/person (foreign tourist) | Yes |
-| Health certificate (surat sehat) | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). Checked at the crater access gate. | IDR 35,000/person | Yes — coordinated by JVTO |
+| Health certificate (surat sehat) | Mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). Checked at the crater access gate. | IDR 35,000/person | Yes — coordinated by JVTO |
 | Local guide | Required by park management for crater zone access | IDR 250,000/unit | Yes |
 | Gas mask | Required for crater descent and sulfur area | IDR 55,000/person | Yes |
 | Ijen certificate (optional) | Completion certificate at Paltuding | IDR 35,000/person | Yes |
@@ -91,7 +91,7 @@ Every fee listed in the tables above is included in JVTO package prices. Guests 
 In total, JVTO packages cover:
 
 - All park entrance tickets (every destination)
-- Ijen health-screening coordination (mandatory, BBKSDA SE.1658/KSA.9/2024)
+- Ijen health-screening coordination (mandatory, BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024)
 - Gas masks and headlamps at Ijen
 - 4WD jeep at Bromo
 - Local guides at all destinations that require or recommend them
@@ -126,7 +126,7 @@ Watch for these when evaluating East Java tour operators:
 - **No BBKSDA clearance mentioned** — operators working inside Ijen or Bromo without clearance are operating in a grey area
 - **"Driver only" or unbundled transport** — operators offering car-only services in conservation areas may not hold the permits required for guided access
 - **Generic guide assignment** — if your "Ijen guide" doesn't hold HPWKI certification, they haven't completed BBKSDA-supervised safety training (SAR + emergency medical response)
-- **No health-screening coordination for Ijen** — if an operator skips this entirely, they are either unaware of or non-compliant with BBKSDA SE.1658/KSA.9/2024
+- **No health-screening coordination for Ijen** — if an operator skips this entirely, they are either unaware of or non-compliant with BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024
 
 ---
 

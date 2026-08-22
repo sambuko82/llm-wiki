@@ -29,13 +29,13 @@ Guests can verify the license independently before booking.
 
 ## Why "Mandatory," Not "Conditional"
 
-> **Voice invariant — critical (adjudicated 2026-07-06, supersedes the 2026-07-05 conditional decision and the [[sources/ssot-v6]] §2_4 conditional framing)**: a health certificate is **mandatory for every guest** before Kawah Ijen crater entry. BBKSDA SE.1658/KSA.9/2024 is cited as supporting regulatory authority/evidence, not as a conditional trigger. JVTO **coordinates** the mandatory screening workflow — it does not unilaterally impose the rule, but the rule applies to every guest, not conditionally.
+> **Voice invariant — critical (adjudicated 2026-07-06, supersedes the 2026-07-05 conditional decision and the [[sources/ssot-v6]] §2_4 conditional framing)**: a health certificate is **mandatory for every guest** before Kawah Ijen crater entry. BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 is cited as supporting regulatory authority/evidence, not as a conditional trigger. JVTO **coordinates** the mandatory screening workflow — it does not unilaterally impose the rule, but the rule applies to every guest, not conditionally.
 
 Approved phrasings:
 
 - ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry."
-- ✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024."
-- ✅ "Health screening is mandatory under BBKSDA SE.1658/KSA.9/2024, cited here as supporting authority."
+- ✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
+- ✅ "Health screening is mandatory under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, cited here as supporting authority."
 
 Forbidden:
 
@@ -44,14 +44,14 @@ Forbidden:
 
 ## Regulatory Basis
 
-- **BBKSDA Surat Edaran SE.1658/KSA.9/2024** — regulatory screening requirement for Ijen crater access (`bbksda-surat-edaran-se-1658-ksa-9-2024` proof asset)
+- **BBKSDA Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024** — regulatory screening requirement for Ijen crater access (`bbksda-surat-edaran-se-1658-ksa-9-2024` proof asset)
 - **BBKSDA ticket terms** at tiket.bbksdajatim.org — health certificate required for crater access (`bbksda-ticket-terms-screenshot`)
 
 See [[credentials/trust-signals]] for full BBKSDA proof chain.
 
 ## Screening Protocol
 
-JVTO coordinates the mandatory protocol per **Ijen Digital Health Security System** (https://health.mountijen.com), under BBKSDA SE.1658/KSA.9/2024.
+JVTO coordinates the mandatory protocol per **Ijen Digital Health Security System** (https://health.mountijen.com), under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.
 
 ### Process (4 steps)
 

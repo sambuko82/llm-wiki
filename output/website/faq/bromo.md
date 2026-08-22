@@ -93,7 +93,7 @@ Yes. The 3 Day Bromo & Ijen Volcano Discovery departs from Bali and returns to B
 
 ### Can I combine Bromo with Kawah Ijen in one tour?
 
-Yes. Most JVTO multi-destination packages combine both. From Surabaya, the shortest combined route is the 3 Day Ijen, Bromo & Madakaripura, starting at IDR 3,570,000/person (2 pax). From Bali, the 3 Day Bromo & Ijen returns you to Bali, starting at IDR 4,050,000/person (2 pax). Ijen-inclusive packages add gas masks, trekking poles, and health-screening coordination for the Ijen night hike when BBKSDA access rules require it — this coordination applies to the Ijen leg only and does not affect the Bromo segment. See [[products/packages-overview]].
+Yes. Most JVTO multi-destination packages combine both. From Surabaya, the shortest combined route is the 3 Day Ijen, Bromo & Madakaripura, starting at IDR 3,570,000/person (2 pax). From Bali, the 3 Day Bromo & Ijen returns you to Bali, starting at IDR 4,050,000/person (2 pax). Ijen-inclusive packages add gas masks, trekking poles, and health-screening coordination for the Ijen night hike as mandated for every guest by BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — this coordination applies to the Ijen leg only and does not affect the Bromo segment. See [[products/packages-overview]].
 
 ---
 

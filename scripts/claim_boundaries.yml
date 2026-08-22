@@ -69,8 +69,28 @@ boundaries:
     pattern: "(?i)(mandatory and non-negotiable|no valid qr.{0,12}no access)"
     # Safe when the same line attributes the rule to BBKSDA / access rules rather than to JVTO.
     unless: ["bbksda", "not ours", "access rule", "that rule is", "se.1658"]
-    message: "Medical screening stated as a universal JVTO rule rather than the conditional BBKSDA rule."
-    fix: "Conditional: screening is included; BBKSDA access rules may require/verify completion under current rules."
+    message: "Medical screening stated as JVTO's own rule rather than the BBKSDA requirement JVTO operates under."
+    fix: "Attribute the requirement: a health certificate is mandatory for every guest before crater entry under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024; JVTO includes and coordinates the screening. Never frame it as conditional or threshold-based (superseded 2026-07-06), and never as a rule JVTO itself imposes."
+  - id: MEDICAL-CONDITIONAL
+    # The 2026-07-06 adjudication made Ijen screening mandatory for every guest and
+    # retired every threshold-conditional phrasing. Nothing enforced that, so the old
+    # framing survived in published copy for six weeks and kept being reintroduced.
+    # This rule is the guard; policies.json forbidden_phrases is the statement of intent.
+    pattern: "(?i)(thresholds? apply|can require a (recent|health)|(access rules|directives) require (it|a )|whether and when it applies)"
+    # Lines that quote the retired phrasing in order to ban it — denylist rows, "avoid"
+    # columns, forbidden_phrases payloads — are the point, not a violation.
+    unless: ["❌", "superseded", "forbidden", "never", "avoid", "deprecated", "do not", "retired"]
+    message: "Retired conditional/threshold framing for Ijen health screening (superseded 2026-07-06)."
+    fix: "A health certificate is mandatory for every guest before Kawah Ijen crater entry, under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024; JVTO includes and coordinates the screening. Cite the circular as supporting authority, never as a conditional trigger."
+  - id: INCORPORATION-YEAR
+    # DEC-002 (owner, 2026-08-03) drops the PT incorporation year everywhere: the
+    # 2016-01-01 date has no authoritative AHU document on file, only a generic
+    # registry search URL. Nothing enforced that either, so three published pages
+    # kept asserting it — one of them contradicting its own next paragraph.
+    pattern: "(?i)(incorporat\\w+|established|founded)[^.\\n]{0,60}(2016-01-01|in 2016|on 2016)|2016-01-01[^.\\n]{0,40}incorporat"
+    unless: ["❌", "superseded", "forbidden", "never", "avoid", "deprecated", "do not", "no incorporation year", "dec-002", "dropped", "not asserted"]
+    message: "Asserts a PT incorporation year. DEC-002 drops it pending a verifiable AHU record."
+    fix: "State the legal entity via NIB 1102230032918 + AHU-0023020 with no year. Use 2015 for brand/guesthouse history and 2023-02-11 for TDUP issuance."
   - id: ISIC-PARTNER
     pattern: "(?i)isic.{0,40}?(official provider listing|as a partner|is a partner)"
     message: "ISIC asserted as partner / official provider listing without direct provider evidence."

@@ -15,7 +15,7 @@ Six things that make JVTO operationally different from other East Java volcano t
 
 ## 1. Police-Led Safety Authority
 
-JVTO's founder, Bripka Agung Sambuko, is an active officer in Ditpamobvit — the Indonesian National Police directorate responsible for security at designated vital objects, including the Ijen Crater area. Tourist safety at Ijen is his professional jurisdiction, not a personal interest.
+JVTO's founder, Bripka Agung Sambuko, is an active officer in Polisi Pariwisata (POLPAR) Bondowoso — the Indonesian National Police tourist-safety unit under Polres Bondowoso, whose area includes the Ijen Crater. Tourist safety at Ijen is his professional jurisdiction, not a personal interest.
 
 No other East Java volcano tour operator is led by an active Tourist Police officer. Three independent press articles (Detik.com 2021-03-14, Radar Jember 2021-03-24, Radar Jember 2021-05-27) name Bripka Agung Sambuko in operational Tourist Police duties across the Ijen and Bondowoso area — this is not self-reported.
 
@@ -47,11 +47,11 @@ What is included is written on the official tour page and the E-Voucher PDF. Wha
 
 ## 4. Ijen Health-Screening Coordination
 
-On itineraries that include Mount Ijen, JVTO coordinates a health-screening step when BBKSDA access rules require it. This is not a JVTO-imposed formality — it is a regulatory requirement under BBKSDA Surat Edaran SE.1658/KSA.9/2024.
+On itineraries that include Mount Ijen, JVTO coordinates a health-screening step as mandated for every guest by BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. This is not a JVTO-imposed formality — it is a regulatory requirement under BBKSDA Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024.
 
 JVTO coordinates the clinic workflow through Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI, independently verifiable at satusehat.kemkes.go.id/sdmk). The process issues a BSrE-signed surat sehat (health certificate) — electronically signed (Balai Sertifikasi Elektronik) and traceable to the doctor's SIP — and a valid certificate is required at the crater access gate. Oxygen saturation, blood pressure, heart rate, and respiratory history are recorded. No valid health certificate means no crater-zone access — that rule is BBKSDA's, not ours.
 
-**Verifiable credential**: BBKSDA SE.1658/KSA.9/2024 · Dr. Ahmad Irwandanu SIP at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 · Full protocol at /travel-guide/ijen-health-screening
+**Verifiable credential**: BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 · Dr. Ahmad Irwandanu SIP at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 · Full protocol at /travel-guide/ijen-health-screening
 
 ---
 

@@ -23,7 +23,7 @@ tour_url: /tours/from-bali/bromo-ijen-3d2n
 | Day 2 itinerary | Bromo sunrise (4WD jeep) → Madakaripura → Bondowoso → health screening | Provided in prompt | 2026-05-18 | None |
 | Day 3 itinerary | Midnight Ijen → descent → Ketapang–Gilimanuk ferry → Bali | Provided in prompt | 2026-05-18 | None |
 | Health screening timing | Day 2 evening (before Day 3 midnight Ijen climb) | Provided in prompt | 2026-05-18 | None |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | faq-master.md:58 | — | Low |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | faq-master.md:58 | — | Low |
 | Ferry (outbound) | Gilimanuk (Bali) → Ketapang (Java) — Day 1 | Provided in prompt | 2026-05-18 | None |
 | Ferry (return) | Ketapang (Java) → Gilimanuk (Bali) — Day 3 | Provided in prompt | 2026-05-18 | None |
 | Start and end point | Bali (Bali→Bali loop) | Confirmed in prompt | 2026-05-18 | None |

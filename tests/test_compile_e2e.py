@@ -59,7 +59,7 @@ def test_e2e_happy_path(tmp_path):
     assert manifest["validation"]["F4"] == "pass"
     # Log was appended
     log_text = (work / "wiki" / "log.md").read_text(encoding="utf-8")
-    assert "compile | trust-bundle v0.1.0" in log_text
+    assert "compile | trust-bundle/v1.0" in log_text
 
 
 def test_e2e_strict_fail_writes_nothing(tmp_path):

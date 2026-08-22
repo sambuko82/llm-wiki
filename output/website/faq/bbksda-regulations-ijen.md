@@ -13,7 +13,7 @@ Balai Besar Konservasi Sumber Daya Alam (BBKSDA) Jawa Timur regulates all visits
 
 ### Why does BBKSDA require a health certificate for Kawah Ijen?
 
-BBKSDA requires a health clearance certificate (surat sehat) under Surat Edaran SE.1658/KSA.9/2024 to mitigate cardiovascular and respiratory risks at high altitude (2,386 m) under potential exposure to sulfur gases. The certificate verifies that the visitor's blood pressure, heart rate, oxygen saturation, and respiratory history meet the safety thresholds for the night hike. JVTO coordinates the clinic screening workflow with SIP-licensed Medical Officer Dr. Ahmad Irwandanu. Verifiable medical coordinator Dr. Ahmad Irwandanu SIP (satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217).
+BBKSDA requires a health clearance certificate (surat sehat) under Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024 to mitigate cardiovascular and respiratory risks at high altitude (2,386 m) under potential exposure to sulfur gases. The certificate verifies that the visitor's blood pressure, heart rate, oxygen saturation, and respiratory history meet the safety thresholds for the night hike. JVTO coordinates the clinic screening workflow with SIP-licensed Medical Officer Dr. Ahmad Irwandanu. Verifiable medical coordinator Dr. Ahmad Irwandanu SIP (satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217).
 
 ### What happens if a visitor fails the BBKSDA-mandated health screening?
 

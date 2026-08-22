@@ -29,10 +29,10 @@ JVTO began as a Bondowoso guesthouse in 2015. The Booking.com Guest Review Award
 ## B. Tourist Police Leadership (C1, C5)
 
 ### Is JVTO's founder a Tourist Police officer?
-Yes. Bripka Agung Sambuko is an active officer of Ditpamobvit East Java (Indonesian Tourist Police). Active-duty status is independently confirmed by Detik.com (2021-03-14) and Radar Jember (2021-03-24) — not self-reported.
+Yes. Bripka Agung Sambuko is an active officer of POLPAR Bondowoso (Indonesian Tourist Police). Active-duty status is independently confirmed by Detik.com (2021-03-14) and Radar Jember (2021-03-24) — not self-reported.
 
 ### What is the Tourist Police (Polpar)?
-Ditpamobvit is an Indonesian National Police unit assigned to tourist areas. JVTO's founder, Bripka Agung Sambuko, serves with Ditpamobvit East Java. His unit's formation and Ijen operations are documented in four independent press articles.
+POLPAR Bondowoso is an Indonesian National Police unit assigned to tourist areas. JVTO's founder, Bripka Agung Sambuko, serves with POLPAR Bondowoso. His unit's formation and Ijen operations are documented in four independent press articles.
 
 ### What does Police-led mean operationally for guests?
 Every route, safety rule, and written policy is set by someone who answers to police protocol. SPRIN documents (SPRIN WAL TRAVEL 2024-02-12, SHA-256 anchored) confirm JVTO's formal police cooperation framework.
@@ -68,7 +68,7 @@ Pricing is per-person by group size, confirmed before deposit. The e-voucher is 
 ## E. Ijen Health Screening (C4)
 
 ### Does JVTO arrange health screening for Kawah Ijen?
-For Ijen-inclusive packages, JVTO coordinates health-screening when BBKSDA SE.1658/KSA.9/2024 access rules require it. Screening is conducted by Dr. Ahmad Irwandanu (SIP-credentialed). Gas masks and trekking poles are standard inclusions on all Ijen routes.
+For Ijen-inclusive packages, JVTO coordinates the health screening that BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 makes mandatory for every guest before crater entry. Screening is conducted by Dr. Ahmad Irwandanu (SIP-credentialed). Gas masks and trekking poles are standard inclusions on all Ijen routes.
 
 ### Who is Dr. Ahmad Irwandanu?
 Dr. Ahmad Irwandanu is JVTO's licensed medical officer for Ijen health-screening coordination. His SIP credentials are publicly verifiable at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 and kki.go.id/cekdokter/form before booking.

@@ -54,7 +54,7 @@ def validate(sources) -> list[dict]:
     )
     # conditional/threshold framing is forbidden (adjudicated 2026-07-06): the
     # Ijen health certificate is mandatory for every guest, with BBKSDA
-    # SE.1658/KSA.9/2024 cited as supporting authority, not a trigger.
+    # SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as supporting authority, not a trigger.
     health_conditional_bad = bool(
         re.search(r"thresholds?\s+apply", ov, re.I)
         or re.search(r"health[^.\n]{0,25}conditional", ov, re.I)
@@ -105,7 +105,7 @@ def validate(sources) -> list[dict]:
             findings.append(_finding(
                 "PKG-07", ERROR, pid, "health_screening",
                 "Ijen package must state health screening is mandatory for every "
-                "guest (BBKSDA SE.1658/KSA.9/2024 as supporting authority) and must "
+                "guest (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 as supporting authority) and must "
                 "not use conditional/threshold framing"))
 
         # PKG-08 Bali-origin packages require ferry inclusion

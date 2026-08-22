@@ -52,7 +52,7 @@ Rendered as a summary table.
 | Duration | DB → `tours.duration` | "5 Days / 4 Nights" |
 | Destinations | DB → `tours.destinations[]` | Listed |
 | Group Type | Static | "100% Private — dedicated vehicle, driver, guide" |
-| Health Screening | Static | "Health certificate mandatory for every guest (BBKSDA SE.1658/KSA.9/2024); screening coordinated by JVTO" |
+| Health Screening | Static | "Health certificate mandatory for every guest (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024); screening coordinated by JVTO" |
 
 ---
 
@@ -80,7 +80,7 @@ Rendered as a summary table.
 | Entrance fees and permits | Static (Policy) | All confirmed itinerary sites |
 | Bromo 4WD Jeep | Static (Policy) | Included on Bromo routes; max ±4 guests per jeep |
 | Gas mask and trekking poles | Static (Policy) | Provided by JVTO for Ijen crater hike |
-| Health screening coordination | Static (Policy) | "Health certificate mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024); JVTO coordinates the mandatory clinic workflow" |
+| Health screening coordination | Static (Policy) | "Health certificate mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024); JVTO coordinates the mandatory clinic workflow" |
 | Daily mineral water | Static (Policy) | In vehicle for all land sectors |
 | JVTO travel T-shirt | Static (Policy) | 1 per participant |
 | Dedicated crew | Static (Policy) | Driver-guide (1–3 pax) or driver + escort guide (4–11 pax) |
@@ -116,7 +116,7 @@ Rendered as a summary table.
 > CONDITIONAL: show only when `ijen_relevant: true`
 
 **Approved display text:**
-"A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024. JVTO coordinates the mandatory clinic workflow. Gas masks are provided by JVTO."
+"A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. JVTO coordinates the mandatory clinic workflow. Gas masks are provided by JVTO."
 
 ---
 

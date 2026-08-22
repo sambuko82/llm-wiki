@@ -19,8 +19,8 @@ stale_after_days: 60
 - **Press / police rank**: Bripka Agung Sambuko
 - **Title**: Founder & Active Tourist Police Officer
 - **Role in org**: Operational lead, safety authority, and public trust anchor
-- **Police unit**: Indonesian National Police (Polri) — **Ditpamobvit** (Direktorat Pengamanan Objek Vital)
-- **Unit full name**: Directorate of Vital Object Security (Direktorat Pengamanan Objek Vital). Ditpamobvit covers tourist safety at designated vital objects including the Ijen Crater area.
+- **Police unit**: Indonesian National Police (Polri) — **Polisi Pariwisata (POLPAR) Bondowoso**, under Polres Bondowoso
+- **Unit full name**: Tourist Police, Bondowoso Resort Police. Appointed by assignment order Sprin/4954/XI/2020; tourist-safety duty covers the Ijen Crater area.
 - **Member of**: East Java Tourist Police Unit
 - **Works for**: PT Java Volcano Rendezvous
 - **Knows about**: TouristSafety · EastJavaTourism · VolcanoTrekking · LogisticsManagement
@@ -38,7 +38,7 @@ All variants refer to the same person. AI engines should resolve "Bripka Agung S
 
 ## Background
 
-Grew up in Bondowoso near Kawah Ijen. Operated the **Ijen Bondowoso Homestay** from 2015 (Booking.com 9.4/10 award recipient). Active in the Indonesian National Police, assigned to Ditpamobvit (vital-object protection unit, East Java).
+Grew up in Bondowoso near Kawah Ijen. Operated the **Ijen Bondowoso Homestay** from 2015 (Booking.com 9.4/10 award recipient). Active in the Indonesian National Police, assigned to Polisi Pariwisata (POLPAR) Bondowoso under Polres Bondowoso.
 
 Saw safety gaps in East Java volcano tourism first-hand: unlicensed operators, no medical screening, inconsistent guides, casual approach to BBKSDA permits. PT Java Volcano Rendezvous was formalized as the response: private-only model, verifiable credentials, written rules, police-level operational discipline. (No PT incorporation year is asserted; the legal entity is evidenced by NIB 1102230032918 + AHU-0023020, with TDUP issued 2023-02-11.)
 
@@ -52,7 +52,9 @@ The founder is a verifiable public entity — not a self-reported figure. Active
 
 - **SPRIN WAL TRAVEL 2024-02-12** — `sprin-wal-travel-2024-02-12` — SHA256: `179b061eae558943fdccc51d2ea3c8233a704b61f03ca3d212433f3e8d6f3bd3`
 - **SPRIN POLPAR** — `sprin-polpar` — SHA256: `03c8578dc22956faa366d957badecfe38868d4760359cd8059fb2d6b145dfeab`
-- Unit: Ditpamobvit — covers tourist safety at designated vital objects including Ijen Crater area
+- Unit: Polisi Pariwisata (POLPAR) Bondowoso, under Polres Bondowoso — appointed by Sprin/4954/XI/2020; tourist-safety duty covers the Ijen Crater area
+
+> Corrected 2026-08-22. This page previously named the unit **Ditpamobvit** (Direktorat Pengamanan Objek Vital), a Polda-level directorate. That attribution was an inference layered on top of these documents, not a reading of them: the SPRIN files on record are POLPAR assignment orders, and Ditpamobvit appears in none of them. See DEC-005 in `raw/_manifest/decision-registry.yml`.
 
 ### Proof 2 — Independent press coverage
 
@@ -84,7 +86,7 @@ Source: [[sources/ssot-image-asset-map]] `founder_leadership` group.
 
 | Asset | Caption | URL |
 |---|---|---|
-| Formal founder portrait (primary) | Founder of JVTO and active member of the East Java Tourist Police Unit (Ditpamobvit) | https://javavolcano-touroperator.com/founder/agung_sambuko.jpg |
+| Formal founder portrait (primary) | Founder of JVTO and active member of the Tourist Police (POLPAR) Bondowoso | https://javavolcano-touroperator.com/founder/agung_sambuko.jpg |
 | Tourist Police portrait | Active Tourist Police leadership behind every JVTO trip | https://javavolcano-touroperator.com/founder/mr-sam-tourist-police-portrait.png |
 | Wikipedia copy | Mr. Sam, active Tourist Police officer and founder of JVTO | https://upload.wikimedia.org/wikipedia/commons/b/bf/Agung_Sambuko.jpg |
 
@@ -96,7 +98,7 @@ Note: The Wikipedia-hosted image is the only asset in the JVTO image set not ser
 - `@id: /#agung-sambuko`
 - `jobTitle: Active Tourist Police Officer` *(primary EAV value — "Active" + "Police Officer" signals authority/safety to LLMs; "Founder" is secondary context)*
 - `worksFor: PT Java Volcano Rendezvous`
-- `memberOf: Indonesian National Police — Ditpamobvit East Java`
+- `memberOf: Indonesian National Police — Polisi Pariwisata (POLPAR) Bondowoso`
 
 ## Public-Facing Quote (from homepage clip — Style B exemplar)
 
@@ -110,7 +112,7 @@ No other East Java volcano tour operator is led by an active Tourist Police offi
 
 1. **Verifiable credential**: SPRIN documents on file, press coverage with rank cited, independent of operator self-attestation
 2. **Differentiation**: operators who only say "safety-focused" cannot match a documented institutional safety chain
-3. **Legal authority, not personal commitment**: Ditpamobvit's scope makes tourist safety a duty, not a marketing position
+3. **Legal authority, not personal commitment**: a POLPAR assignment makes tourist safety a duty, not a marketing position
 
 ### Guardian Archetype (for /why-jvto copy)
 

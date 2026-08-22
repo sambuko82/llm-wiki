@@ -19,7 +19,7 @@ tour_url: /tours/from-surabaya/ijen-bromo-madakaripura-4d3n
 | `reviewCount` (Trustpilot) | `51` | SSOT pre-loaded 2026-05-18 | 2026-05-18 | **High** |
 | Itinerary Day 1–4 | SUB→Bondowoso·Ijen·Bromo+Madakaripura→SUB city hotel→airport | user-supplied brief 2026-05-18 | — | None |
 | Hotels | Day 1: Riverside Homestay · Day 2: Joglo Kecombrang Bromo · Day 3: Holiday Inn Express Surabaya | user-supplied brief 2026-05-18 | — | Low |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | SSOT pre-loaded 2026-05-18 | — | Low |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | SSOT pre-loaded 2026-05-18 | — | Low |
 | FAQ health-screening wording | Conditional (health_wording_mode:conditional) | matching ijen-bromo-madakaripura-3d2n reference | — | None |
 | NIB in provider | `1102230032918` | SSOT pre-loaded 2026-05-18 | — | None |
 | Inclusion list | Private transport, crew, 3 nights + breakfast, fees, jeep, gas masks, trekking poles, screening, water, T-shirt | user-supplied brief 2026-05-18 | — | Low |

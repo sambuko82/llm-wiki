@@ -13,7 +13,7 @@ voice: Style B
 
 Six things that separate JVTO from every other operator in East Java.
 
-We are a licensed private tour operator led by an active Tourist Police officer — Bripka Agung Sambuko of Ditpamobvit, East Java. Every claim on this page is verifiable. Start at /verify-jvto if you want the proof before you read the copy.
+We are a licensed private tour operator led by an active Tourist Police officer — Bripka Agung Sambuko of POLPAR Bondowoso, East Java. Every claim on this page is verifiable. Start at /verify-jvto if you want the proof before you read the copy.
 
 ---
 
@@ -37,7 +37,7 @@ Trustpilot, Google Maps, and TripAdvisor reviews organized by theme — not a qu
 
 ### Our Story
 
-How a homestay in Bondowoso became a licensed tour operator. Mr. Sam started with a guesthouse in 2015, saw safety gaps in East Java volcano tourism first-hand, and built something different. The evidence chain — Booking.com 2015, the Stefan Loose guidebook, PT incorporation 2016, TDUP formalization 2023 — is all documented.
+How a homestay in Bondowoso became a licensed tour operator. Mr. Sam started with a guesthouse in 2015, saw safety gaps in East Java volcano tourism first-hand, and built something different. The evidence chain — Booking.com 2015, the Stefan Loose guidebook, PT registration at AHU, TDUP formalization 2023 — is all documented.
 
 → [Our Story](/why-jvto/our-story)
 

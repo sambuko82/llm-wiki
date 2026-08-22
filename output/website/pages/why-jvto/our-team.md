@@ -22,7 +22,7 @@ No anonymous freelancers. No marketplace crew.
 **Agung "Mr. Sam" Sambuko**
 Founder, Operational Lead, Active Tourist Police Officer
 
-Mr. Sam is an active officer in Ditpamobvit — the Indonesian National Police directorate for security at vital tourist objects, including the Ijen Crater area. He is the operational authority behind every JVTO route decision and safety call. His police status is independently documented in three press articles (Detik.com 2021-03-14, Radar Jember 2021-03-24, Radar Jember 2021-05-27) and in SPRIN police documents on file.
+Mr. Sam is an active officer in POLPAR Bondowoso — the Indonesian National Police directorate for security at vital tourist objects, including the Ijen Crater area. He is the operational authority behind every JVTO route decision and safety call. His police status is independently documented in three press articles (Detik.com 2021-03-14, Radar Jember 2021-03-24, Radar Jember 2021-05-27) and in SPRIN police documents on file.
 
 He founded JVTO from a guesthouse in Bondowoso in 2015, later formalized it as PT Java Volcano Rendezvous (TDUP issued 2023-02-11; no incorporation year is asserted), and built the private-only model in direct response to safety gaps he observed in the field as a Tourist Police officer.
 
@@ -39,7 +39,7 @@ Dr. Irwandanu holds a valid SIP (Surat Izin Praktik) issued by Kemenkes RI. His 
 - SatuSehat SDMK: https://satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217
 - KKI (Konsil Kedokteran Indonesia): https://www.kki.go.id/cekdokter/form
 
-When BBKSDA access rules require a health certificate for Ijen crater access, Dr. Irwandanu issues the BSrE-signed surat sehat (health certificate) required at the gate. The certificate carries his SIP number and a BSrE (Balai Sertifikasi Elektronik) electronic signature traceable to it, and a valid certificate is checked by BBKSDA at the point of entry. Based in Bondowoso, East Java.
+Every guest needs a health certificate for Ijen crater access under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, and Dr. Irwandanu issues the BSrE-signed surat sehat presented at the gate. The certificate carries his SIP number and a BSrE (Balai Sertifikasi Elektronik) electronic signature traceable to it, and a valid certificate is checked by BBKSDA at the point of entry. Based in Bondowoso, East Java.
 
 ---
 

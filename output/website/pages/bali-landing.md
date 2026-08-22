@@ -25,7 +25,7 @@ Licensed operator NIB 1102230032918 · Trustpilot 4.8/5 (51 reviews) · Founded 
 
 ## Lead Paragraph
 
-Every JVTO Bali package is 100% private — your group, your vehicle, your schedule. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included in every package. Mr. Sam, the founder, is an active officer of the Indonesian Tourist Police (Ditpamobvit East Java): every route, safety decision, and written rule traces back to someone who answers to police protocol. What's included is written before you book. What it costs is confirmed before you pay.
+Every JVTO Bali package is 100% private — your group, your vehicle, your schedule. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included in every package. Mr. Sam, the founder, is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso): every route, safety decision, and written rule traces back to someone who answers to police protocol. What's included is written before you book. What it costs is confirmed before you pay.
 
 ---
 
@@ -66,7 +66,7 @@ The only Bali-return package. Cross to East Java on Day 1, reach Bromo side for 
 **3 Day Ijen, Bromo & Madakaripura — Bali to Surabaya**
 Ijen first, Bromo second. Cross to Banyuwangi on Day 1 for Ijen staging. Day 2: Ijen night hike, transfer west to Bromo side. Day 3: Bromo crater sunrise, Madakaripura Waterfall, finish in Surabaya. Solo pricing available.
 
-Blue Fire is a natural phenomenon subject to weather and gas activity. Gas masks provided by JVTO. A health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024); JVTO coordinates the mandatory clinic workflow.
+Blue Fire is a natural phenomenon subject to weather and gas activity. Gas masks provided by JVTO. A health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024); JVTO coordinates the mandatory clinic workflow.
 
 *Day-by-day:*
 | Day | Summary | Hotel |
@@ -126,7 +126,7 @@ Every Bali package includes — in writing
 - **Accommodation + breakfast** (all nights, per itinerary).
 - **Private 4WD Jeep** for Bromo crater area. One jeep per ≤4 guests; additional jeeps arranged for larger groups.
 - **Gas masks and trekking poles** for Ijen crater hike.
-- **Health-certificate screening coordination** for every guest on Ijen routes (mandatory under BBKSDA SE.1658/KSA.9/2024).
+- **Health-certificate screening coordination** for every guest on Ijen routes (mandatory under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024).
 - **Daily mineral water supply**.
 - **Full pick-up to drop-off assistance** from your Bali hotel or address.
 - **JVTO travel T-shirt** (1 per participant).
@@ -143,7 +143,7 @@ Every Bali package includes — in writing
 The facts behind the booking
 
 **Police-Led Operations**
-Mr. Sam holds the rank of Bripka and serves as an active officer of Ditpamobvit East Java (Tourist Police). Independent national press — Detik.com, 2021-03-14 — confirms active-duty status. No other tour operator in East Java is led by a serving Tourist Police officer.
+Mr. Sam holds the rank of Bripka and serves as an active officer of POLPAR Bondowoso (Tourist Police). Independent national press — Detik.com, 2021-03-14 — confirms active-duty status. No other tour operator in East Java is led by a serving Tourist Police officer.
 
 **100% Private — No Shared Groups**
 Your booking receives a dedicated vehicle and crew. No join-in option exists. Group size determines vehicle type (MPV or Hiace); timing and route decisions apply to your group only.

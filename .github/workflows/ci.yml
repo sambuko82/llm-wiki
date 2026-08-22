@@ -31,21 +31,37 @@ jobs:
       - name: Output index integrity
         run: python scripts/verify_output_index.py
 
-      # Phase 1.9 — only after a merge to master AND the compilers above pass,
-      # notify jvto-web to sync the freshly-validated artifacts. Token is read
-      # from a secret and never printed.
-      - name: Notify jvto-web (repository_dispatch)
+      # Only after a merge to master AND the compilers above pass, tell the
+      # downstream consumers to sync the freshly-validated artifacts. Tokens are
+      # read from secrets and never printed.
+      #
+      # A missing token is a warning, not a failure: validation has already
+      # passed, and a consumer that is not wired up yet must not turn this
+      # workflow red. Likewise a failed dispatch — the artifacts are still good,
+      # and the consumer's own scheduled sync will pick them up.
+      #
+      # jvto-ekosistem is listed here before its receiving workflow exists. That
+      # is deliberate and harmless: a repository_dispatch with no listener is a
+      # no-op, and wiring the sender from this repo requires a session that can
+      # push here, which the session building the consumer side will not have.
+      - name: Notify downstream consumers (repository_dispatch)
         if: github.event_name == 'push'
         env:
-          GH_TOKEN: ${{ secrets.JVTO_WEB_DISPATCH_TOKEN }}
+          JVTO_WEB_TOKEN: ${{ secrets.JVTO_WEB_DISPATCH_TOKEN }}
+          JVTO_EKOSISTEM_TOKEN: ${{ secrets.JVTO_EKOSISTEM_DISPATCH_TOKEN }}
         run: |
-          if [ -z "${GH_TOKEN}" ]; then
-            echo "::warning::JVTO_WEB_DISPATCH_TOKEN is not configured; skipping jvto-web dispatch."
-            exit 0
-          fi
+          notify() {
+            local repo="$1" token="$2" secret_name="$3"
+            if [ -z "${token}" ]; then
+              echo "::warning::${secret_name} is not configured; skipping ${repo} dispatch."
+              return 0
+            fi
+            if ! GH_TOKEN="${token}" gh api -X POST "repos/${repo}/dispatches" \
+              -f event_type=llm-wiki-master-updated \
+              -f "client_payload[sha]=${GITHUB_SHA}"; then
+              echo "::warning::${repo} dispatch failed; validation has already passed so not failing this workflow."
+            fi
+          }
 
-          if ! gh api -X POST repos/jvto-devteam/jvto-web/dispatches \
-            -f event_type=llm-wiki-master-updated \
-            -f "client_payload[sha]=${GITHUB_SHA}"; then
-            echo "::warning::jvto-web dispatch failed; validation has already passed so not failing this workflow."
-          fi
+          notify jvto-devteam/jvto-web       "${JVTO_WEB_TOKEN}"       JVTO_WEB_DISPATCH_TOKEN
+          notify jvto-devteam/jvto-ekosistem "${JVTO_EKOSISTEM_TOKEN}" JVTO_EKOSISTEM_DISPATCH_TOKEN

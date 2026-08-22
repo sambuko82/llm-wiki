@@ -259,11 +259,17 @@ entities:
     tags: [health-screening, regulatory]
 
   - entity_id: ENT-024
-    name: Tourist Police Ditpamobvit
+    name: Tourist Police POLPAR Bondowoso
     type: authority
-    aliases: [Polisi Pariwisata, Ditpamobvit, Polpar]
+    aliases: [Polisi Pariwisata, Polpar, POLPAR Bondowoso]
     wiki_pages: [wiki/people/agung-sambuko.md, wiki/credentials/police-integration.md]
-    description: Direktorat Pengamanan Obyek Vital — Indonesian Tourist Police division. Founder Agung Sambuko is an active officer.
+    description: >-
+      Polisi Pariwisata (Tourist Police) under Polres Bondowoso. Founder Agung Sambuko
+      is an active officer, appointed by Sprin/4954/XI/2020. "Ditpamobvit" was carried
+      as a name and alias here until 2026-08-22; it is a Polda-level directorate that
+      appears in none of the SPRIN documents on file, so it was removed rather than kept
+      for matching — an alias would assert an institution this credential never came from.
+      See DEC-005.
     claims: [C1]
     tags: [police-led, regulatory]
 
@@ -382,7 +388,7 @@ entities:
     tags: [all-inclusive]
 
   - entity_id: ENT-036
-    name: BBKSDA SE.1658/KSA.9/2024
+    name: BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024
     type: policy
     aliases: [Surat Edaran BBKSDA, Ijen Health Screening Mandate]
     wiki_pages: [wiki/credentials/medical-screening.md, wiki/destinations/kawah-ijen.md]
