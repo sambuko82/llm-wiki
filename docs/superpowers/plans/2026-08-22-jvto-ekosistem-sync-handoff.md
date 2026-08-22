@@ -132,6 +132,43 @@ what a review count actually is), anything that changes a published claim's mean
 and anything irreversible. When two sources disagree on a fact, present both with
 their evidence and let the owner adjudicate — do not pick the more convenient one.
 
+### Challenge the instruction when the evidence disagrees with it
+
+Being told what to do is not the same as being told what is true. If the repo
+contradicts the instruction, say so **before** propagating it — an owner decision
+executed across 300 files is expensive to reverse, and the person giving it is
+relying on you to have looked.
+
+This is not licence to stall or to relitigate settled calls. The bar is evidence:
+name the file and line that disagrees, state what it says, and propose the check
+that would settle it. Then do what is decided.
+
+**A live example, from this plan.** The owner adjudicated on 2026-08-22 that the
+Ijen health-certificate requirement rests on `SE.1658/K2/BIDTEK.1/KSA/9/2024`,
+overruling the downstream position that it rests on SE.35. The number-format half
+of that is sound — the short form was malformed either way. The *attribution* half
+did not get pushed back on at the time, and it should have been, because the
+downstream repo had already written down why it disagreed:
+
+- `credentials.json` — the SE.35 record has **no `documentUrl` and no `sha256`**:
+  *"NOT held as a document: cited from the press."* Its number is single-sourced to
+  one outlet. So SE.35 cannot be verified at all.
+- The SE.1658 record **is** held and hashed, but its own `category` says the
+  circular *"reopens the crater from 2024-09-08 and names basic climbing safety
+  gear plus 'protokol kesehatan yang berlaku'"* — and that *"the health-certificate
+  rule itself is published by the Ministry of Forestry"*, whose page it links with
+  the quote *"Visitors are required to bring and show a valid…"*.
+- The hashed PDF is served from a path beginning `05012024_` — a January date on a
+  document labelled as a September circular.
+
+So the strongest evidence points at neither circular: it points at a live Ministry
+of Forestry page that states the requirement in its own words. Both repos may be
+citing a reopening notice as the legal basis for a medical requirement.
+
+That question is open and is **not** settled by this plan. Do not quietly re-litigate
+it while doing the repointing work, and do not invent a third answer. Repoint as
+instructed, and raise the attribution separately with the three lines above.
+
 ### Say what is actually true
 
 If something is blocked, say so with the reason and what would unblock it. If a check
