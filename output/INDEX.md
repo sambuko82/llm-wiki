@@ -159,7 +159,7 @@
 | `website/pages/why-jvto/reviews.md` | `/why-jvto/reviews` | 2026-05-25 | reviewed |
 | `website/pages/why-jvto/the-jvto-difference.md` | `/why-jvto/the-jvto-difference` | 2026-05-25 | reviewed |
 | `website/pages/why-jvto/2026-05-27-all-inclusive-narrative-page.md` | `/why-jvto/all-inclusive` | 2026-05-27 | draft |
-| `website/pages/why-jvto/2026-05-27-lifetime-package-credit-page.md` | `/why-jvto/lifetime-package-credit` (301 from `/why-jvto/lifetime-travel-credit`) | 2026-08-03 | draft |
+| `website/pages/why-jvto/2026-05-27-lifetime-travel-credit-page.md` | `/why-jvto/lifetime-travel-credit` | 2026-05-27 | draft |
 
 ---
 
@@ -260,6 +260,16 @@ Verification receipt: `website/schema/student-schemas.receipt.md`
 |---|---|---|---|
 | `social/batch-2026-05-18.md` | C1–C9 differentiators: police, medical screening, reviews, Ijen, Bromo, pricing, founding story, private tours, Tumpak Sewu, Madakaripura | 2026-05-18 | reviewed |
 | `social/2026-07-29-instagram-carousel-best-of.md` | Instagram best-of carousel (6 slides: Ijen crater, Bromo massif, Tumpak Sewu, Ijen rim, Bromo sunrise, Milky Way) — published to @javavolcanotouroperator | 2026-07-29 | published |
+
+---
+
+## Blog Posts
+
+| File | URL | Output date | Status |
+|---|---|---|---|
+| `website/blog/2026-05-27-why-not-unlicensed-ijen-operator.md` | `/blog/why-not-unlicensed-ijen-operator` | 2026-05-27 | published |
+| `website/blog/2026-06-11-ijen-medical-checkup-requirement.md` | `/blog/2026-06-11-ijen-medical-checkup-requirement` | 2026-06-11 | published |
+| `website/blog/2026-06-11-kawah-ijen-guide.md` | `/blog/2026-06-11-kawah-ijen-guide` | 2026-06-11 | published |
 
 ---
 
