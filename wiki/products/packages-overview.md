@@ -15,7 +15,7 @@ All packages are **100% private**. No shared groups, no join-in tours. Each book
 **Origins**: Surabaya (12 packages) · Bali (4 packages).
 **Total**: 16 canonical packages.
 
-> Contradiction resolved (2026-05-12): SSOT §meta/§6_1 said 15 (11+4); SSOT §9_1/§13 said 16 (12+4). The live sitemap [[sources/sitemap-2026-05]] independently confirms 12 Surabaya tour pages + 4 Bali tour pages = 16 live packages. The 12th Surabaya package is `taman-safari-prigen-bromo-madakaripura-3d2n`. SSOT §9_1/§13 were correct; §meta/§6_1 appear to reflect an older count. Update [[overview]] to remove the reconciliation note.
+> Contradiction resolved (2026-05-12): SSOT §meta/§6_1 said 15 (11+4); SSOT §9_1/§13 said 16 (12+4). The live sitemap [[sources/sitemap-2026-05]] independently confirms 12 Surabaya tour pages + 4 Bali tour pages = 16 live packages. The 12th Surabaya package is `taman-safari-prigen-bromo-madakaripura-3d2n`. SSOT §9_1/§13 were correct; §meta/§6_1 appear to reflect an older count.
 
 ## Package Registry
 

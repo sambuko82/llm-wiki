@@ -1,7 +1,7 @@
 ﻿# Output Index
 
 *Master map of all output files → website URL → wiki sources → status.*
-*Updated: 2026-05-25. Regenerate after any wiki update that changes source pages.*
+*Updated: 2026-08-22. Regenerate after any wiki update that changes source pages.*
 
 **Status values**: `draft` — generated, not reviewed · `reviewed` — copy-checked · `published` — live on site · `stale` — source wiki updated since output was generated
 
@@ -25,6 +25,14 @@
 | `website/policy-bundle/gap-report.json` | policy compiler health check | 2026-07-15 | reviewed | cancellation-package-credit.yml, policy-source-ownership, packages-overview, faq-master |
 | `website/policy-bundle/_manifest.json` | sync/version gate | 2026-07-15 | reviewed | cancellation-package-credit.yml, policy-source-ownership, packages-overview, faq-master |
 | `website/policy-bundle/JVTO_WEB_SYNC_HANDOFF.md` | jvto-web implementation handoff | 2026-07-15 | reviewed | policy-bundle manifest + consumer bundle |
+
+### Trust Bundle (`website/trust-bundle/`)
+
+9 root JSON + 3 `schema/` JSON — canonical trust-signal compiler output, DONE/do-not-reopen (see [[ops/transformation-map]]). Root: `_manifest.json`, `aeo-snippets.json`, `claims.json`, `destinations.json`, `faq.json`, `operational.json`, `people.json`, `policies.json`, `products.json`. Schema: `schema/organization.json`, `schema/tourist-trip.json`, `schema/faq-page.json`. Verification: `extended-bundle-receipt.md`. Status: reviewed. Sources: full wiki (see individual JSON `_manifest.json` for per-file source lists).
+
+### Package Readiness Bundle (`products/package-readiness/`)
+
+7 files, v1.3 — compiled by `scripts/compile_packages.py` from all 16 canonical packages. `_manifest.json`, `package-registry.json`, `package-pricing.json`, `package-itineraries.json`, `booking-compatibility.json`, `package-operational-days.json`, `gap-report.json`. Status: reviewed. Sources: packages-overview, packages-full-pricing, packages-itineraries. Spec: [[ops/package-readiness-compiler-spec]].
 
 ---
 
@@ -222,6 +230,10 @@
 
 ---
 
+## JSON-LD Schema — Tour Packages, Destinations & Homepage (22 pairs)
+
+`website/schema/*-schema.json` + matching `*-schema.receipt.md` (44 files, slug-mirror per CLAUDE.md Naming Rule Exemptions) — TouristTrip/FAQPage schema for all 16 canonical packages (12 Surabaya + 4 Bali) + 5 destinations + homepage Organization schema. Output date 2026-05-18 to 2026-05-26. Status: reviewed. One JSON + one receipt per slug; see `website/pages/tours/**` and `website/pages/destinations/**` for the corresponding page copy.
+
 ## JSON-LD Schema — Student Packages (6)
 
 | File | URL | Output date | Status |
@@ -242,6 +254,8 @@ Verification receipt: `website/schema/student-schemas.receipt.md`
 | File | Purpose | Output date |
 |---|---|---|
 | `website/HANDOFF.md` | Complete route → output → schema map for developer integration | 2026-05-25 |
+| `website/llms.txt` | LLM-crawler summary index (fixed filename, canonical anchor) | 2026-06-25 |
+| `website/llms-full.txt` | LLM-crawler full-content feed (fixed filename, canonical anchor) | 2026-06-25 |
 
 ---
 
@@ -269,7 +283,9 @@ Verification receipt: `website/schema/student-schemas.receipt.md`
 |---|---|---|---|
 | `website/blog/2026-05-27-why-not-unlicensed-ijen-operator.md` | `/blog/why-not-unlicensed-ijen-operator` | 2026-05-27 | published |
 | `website/blog/2026-06-11-ijen-medical-checkup-requirement.md` | `/blog/2026-06-11-ijen-medical-checkup-requirement` | 2026-06-11 | published |
-| `website/blog/2026-06-11-kawah-ijen-guide.md` | `/blog/2026-06-11-kawah-ijen-guide` | 2026-06-11 | published |
+| `website/blog/2026-06-11-kawah-ijen-guide.md` | `/blog/2026-06-11-kawah-ijen-guide` | 2026-06-11 | draft |
+
+`website/blog/_manifest.json` tracks the same 3 posts for jvto-web sync — status here corrected to match: `2026-06-11-kawah-ijen-guide.md` is still `draft` per its own frontmatter (was mislabeled `published` in this table).
 
 ---
 
@@ -285,4 +301,4 @@ Outputs not yet generated for these website pages / content formats:
 | ~~`faq/papuma.md` pricing~~ | **Verified 2026-05-25** vs packages-full-pricing.md ✓ |
 
 > ~~**Stale candidates** (resolved 2026-05-16)~~: All 4 previously stale files refreshed.
-> ~~**Stale candidates** (resolved 2026-05-18)~~: `faq/bromo.md`, `website/destinations/mount-bromo.md` refreshed with Level II Waspada content.
+> ~~**Stale candidates** (resolved 2026-05-18)~~: `faq/bromo.md`, `website/pages/destinations/mount-bromo.md` refreshed with Level II Waspada content.

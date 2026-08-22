@@ -1,7 +1,7 @@
 ---
 type: overview
 title: Operations Log
-last_updated: 2026-06-14
+last_updated: 2026-08-22
 sources: []
 owner: wiki-llm
 stale_after_days: 60
@@ -10,6 +10,18 @@ stale_after_days: 60
 # JVTO Wiki Operations Log
 
 *Append-only. Format: ## [YYYY-MM-DD] type | title. Most recent on top.*
+
+---
+
+## [2026-08-22] health-check | Repo consolidation — branch audit + index/reference drift fixes
+
+Full-repo exploration (3 parallel audits: git branches, `wiki/`, `output/`) found the repo already well-consolidated content-wise from prior governance passes — no meaningful duplication left to merge. Two real findings:
+
+**Branches**: repo was shallow-cloned, which caused an initial false "unmerged" read on 2 branches. Ran `git fetch --unshallow` (344-commit full history) and re-verified: all 14 non-default, non-current branches (`claude/charming-wozniak-ibn6g0`, `claude/determined-johnson-db1gbk`, `claude/epic-brahmagupta-SzDui`, `claude/jvto-graph-r4-convergence-ttvjzf`, `cleanup/land-blog-preview-publish`, `copilot/fix-failing-github-actions-job-validate`, `copilot/research-task-analysis`, `david`, `ops/package-readiness-compiler-v1`, `ops/package-readiness-detail-v1.2`, `ops/package-readiness-harden-v1.1`, `ops/package-readiness-output-v1`, `ops/package-readiness-spec`, `ops/transformation-map`) are fully merged into `master` (0 commits ahead each), confirmed with zero open PRs referencing any of them. **Not executed**: `git push origin --delete` returns 403 for all 14 — this session's credentials are scoped to the designated working branch only, and no GitHub MCP tool exposes branch/ref deletion. Deletion list is verified and ready; needs a human with admin/delete access on the repo (GitHub UI: Settings → Branches, or `gh api -X DELETE repos/sambuko82/llm-wiki/git/refs/heads/<branch>`).
+
+**Reference/index drift** (fixed): `wiki/index.md` — 3 broken §Internal Ops links pointing at a `wiki/internal-ops/` directory that no longer exists (files moved to `docs/superpowers/specs/` in the 2026-06-02 governance pass, index never updated) → repointed as relative links; stale frontmatter `total_pages: 96` / `last_updated: 2026-06-25` → `109` / `2026-08-22` (actual file count); added missing `ops/bundle-taxonomy.md` entry to §Workflows (Meta) (known pre-existing gap); fixed Trustpilot review-count mismatch (49→51, matches the page's own frontmatter). `wiki/products/packages-overview.md:18` — removed a dead 2026-05-12 leftover instruction ("update overview to remove reconciliation note") that `overview.md` no longer has anything to act on. `output/INDEX.md` — 63 canonical files existed on disk uncatalogued (Package Readiness bundle, Trust Bundle JSON+schema, 22 per-tour/destination schema+receipt pairs, `llms.txt`/`llms-full.txt`); added compact bundle-level entries rather than one line per file; fixed stale header date and a stale pre-reorg path reference. `output/website/blog/_manifest.json` — was tracking only 1 of 3 published posts; while reconciling, found `output/INDEX.md`'s Blog Posts table had mislabeled `2026-06-11-kawah-ijen-guide.md` as `published` when its own frontmatter says `draft` — corrected both the manifest (now lists all 3 posts with status matching each post's own frontmatter) and the INDEX.md table entry.
+
+**Not touched** (by design, not oversight): `output/_archive/` (legitimate, already governed); 2 known/accepted orphan pages (`sources/backoffice-mysql.md`, `bundles/README.md`, already deferred); intentional repetition (trust signals across ~28 pages, sources-vs-synthesis layering, 3-layer reviews compilation) — confirmed by design, not redundancy.
 
 ---
 
