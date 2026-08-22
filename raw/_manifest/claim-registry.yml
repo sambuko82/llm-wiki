@@ -43,7 +43,7 @@ claims:
     evidence_count: 1
     key_proof_ids: [nib-1102230032918, tdup-1102230032918]
     tags: [trust-signal]
-    last_verified: 2026-05-12
+    last_verified: 2026-08-22
 
   - claim_id: C3
     name: All-Inclusive Clarity
@@ -63,7 +63,7 @@ claims:
     evidence_count: 1
     key_proof_ids: [nib-1102230032918]
     tags: [all-inclusive, trust-signal]
-    last_verified: 2026-05-12
+    last_verified: 2026-08-22
 
   - claim_id: C4
     name: Ijen Health-Screening Coordination
@@ -128,7 +128,7 @@ claims:
     evidence_count: 2
     key_proof_ids: [trustpilot-live-profile, google-maps-live-cid, tripadvisor-live-profile]
     tags: [review-mention, trust-signal]
-    last_verified: 2026-05-18
+    last_verified: 2026-08-22
 
   - claim_id: C7
     name: Our Team (Personality Economy + Operational Credibility)
@@ -167,7 +167,7 @@ claims:
     evidence_count: 2
     key_proof_ids: [hpwki-approval, indecon-live-member, isic-live-provider]
     tags: [trust-signal]
-    last_verified: 2026-05-16
+    last_verified: 2026-08-22
 
   - claim_id: C9
     name: Press & Recognition (Third-Party Context)
@@ -186,4 +186,4 @@ claims:
     evidence_count: 1
     key_proof_ids: [press-detik-polisi-pariwisata-2021-03-14, press-radarjember-polpar-ijen-geopark-2021-03-24]
     tags: [press-coverage, trust-signal]
-    last_verified: 2026-05-16
+    last_verified: 2026-08-22
