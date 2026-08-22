@@ -2,7 +2,7 @@
 	"folders": [
 		{
 			"name": "jvto-web",
-			"path": "F:/jvto-web"
+			"path": "../jvto-web"
 		},
 		{
 			"name": "llm-wiki",
