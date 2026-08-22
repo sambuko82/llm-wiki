@@ -69,6 +69,78 @@ records the mapping. **Match by `proof_id`, never by evidence id.**
 
 ---
 
+## 1b. How to work — including the mistakes made producing this
+
+These are not generic good manners. Each one is either a rule that made the
+upstream half work, or a specific error made while doing it. The errors are
+recorded because they are cheap to repeat.
+
+### Errors made in the session that produced this plan
+
+- **A bulk `sed` clobbered the note explaining what it was replacing.** After
+  replacing `Ditpamobvit` → `POLPAR Bondowoso` repo-wide, the correction note
+  reading *"this page previously named the unit Ditpamobvit"* had become *"previously
+  named the unit POLPAR Bondowoso"* — self-refuting nonsense. **Do bulk replacements
+  before writing any prose that quotes the old value**, or exclude the files you just
+  authored. The same trap is waiting in this repo: several source files quote the
+  retired phrasing in order to ban it.
+- **A `sed` left the gloss behind.** The same pass replaced the name but not its
+  expansion, producing *"POLPAR Bondowoso (Direktorat Pengamanan Objek Vital)"* in
+  nine files — reintroducing the exact institution the correction removed. A review
+  bot caught it, not the author. **After a terminology change, grep for the
+  *explanation* of the old term, not just the term.**
+- **A recommendation was made from subagent summaries instead of primary files, and
+  it was wrong.** An architecture proposal claimed the downstream repo lacked
+  validators and CI; it had both. **Read the primary source before asserting
+  anything about it**, especially when the assertion is what a decision rests on.
+- **A change was proposed without tracing it to its consumer.** Tokenising review
+  numbers upstream would have rendered a literal `{GOOGLE_RATING}` on live pages,
+  because that repo's `output/` is final copy with no interpolation step. **Follow a
+  change to whoever reads it before proposing it.**
+- **A loose regex produced a wrong finding.** A staleness sweep matched dates it was
+  not meant to and briefly implied ~180 files were stale. **Validate a query against
+  a known case before reporting from it.**
+
+### Rules that made the upstream half work
+
+- **Fix at the source layer, then regenerate.** Never patch a generated file. In this
+  repo `render:web-content` deletes and rewrites its outputs, so a hand-patch is not
+  merely bad practice — it is erased.
+- **When you find a class of bug, add the guard, then fix the instances.** Two locked
+  decisions had drifted back into published copy for six weeks because nothing checked
+  them. Adding two linter rules turned "find them by hand" into "the linter lists
+  them" — and stops the next regression. Whack-a-mole leaves the hole open.
+- **Separate a historical record from a current assertion.** A dated log entry or an
+  archived snapshot that contains a since-corrected fact is *correct as a record* and
+  must not be rewritten. A page asserting that fact today is wrong and must be. Getting
+  this backwards either destroys the audit trail or leaves live errors standing.
+- **Test the gate negatively.** A gate only proven on the happy path is not proven. Feed
+  it a bad manifest and confirm it refuses and writes nothing.
+- **Prove idempotence by running twice.** Byte-identical second run, or the nightly job
+  will commit noise forever.
+- **Treat review-bot findings as bug reports.** Every one of the nine raised on the
+  upstream PR was real, and chasing them surfaced the systemic cause behind them.
+  Verify each, then fix or say precisely why not.
+
+### Decide vs ask
+
+Decide yourself: file layout, naming, which idiom to copy, test structure, commit
+granularity, how to word a fix. Do not hold the work for permission on these.
+
+Ask the owner: anything about a fact in the world (which document is authoritative,
+what a review count actually is), anything that changes a published claim's meaning,
+and anything irreversible. When two sources disagree on a fact, present both with
+their evidence and let the owner adjudicate — do not pick the more convenient one.
+
+### Say what is actually true
+
+If something is blocked, say so with the reason and what would unblock it. If a check
+was skipped, say it was skipped. If you are unsure whether a change is safe, say that
+instead of shipping it and hoping. A confident wrong answer here costs more than a
+slow one: these files are legal and medical claims that get published.
+
+---
+
 ## 2. PR 1 — data corrections (ship this first, on its own)
 
 Small, reviewable, independently mergeable. Do not mix the sync engine into it.
