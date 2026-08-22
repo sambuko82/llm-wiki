@@ -165,9 +165,15 @@ So the strongest evidence points at neither circular: it points at a live Minist
 of Forestry page that states the requirement in its own words. Both repos may be
 citing a reopening notice as the legal basis for a medical requirement.
 
+The check that settles it is to read the circular and see whether it states the
+requirement. Note that **the PDF is in neither repository** — it is served only from
+`javavolcano-touroperator.com/screening/bbksda/`, which is why
+`scripts/verify-evidence-hashes.mjs` has a served-bytes fallback for assets that are
+live but not committed. Do not conclude it is missing because `git grep` finds no file.
+
 That question is open and is **not** settled by this plan. Do not quietly re-litigate
 it while doing the repointing work, and do not invent a third answer. Repoint as
-instructed, and raise the attribution separately with the three lines above.
+instructed, and raise the attribution separately with the evidence above.
 
 ### Say what is actually true
 
