@@ -20,7 +20,6 @@ if str(_REPO_ROOT_FOR_IMPORTS) not in sys.path:
 import argparse
 import hashlib
 import json
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -55,7 +54,7 @@ LOG_PATH = REPO_ROOT / "wiki" / "log.md"
 ORG_LEGAL_NAME = "PT Java Volcano Rendezvous"
 ORG_BRAND_NAME = "Java Volcano Tour Operator"
 ORG_NIB = "1102230032918"
-ORG_TDUP = "1102230032918"   # adjust when TDUP gets a distinct number
+ORG_TDUP = "1102230032918"   # same as NIB until TDUP receives a distinct number
 ORG_FOUNDER_NAME = "Agung Sambuko"
 ORG_FOUNDER_JOB = "Tourist Police Officer"
 ORG_URL = "https://javavolcano-touroperator.com"
