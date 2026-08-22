@@ -39,7 +39,7 @@ Per [[sources/ssot-v6]] §2_4 and [[website/brand-voice]]:
 | ✅ Use | ❌ Avoid |
 |---|---|
 | "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024." | "Ijen access rules can require a recent local health certificate" (conditional framing — superseded 2026-07-06) |
-| "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024." | "JVTO coordinates clinic workflow when access rules require it" (implies optional) |
+| "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024." | "JVTO coordinates clinic workflow when access rules require it" (implies optional — superseded 2026-07-06) |
 | "Health-certificate screening coordination is required for every Ijen guest." | "Health screening is included" (blurs regulatory basis vs. package inclusion) |
 | "Health screening is mandatory under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, cited here as supporting authority." | Any phrasing that reduces the requirement to a threshold-conditional trigger |
 

@@ -72,7 +72,7 @@ The hike itself — the ascent, the crater lake at sunrise, the scale of the sul
 
 ### Does JVTO arrange health screening for Ijen?
 
-For tours that include the Ijen night hike, JVTO coordinates health-screening when current BBKSDA access rules require it, under Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024. The screening is conducted by licensed medical staff — Dr. Ahmad Irwandanu (SIP-credentialed, verifiable at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 and kki.go.id/cekdokter/form). This is a regulatory requirement, not a step imposed unilaterally by JVTO.
+For tours that include the Ijen night hike, JVTO coordinates health-screening as mandated for every guest by BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, under Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024. The screening is conducted by licensed medical staff — Dr. Ahmad Irwandanu (SIP-credentialed, verifiable at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 and kki.go.id/cekdokter/form). This is a regulatory requirement, not a step imposed unilaterally by JVTO.
 
 ### What does the Ijen health screening involve?
 

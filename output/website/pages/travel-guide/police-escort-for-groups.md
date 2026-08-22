@@ -75,6 +75,6 @@ Day and night escort photos demonstrate this is a recurring operational pattern,
 
 ## Context: JVTO's Relationship with the Traffic Police
 
-JVTO's founder, Mr. Sam (Agung Sambuko), is an active officer of the Indonesian National Police — assigned to POLPAR Bondowoso (Directorate of Vital Object Security), East Java. This gives JVTO an established institutional relationship with police coordination frameworks that most tour operators do not have. SPRIN cooperation documents are on file.
+JVTO's founder, Mr. Sam (Agung Sambuko), is an active officer of the Indonesian National Police — assigned to Polisi Pariwisata (POLPAR) Bondowoso — Tourist Police, Polres Bondowoso, East Java. This gives JVTO an established institutional relationship with police coordination frameworks that most tour operators do not have. SPRIN cooperation documents are on file.
 
 This is the operational background that makes the formal request process work — not a shortcut around regulations, but an established protocol within them.

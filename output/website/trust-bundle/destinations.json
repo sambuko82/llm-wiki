@@ -39,7 +39,8 @@
       },
       "health_screening": {
         "required": true,
-        "conditional": true,
+        "_conditional_note": "Was `\"conditional\": true` until 2026-08-22. The 2026-07-06 adjudication made screening mandatory for every guest, so the flag contradicted `required` and invited consumers to treat the rule as threshold-based.",
+        "conditional": false,
         "regulation": "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024",
         "gate_rule": "No valid health certificate = no crater-zone access"
       },

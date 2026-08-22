@@ -39,7 +39,7 @@ The descent to the Tumpak Sewu canyon floor involves steep, wet sections with fi
 
 ### 5. Packing Guides, Health Checks & What to Declare at Booking
 
-Across all East Java volcano tours, the recurring preparation mistakes are the same: wrong footwear, no warm layer for pre-dawn starts, dietary requirements not declared at booking. We publish destination-specific packing lists, explain how health-screening coordination works on Ijen routes (when BBKSDA access rules require it), and outline what dietary needs (vegetarian, vegan, gluten-free) must be confirmed before Day 1.
+Across all East Java volcano tours, the recurring preparation mistakes are the same: wrong footwear, no warm layer for pre-dawn starts, dietary requirements not declared at booking. We publish destination-specific packing lists, explain how health-screening coordination works on Ijen routes (mandatory for every guest), and outline what dietary needs (vegetarian, vegan, gluten-free) must be confirmed before Day 1.
 
 ---
 

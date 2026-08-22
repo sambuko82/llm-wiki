@@ -36,7 +36,7 @@ All JVTO tours are 100% private. Your group receives a dedicated vehicle, driver
 ---
 
 **Q: What is included in the Tumpak Sewu tour price?**
-Inclusions on Tumpak Sewu packages: private transport, dedicated driver and guide, all entrance fees, mineral water, meals as stated (minimum breakfast), and a JVTO travel T-shirt. On Ijen-inclusive packages: gas masks, trekking poles, and health-screening coordination when BBKSDA access rules require it.
+Inclusions on Tumpak Sewu packages: private transport, dedicated driver and guide, all entrance fees, mineral water, meals as stated (minimum breakfast), and a JVTO travel T-shirt. On Ijen-inclusive packages: gas masks, trekking poles, and health-screening coordination as mandated for every guest by BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.
 
 ---
 

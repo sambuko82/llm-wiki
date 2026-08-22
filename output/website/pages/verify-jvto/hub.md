@@ -33,7 +33,7 @@ Four independent articles — published by Detik.com (national), Radar Jember / 
 
 ### History & Artifacts
 
-Operational continuity of the operator is documented from 2015 to the present. The Booking.com 2015 Guest Review Award (9.4 / 10) shipping label was addressed to Agung at Jl. Khairil Anwar No.102, Bondowoso; PT Java Volcano Rendezvous was later incorporated at AHU on 2016-01-01, and the current office uses No.102A on the same address line — this is historical address context only, not proof of address continuity or legal succession. Separately, the Stefan Loose Reiseführer Indonesien guidebook (ISBN-13 9783770167654, p. 287) identifies "Agung" in connection with the Ijen Bondowoso Homestay and tour arrangements — historical operator evidence at a different Bondowoso address, not address continuity. TDUP was formalized in 2023. These records provide historical context, not legal succession.
+Operational continuity of the operator is documented from 2015 to the present. The Booking.com 2015 Guest Review Award (9.4 / 10) shipping label was addressed to Agung at Jl. Khairil Anwar No.102, Bondowoso; PT Java Volcano Rendezvous was later registered at AHU (AHU-0023020; no incorporation year is asserted), and the current office uses No.102A on the same address line — this is historical address context only, not proof of address continuity or legal succession. Separately, the Stefan Loose Reiseführer Indonesien guidebook (ISBN-13 9783770167654, p. 287) identifies "Agung" in connection with the Ijen Bondowoso Homestay and tour arrangements — historical operator evidence at a different Bondowoso address, not address continuity. TDUP was formalized in 2023. These records provide historical context, not legal succession.
 
 [→ /verify-jvto/history-artifacts]
 
@@ -41,7 +41,7 @@ Operational continuity of the operator is documented from 2015 to the present. T
 
 ### Police Safety
 
-Founder Agung Sambuko holds the police rank of Bripka and serves in POLPAR Bondowoso (Direktorat Pengamanan Objek Vital) — the East Java Tourist Police unit. Two official police documents (SPRIN POLPAR and SPRIN WAL TRAVEL 2024-02-12) are on file, each with a published SHA-256 hash. Three independent press articles corroborate the active police role. POLPAR Bondowoso's statutory scope covers tourist safety at designated vital objects, including the Ijen Crater area. No other East Java volcano tour operator is led by a serving Tourist Police officer.
+Founder Agung Sambuko holds the police rank of Bripka and serves in Polisi Pariwisata (POLPAR) Bondowoso — the East Java Tourist Police unit. Two official police documents (SPRIN POLPAR and SPRIN WAL TRAVEL 2024-02-12) are on file, each with a published SHA-256 hash. Three independent press articles corroborate the active police role. POLPAR Bondowoso's statutory scope covers tourist safety in the Bondowoso area, including the Ijen Crater area. No other East Java volcano tour operator is led by a serving Tourist Police officer.
 
 [→ /verify-jvto/police-safety]
 
@@ -49,7 +49,7 @@ Founder Agung Sambuko holds the police rank of Bripka and serves in POLPAR Bondo
 
 ### Health Screening
 
-Ijen crater access can require a recent health certificate when BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 thresholds apply. JVTO coordinates the clinic workflow via Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI). The process, partner facilities, and screening photos are documented at:
+Ijen crater access requires a health certificate for every guest, under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. JVTO coordinates the clinic workflow via Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI). The process, partner facilities, and screening photos are documented at:
 
 [→ /travel-guide/ijen-health-screening]
 

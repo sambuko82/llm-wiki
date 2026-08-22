@@ -29,7 +29,7 @@ He was already an active officer in the Indonesian National Police, assigned to 
 
 ### PT Java Volcano Rendezvous
 
-PT Java Volcano Rendezvous was incorporated on 2016-01-01. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the 2016 incorporation or to address continuity.)
+PT Java Volcano Rendezvous is registered at AHU (AHU-0023020); no incorporation year is asserted. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the 2016 incorporation or to address continuity.)
 
 ### 2023 — TDUP Formalization
 

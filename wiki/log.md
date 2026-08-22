@@ -2458,16 +2458,48 @@ Governance: raw/_manifest/conflict-log.md CONF-001 → resolved 2026-06-25; raw/
 
 Out of scope (separate repo): jvto-web `src/lib/schemas/entityGraph.ts` still publishes the old `978-3-7701-7881-0` / `2018-07-05` — should be updated to mirror ISBN-13 `9783770167654` with no asserted year/publisher.
 
-## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+## [2026-08-22] upstream-correction | prepare llm-wiki to become the sync source for jvto-ekosistem
 
-## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+A field-level audit against jvto-ekosistem, run before building a one-way sync,
+found that on two facts this repo was wrong and the downstream copy was right.
+Syncing first would have propagated both errors into 454 places.
 
-## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+**Facts corrected (registry first, then recompiled)**
+- BBKSDA circular: `SE.1658/KSA.9/2024` -> **`SE.1658/K2/BIDTEK.1/KSA/9/2024`** in 304
+  places. The full number was already recorded in [[sources/ijen-safety-protocol]] and
+  never propagated; downstream read the malformed number as a different document and
+  switched its screening basis to SE.35. DEC-004 / CONF-004.
+- Founder's police unit: `Ditpamobvit` -> **Polisi Pariwisata (POLPAR) Bondowoso**
+  (Polres Bondowoso, Sprin/4954/XI/2020) in 150 places. The proof assets here are
+  `sprin-polpar` and `sprin-wal-travel-2024-02-12`; Ditpamobvit appears in none of the
+  14 archive PDFs. Alias removed, not retained for matching. DEC-005 / CONF-005.
 
-## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+**Downstream editorial work absorbed** — E027-E029: Menkumham decree
+AHU-0010187.AH.01.01.TAHUN 2023, the published SIP PDF, and the BBKSDA circular, all
+with SHA-256 anchors. These are E019/E020/E021 downstream, and those ids are already
+taken here, so the registry records the mapping: match by `proof_id`, never by id.
+`derived_artifacts` split out of `evidence` for `ai_generated` entries, so compiled C1
+and C5 now match ekosistem's 2026-08-21 reclassification exactly.
 
-## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+**Trust bundle became gate-able** — `schema_version` + `clean` + `sync_contract`,
+mirroring policy-bundle; `unmanaged_files` now names the five hand-maintained JSON
+files that sit in the compiler's output directory but are written by no script.
+Same contract added to package-readiness. Compiler 0.1.0 -> 1.0.0.
 
-## [2026-08-22] compile | trust-bundle trust-bundle/v1.0 — 9 claims, 0 errors, 0 warnings
+**Three locked decisions were found unenforced, and are now guarded**
+- `claim_boundaries.yml` MEDICAL-UNIVERSAL was instructing authors to write the
+  conditional screening framing the 2026-07-06 adjudication retired.
+- New rule **MEDICAL-CONDITIONAL** caught 16 surviving instances of that framing in
+  published copy — six weeks after the adjudication. All corrected.
+- New rule **INCORPORATION-YEAR** caught four pages asserting a PT incorporation year
+  that DEC-002 dropped on 2026-08-03; one contradicted its own next paragraph.
+
+Pages updated: registries (claim/evidence/entity/decision/conflict), 23 wiki pages,
+~110 output artifacts, `scripts/compiler/renderer.py`, `scripts/package_compiler/renderer.py`,
+`scripts/claim_boundaries.yml`, tests. Verified: F1-F8 pass, 120 tests, verify_claims clean.
+
+**Still open** — the jvto-ekosistem half (repoint its 25 SE.35 references, retract the
+`organization.json:117` note) and the sync itself could not be pushed from that session:
+it held `sambuko82` repos and ekosistem is under `jvto-devteam`, which cannot be mixed.
 
 ## [2026-08-22] compile | trust-bundle/v1.0 — 9 claims, 0 errors, 0 warnings

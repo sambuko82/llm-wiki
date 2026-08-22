@@ -1,7 +1,7 @@
 {
   "schema_version": "trust-bundle/v1.0",
   "generated_by": "scripts/compile_trust.py",
-  "compiled_at": "2026-08-22T20:02:27+00:00",
+  "compiled_at": "2026-08-22T20:10:07+00:00",
   "compiler_version": "1.0.0",
   "inputs": {
     "claims": 9,

@@ -41,12 +41,12 @@ For lightweight navigation, see [/llms.txt](https://javavolcano-touroperator.com
 |---|---|
 | Role | Founder & Active Tourist Police Officer |
 | Police rank | Bripka (Brigadir Polisi Kepala) |
-| Police unit | Indonesian National Police (Polri) — POLPAR Bondowoso (Direktorat Pengamanan Objek Vital) East Java |
+| Police unit | Indonesian National Police (Polri) — Polisi Pariwisata (POLPAR) Bondowoso, Polres Bondowoso |
 | Schema jobTitle | "Active Tourist Police Officer" (primary EAV value — never use "Founder" alone in schema) |
 | Schema worksFor | PT Java Volcano Rendezvous |
 | Schema memberOf | Indonesian National Police — POLPAR Bondowoso |
 
-**Background**: Bondowoso native. Operated Ijen Bondowoso Homestay from 2015 (Booking.com 9.4/10 award recipient). Active officer in Indonesian National Police, assigned to POLPAR Bondowoso (vital-object protection, covers tourist safety at designated vital objects including Kawah Ijen). Formalized PT Java Volcano Rendezvous (TDUP issued 2023-02-11; no incorporation year asserted) in response to observed safety gaps in East Java volcano tourism: unlicensed operators, no medical screening, inconsistent guides, casual approach to BBKSDA permits.
+**Background**: Bondowoso native. Operated Ijen Bondowoso Homestay from 2015 (Booking.com 9.4/10 award recipient). Active officer in Indonesian National Police, assigned to POLPAR Bondowoso (vital-object protection, covers tourist safety in the Bondowoso area including Kawah Ijen). Formalized PT Java Volcano Rendezvous (TDUP issued 2023-02-11; no incorporation year asserted) in response to observed safety gaps in East Java volcano tourism: unlicensed operators, no medical screening, inconsistent guides, casual approach to BBKSDA permits.
 
 **Public quote** (homepage):
 > "We saw the gaps in safety standards first-hand and decided to build something different: private-only routes, realistic driving days, and clear written rules."

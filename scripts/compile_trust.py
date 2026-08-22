@@ -171,13 +171,21 @@ def main() -> int:
     _atomic_write_json(OUTPUT_DIR / "aeo-snippets.json", aeo_doc)
     _atomic_write_json(OUTPUT_DIR / "_manifest.json", manifest_doc)
 
-    # Append log line
+    # Append log line, unless the log already ends with an identical one.
+    # Recompiling several times while iterating on a change is normal, and each run
+    # used to append the same heading again — seven identical stanzas in one day tell
+    # a reader nothing the first one did not.
     log_line = (
         f"\n## [{compiled_at[:10]}] compile | {manifest_doc['schema_version']} — "
         f"{len(claims)} claims, {len(report.errors)} errors, {len(report.warnings)} warnings\n"
     )
-    with LOG_PATH.open("a", encoding="utf-8") as f:
-        f.write(log_line)
+    existing = LOG_PATH.read_text(encoding="utf-8") if LOG_PATH.exists() else ""
+    if existing.endswith(log_line):
+        print("Log entry unchanged since last compile; not appending a duplicate.",
+              file=sys.stderr)
+    else:
+        with LOG_PATH.open("a", encoding="utf-8") as f:
+            f.write(log_line)
 
     print(f"\nWrote 7 files to {OUTPUT_DIR.relative_to(REPO_ROOT)}", file=sys.stderr)
     return 0

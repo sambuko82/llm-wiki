@@ -11,7 +11,7 @@ sources: [people/agung-sambuko, people/crew-registry]
 
 **Role**: Founder & Active Tourist Police Officer
 **Rank**: Bripka (Brigadir Kepala)
-**Unit**: POLPAR Bondowoso (Directorate of Vital Object Security)
+**Unit**: Polisi Pariwisata (POLPAR) Bondowoso — Tourist Police, Polres Bondowoso
 
 > "We saw the gaps in safety standards first-hand and decided to build something different: private-only routes, realistic driving days, and clear written rules."
 

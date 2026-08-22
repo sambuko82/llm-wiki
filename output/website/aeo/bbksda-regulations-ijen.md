@@ -7,7 +7,7 @@ sources: [kawah-ijen, credentials/medical-screening, sources/bbksda-pelatihan-pe
 
 ### Is health screening required to hike Mount Ijen?
 
-Yes. BBKSDA access rules require a recent local health certificate for crater access under Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024. JVTO coordinates the clinic screening workflow with SIP-licensed Medical Officer Dr. Ahmad Irwandanu. No valid health certificate means no crater-zone entry.
+Yes. A health certificate is mandatory for every guest before Kawah Ijen crater entry, under BBKSDA Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024. JVTO coordinates the clinic screening workflow with SIP-licensed Medical Officer Dr. Ahmad Irwandanu. No valid health certificate means no crater-zone entry.
 
 ### Are JVTO guides trained in safety at Ijen?
 

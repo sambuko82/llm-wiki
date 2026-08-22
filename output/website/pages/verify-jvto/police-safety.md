@@ -18,12 +18,12 @@ JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist
 | Field | Detail |
 |---|---|
 | **Name (press / police rank)** | Bripka Agung Sambuko |
-| **Unit** | POLPAR Bondowoso — Direktorat Pengamanan Objek Vital (Directorate of Vital Object Security) |
+| **Unit** | Polisi Pariwisata (POLPAR) Bondowoso — Tourist Police, Polres Bondowoso |
 | **Assignment** | East Java Tourist Police Unit |
-| **Statutory scope** | Tourist safety at designated vital objects — includes Kawah Ijen crater area |
+| **Statutory scope** | Tourist safety in the Bondowoso area — includes the Kawah Ijen crater area |
 | **Employer** | Indonesian National Police (Polri) |
 
-POLPAR Bondowoso's mandate covers tourist safety at designated vital objects, which includes Kawah Ijen. Tourist safety at Ijen is within the unit's professional jurisdiction — not a personal initiative of the founder.
+POLPAR Bondowoso's mandate covers tourist safety in the Bondowoso area, which includes Kawah Ijen. Tourist safety at Ijen is within the unit's professional jurisdiction — not a personal initiative of the founder.
 
 ---
 
