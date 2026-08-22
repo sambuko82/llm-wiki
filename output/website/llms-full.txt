@@ -29,7 +29,7 @@ For lightweight navigation, see [/llms.txt](https://javavolcano-touroperator.com
 | Languages served | English, Bahasa Indonesia |
 | Currency | IDR (Indonesian Rupiah) only |
 
-**Historical address context**: The current office (Jl. Khairil Anwar No.102 A) is on the same street as the predecessor Ijen Bondowoso Homestay (No.102), which operated from at least 2015 (Booking.com 9.4/10 Guest Review Award shipped to "Agung, Jl. Khairil Anwar No.102, Bondowoso"). This is historical address context only, not legal succession. Two-era timeline: **guesthouse 2015–** (Booking.com award) → **PT formalization 2023** (TDUP issued 2023-02-11). No PT incorporation year is asserted.
+**Historical address context**: The current office (Jl. Khairil Anwar No.102 A) is on the same street as the predecessor Ijen Bondowoso Homestay (No.102), which operated from at least 2015 (Booking.com 9.4/10 Guest Review Award shipped to "Agung, Jl. Khairil Anwar No.102, Bondowoso"). This is historical address context only, not legal succession. Three-era timeline: **guesthouse 2015–** → **JVTO PT operational launch 2016** → **TDUP formalization 2023**.
 
 ---
 

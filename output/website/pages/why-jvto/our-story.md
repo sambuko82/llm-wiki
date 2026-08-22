@@ -29,7 +29,7 @@ He was already an active officer in the Indonesian National Police, assigned to 
 
 ### PT Java Volcano Rendezvous
 
-The guesthouse operator grew into a licensed company, PT Java Volcano Rendezvous. No incorporation year is asserted — the legal entity is evidenced by NIB 1102230032918 and AHU-0023020 (company registry), verifiable through Indonesia's AHU and OSS systems. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the company registration or to address continuity.)
+PT Java Volcano Rendezvous was incorporated on 2016-01-01. The Booking.com 2015 award shipment provides historical Bondowoso address context predating the company registration. (The independent Stefan Loose guidebook separately identifies "Agung" in connection with Ijen Bondowoso Homestay and tour arrangements; it is undated, reflects a different Bondowoso address, and is listed under The Evidence Chain below — it is not tied to the 2016 incorporation or to address continuity.)
 
 ### 2023 — TDUP Formalization
 
