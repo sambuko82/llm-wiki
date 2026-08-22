@@ -2,13 +2,12 @@
 title: "Your Complete Kawah Ijen Guide: Blue Fire, Health & Safety"
 slug: "2026-06-11-kawah-ijen-guide"
 date: "2026-06-11"
-status: "published"
+status: "draft"
 tags: [ijen, travel-guide, safety, health-screening]
 seo_title: "Kawah Ijen Complete Guide 2026 | JVTO"
 seo_description: "Everything you need to know before hiking Kawah Ijen — blue fire timing, health requirements, safety zones, and what to expect from a police-led private tour."
 sources: [destinations/kawah-ijen, credentials/trust-signals, people/dr-ahmad-irwandanu]
 estimated_read_min: 7
-banner_image: "/assets/img/hero/ijen.jpg"
 ---
 
 Kawah Ijen is an active stratovolcano at 2,386m, home to the world's highest-volume acidic crater lake and a pre-dawn blue fire phenomenon that draws thousands of hikers every year. Seven documented tourist incidents at Ijen between 2015 and 2026 — including four fatalities — mean the preparation you do before the trailhead matters as much as the gear you carry.
@@ -35,14 +34,14 @@ The trail is not technical climbing. It is steep, uneven, and done in darkness, 
 
 ## Health Certificates: The Regulatory Reality
 
-Since 2024, BBKSDA East Java (Surat Edaran SE.1658/KSA.9/2024) requires a recent local health certificate for every guest before crater entry. A valid health certificate is the entry requirement: **no valid health certificate, no crater-zone access**.
+Since 2024, BBKSDA East Java (Surat Edaran SE.1658/KSA.9/2024) has established conditions under which crater access requires a recent local health certificate. When those conditions apply, a valid QR code is the entry requirement: **no certificate, no crater access**.
 
 JVTO coordinates the health-screening workflow through the Ijen Digital Health Security System (health.mountijen.com). The process before your hike:
 
 1. Pre-hike health check — SpO₂, blood pressure, resting heart rate, respiratory history
 2. Results recorded digitally
-3. *surat sehat* (health certificate) issued by Dr. Ahmad Irwandanu, a licensed medical doctor with a publicly verifiable SIP via Kemenkes SatuSehat — BSrE electronically signed and traceable to that SIP
-4. A valid certificate is checked by BBKSDA at the crater access gate
+3. QR-verified *surat sehat* (health certificate) issued by Dr. Ahmad Irwandanu, a licensed medical doctor with a publicly verifiable SIP via Kemenkes SatuSehat
+4. Certificate presented at the crater gate for BBKSDA QR verification
 
 The data above is not bureaucratic overhead. Of the four fatal incidents at Kawah Ijen since 2015, two were fitness-related: a 68-year-old who died from exhaustion and respiratory distress, and a 64-year-old cardiac arrest at the mid-trail rest post. The screening is built to identify exactly these risk profiles before the trailhead — not after.
 
@@ -73,7 +72,7 @@ JVTO's founder, Agung "Mr. Sam" Sambuko, is an active Tourist Police officer (Di
 Every JVTO Ijen tour is:
 
 - **100% private** — your vehicle, your guide, no shared groups
-- **BBKSDA-compliant** — mandatory health screening for every guest, per SE.1658/KSA.9/2024
+- **BBKSDA-compliant** — health screening coordinated when regulations require it
 - **Gear-inclusive** — gas mask and headlamp standard on every Ijen package
 
 The company has operated at Kawah Ijen since 2015. Across Trustpilot (4.8/5, 51 reviews), Google Maps (4.9/5, 123 reviews), and TripAdvisor (4.95/5, 21 reviews), 195 independent reviews reflect a decade of operations at this specific volcano.

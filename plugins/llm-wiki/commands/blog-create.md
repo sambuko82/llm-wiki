@@ -1,5 +1,5 @@
 ---
-description: Start a new JVTO blog post draft. Reads wiki sources, proposes a slug/title/tags/banner, drafts the post, commits the draft to the current branch, then asks whether to publish.
+description: Start a new JVTO blog post draft. Reads wiki sources, proposes a slug/title/tags, drafts the post, commits the draft to the current branch, then asks whether to publish.
 argument-hint: "[optional: topic or keyword, e.g. 'kawah ijen guide' or 'bromo closure']"
 ---
 

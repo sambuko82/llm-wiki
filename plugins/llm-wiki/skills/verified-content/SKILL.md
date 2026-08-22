@@ -66,16 +66,13 @@ enforces against the draft.)
   duty). Collective lines that group Detik with BBKSDA/Radar (genuinely Ijen) are OK.
 - **Stale review counts**: Google `92`, Trustpilot `47` near their platform name.
 - **Over-claims**: `BBKSDA certified (JVTO)`; ISIC as `partner / official provider listing`
-  without direct provider evidence; medical screening framed as *conditional/threshold-based*
-  (`can require`, `when access rules require`, `thresholds apply`) instead of the canonical
-  **mandatory-for-every-guest** wording (health certificate mandatory before Kawah Ijen crater
-  entry, BBKSDA SE.1658/KSA.9/2024 cited as supporting authority, JVTO coordinates + includes it
-  in the price); `certified / endorsed by` for any historical Reference.
+  without direct provider evidence; medical screening stated as a universal JVTO rule
+  (`mandatory and non-negotiable`, `No Valid QR = No Access`) instead of the conditional
+  BBKSDA-rule wording; `certified / endorsed by` for any historical Reference.
 
 **2b. Canonical-value assertion** — any figure/identifier in the draft must match
 `trust-signals.md` / CLAUDE.md: Google **4.9 / 123**, Trustpilot **4.8 / 51**, TripAdvisor
-**4.95 / 21**, total **195**; NIB **1102230032918**; office **No.102A**; PT entity via AHU
-**AHU-0023020** (no incorporation year asserted); brand/foundingDate **2015**;
+**4.95 / 21**, total **195**; NIB **1102230032918**; office **No.102A**; PT **2016-01-01**;
 TDUP **2023-02-11**; HPWKI **AHU-0001072.AH.01.07.TAHUN 2024**; Dr. Ahmad Irwandanu **SIP**.
 A mismatch fails the draft.
 

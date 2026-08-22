@@ -21,7 +21,7 @@ Manifest:  `output/website/blog/_manifest.json`
 
 Slug format: `YYYY-MM-DD-<kebab-case-topic>` (e.g. `2026-06-10-kawah-ijen-complete-guide`)
 
-### Post frontmatter (all fields required except banner_image)
+### Post frontmatter (all fields required)
 
 ```yaml
 ---
@@ -34,17 +34,8 @@ seo_title: "Kawah Ijen Complete Guide 2026 | JVTO"
 seo_description: "One sentence, max 160 chars."
 sources: [destinations/kawah-ijen, credentials/trust-signals]
 estimated_read_min: 5
-banner_image: "/assets/img/hero/ijen.jpg"
 ---
 ```
-
-Available banner images (absolute paths, served from jvto-web public/):
-- `/assets/img/hero/ijen.jpg` — Kawah Ijen crater
-- `/assets/img/hero/bali.jpg` — Bali departure
-- `/assets/img/hero/surabaya.jpg` — Surabaya departure
-- `/assets/img/hero/home.webp` — general volcano scenery
-
-Pick the most relevant. Omit `banner_image` only if no available image fits the topic.
 
 ### Manifest schema
 
@@ -59,8 +50,7 @@ Pick the most relevant. Omit `banner_image` only if no available image fits the 
       "status": "draft",
       "tags": ["ijen", "safety", "guide"],
       "seo_description": "...",
-      "estimated_read_min": 5,
-      "banner_image": "/assets/img/hero/ijen.jpg"
+      "estimated_read_min": 5
     }
   ]
 }
@@ -77,7 +67,7 @@ Pick the most relevant. Omit `banner_image` only if no available image fits the 
 1. Read `wiki/index.md` to identify 2–3 wiki pages most relevant to the topic
 2. Read those pages
 3. List sources with a 1-line summary of what each contributes
-4. State the proposed slug, title, tags, SEO description, and banner_image
+4. State the proposed slug, title, tags, and SEO description
 5. Ask: "Lanjut draft dengan sources ini?" — wait for confirmation before writing
 
 ### Step 2: Draft the post
@@ -95,8 +85,8 @@ Brand voice rules (from `wiki/website/brand-voice.md`):
 
 ### Step 3: Write + commit draft
 
-1. Write `output/website/blog/<slug>.md` (frontmatter + body, including banner_image)
-2. Add/update entry di `output/website/blog/_manifest.json` (status: "draft", include banner_image)
+1. Write `output/website/blog/<slug>.md` (frontmatter + body)
+2. Add/update entry di `output/website/blog/_manifest.json` (status: "draft")
 3. Append to `wiki/log.md`:
    ```
    ## [YYYY-MM-DD] blog-draft | <title>
@@ -140,7 +130,6 @@ Title:    Kawah Ijen Complete Guide 2026
 SEO:      Kawah Ijen Complete Guide 2026 | JVTO
 Tags:     ijen, safety, guide
 Read:     ~5 min
-Banner:   /assets/img/hero/ijen.jpg
 Status:   DRAFT — belum publish ke produksi
 ─────────────────────────────────────────────
 
@@ -241,4 +230,4 @@ Ambil dari gap yang sudah teridentifikasi di wiki:
 - Tidak auto-approve atau auto-publish tanpa user eksplisit invoke Phase 3
 - Tidak edit post yang sudah published (buat draft baru untuk versi update)
 - Tidak generate gambar — hanya konten teks
-- Tidak membuat slug di luar format `YYYY-MM-DD-<kebab>`
+- Tidak membuat slug di luar format `YYYY-MM-DD-<kebab>` 
