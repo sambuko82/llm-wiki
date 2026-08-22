@@ -52,14 +52,72 @@ evidence:
     proof_ids: [nib-1102230032918]
 
   # C4 — Ijen Health Screening
+  # Corrected 2026-08-22 (DEC-004, revised). This entry previously read
+  # "SE.1658/... — regulatory basis for health screening". Reading the circular
+  # itself showed that is an over-claim: SE.1658 is a reopening notice whose
+  # conditions are basic climbing equipment, online ticketing, and compliance
+  # with "protokol kesehatan yang berlaku" — a protocol it defers to without
+  # stating. The protocol it defers to is the one SE.35/K2/BIDTEK.1/KSA/1/2024
+  # introduced on 2024-01-06; see E020, E030, E031.
   - evidence_id: E006
     claim: C4
     source_file: wiki/credentials/medical-screening.md
     evidence_type: 1  # Official authority
-    description: BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — regulatory basis for health screening
+    description: >-
+      BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — supporting authority for the Ijen health
+      screening, not its source. The circular reopened TWA Kawah Ijen on 2024-09-08 and
+      requires visitors to follow the applicable SOP (basic climbing safety equipment —
+      torch, mask, cold-weather clothing), to follow "protokol kesehatan yang berlaku",
+      and to book entry tickets online via tiket.bbksdajatim.org. It does not itself
+      state the health-certificate requirement — the protocol it defers to is the one
+      SE.35/K2/BIDTEK.1/KSA/1/2024 introduced on 2024-01-06. Cite E020/E030/E031 for the
+      requirement itself, and this entry for the circular that keeps it in force.
     verification_status: verified
-    last_verified: 2026-05-25
+    last_verified: 2026-08-22
     proof_ids: [bbksda-surat-edaran-se-1658-ksa-9-2024, bbksda-ticket-terms-screenshot]
+
+  # ──────────────────────────────────────────────────────────────────────────
+  # SE.35 — the circular that actually introduced the requirement (C4).
+  # Added 2026-08-22. E020 already carried the requirement from press but never
+  # named the instrument; these two entries supply the number and corroborate it
+  # independently. The circular itself is NOT held as a document here, so this
+  # rests on press attribution (weight 4), not on an official document (weight 1).
+  # Do not describe SE.35 as "on file" or "hashed" — it is neither.
+  - evidence_id: E030
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — attributes the requirement to SE.35
+    publisher: detikJatim
+    date: 2024-01-05
+    url: https://www.detik.com/jatim/wisata/d-7126577/mau-wisata-ke-ijen-banyuwangi-simak-6-syarat-ini
+    description: "Press evidence naming the instrument — 'Mau Wisata ke Ijen Banyuwangi? Simak 6 Syarat Ini' (detikJatim, 2024-01-05). Publishes the six TWA Kawah Ijen visitor requirements verbatim and attributes them to BBKSDA circular SE.35/K2/BIDTEK.1/KSA/1/2024. Quotes Dwi Putro Sugiarto, Kepala Seksi Konservasi BKSDA Wilayah V Banyuwangi."
+    supports: >-
+      Requirement 1 of 6: "Wisatawan dalam keadaan sehat (fisik dan mental), tidak
+      memiliki riwayat penyakit asma, jantung dan wajib menunjukan surat keterangan sehat
+      dari dokter." The other five cover insurance, personal liability, personal safety
+      equipment (sepatu anti slip, jaket dingin, masker, hand sanitiser), non-refundable
+      tickets, and checklist acceptance. NO validity period is stated for the certificate.
+    verification_status: verified
+    last_verified: 2026-08-22
+    proof_ids: [press-detikjatim-ijen-6-syarat-2024-01-05]
+
+  - evidence_id: E031
+    claim: C4
+    source_file: wiki/credentials/surat-sehat.md
+    evidence_type: 4  # Reputable media — independent corroboration of the instrument
+    publisher: Liputan6 (Surabaya)
+    date: 2024-01-06
+    url: https://www.liputan6.com/surabaya/read/5498183/kawah-ijen-kembali-dibuka-untuk-wisatawan-usai-ditutup-tiga-hari
+    description: "Press evidence — 'Kawah Ijen Kembali Dibuka untuk Wisatawan Usai Ditutup Tiga Hari' (Liputan6, 2024-01-06). Independently cites the same circular, SE.35/K2/BIDTEK.1/KSA/1/2024, on the reopening after a three-day closure. Quotes Sigit Hariwibowo, Kepala Pos TWA Kawah Ijen."
+    supports: >-
+      Visitors must be physically and mentally fit, without a history of asthma or heart
+      disease, and must "menunjukan surat keterangan sehat dari dokter". Confirms the
+      requirement took effect with the 2024-01-06 reopening. No validity period is stated.
+      Together with E020 and E030 this makes the SE.35 number three-source, not
+      single-source as jvto-ekosistem's credentials.json records it.
+    verification_status: verified
+    last_verified: 2026-08-22
+    proof_ids: [press-liputan6-ijen-dibuka-6-syarat-2024-01-06]
 
   - evidence_id: E007
     claim: C4
@@ -129,8 +187,19 @@ evidence:
     claim: C5
     source_file: wiki/credentials/permit-requirements.md
     evidence_type: 1  # Official authority
-    description: "BBKSDA Jawa Timur circular SE.1658/K2/BIDTEK.1/KSA/9/2024 governing access to TWA Kawah Ijen, published at public/screening/bbksda/05012024_Edaran_Pembukaan_TWA_Kawah_Ijen.pdf with a SHA-256 anchor."
-    boundary: "A regulation JVTO operates under, not a permit issued to JVTO. Never present this circular as a JVTO credential, licence, or endorsement."
+    description: >-
+      BBKSDA Jawa Timur circular SE.1658/K2/BIDTEK.1/KSA/9/2024, "Pembukaan Kawasan Taman
+      Wisata Alam (TWA) Kawah Ijen", issued at Sidoarjo 2024-09-06 and signed by the Kepala
+      Balai Besar. It reopens TWA Kawah Ijen from 2024-09-08 for nature tourism, hiking and
+      research, lifting the closure imposed on 2024-07-12 by SE.1289/K2/BIDTEK.1/KSA/07/2024.
+      Its conditions are: follow the applicable SOP, prepare basic climbing safety equipment
+      (torch, mask, cold-weather clothing), follow "protokol kesehatan yang berlaku", and
+      book entry tickets online via tiket.bbksdajatim.org. Published with a SHA-256 anchor.
+    boundary: >-
+      A regulation JVTO operates under, not a permit issued to JVTO. Never present this
+      circular as a JVTO credential, licence, or endorsement. It is also NOT the source of
+      the health-certificate requirement — it defers to a health protocol without stating
+      one. Cite E030 (Ministry of Forestry) for the requirement itself.
     verification_status: verified
     last_verified: 2026-08-22
     proof_ids: [bbksda-surat-edaran-se-1658-ksa-9-2024]
@@ -249,8 +318,8 @@ evidence:
     publisher: TIMES Indonesia (Banyuwangi)
     date: 2024-01-05
     url: https://banyuwangi.times.co.id/news/peristiwa/e1oqyrujmv/pengunjung-kawah-ijen-wajib-bawa-surat-keterangan-sehat
-    description: "Historical press evidence — 'Pengunjung Kawah Ijen Wajib Bawa Surat Keterangan Sehat' (TIMES Indonesia, 2024-01-05)."
-    supports: "Since 6 Jan 2024 BBKSDA Jawa Timur requires every TWA Ijen visitor to carry a doctor-issued surat keterangan sehat; visitors must be physically and mentally fit and free of conditions such as asthma or heart disease."
+    description: "Historical press evidence — 'Pengunjung Kawah Ijen Wajib Bawa Surat Keterangan Sehat' (TIMES Indonesia, 2024-01-05). The instrument it reports is BBKSDA circular SE.35/K2/BIDTEK.1/KSA/1/2024; corroborated independently by E030 (detikJatim) and E031 (Liputan6)."
+    supports: "Since 6 Jan 2024 BBKSDA Jawa Timur requires every TWA Ijen visitor to carry a doctor-issued surat keterangan sehat; visitors must be physically and mentally fit and free of conditions such as asthma or heart disease. No validity period for the certificate is reported by any of the three outlets."
     verification_status: verified
     last_verified: 2026-08-06
     proof_ids: [press-times-ijen-suket-wajib-2024-01-05]

@@ -81,9 +81,12 @@ claims:
       - wiki/sources/ijen-tourist-accidents.md
     output_pages:
       - output/website/pages/travel-guide/
-    evidence_ids: [E006, E007, E015, E019]
-    evidence_count: 4
-    key_proof_ids: [bbksda-surat-edaran-se-1658-ksa-9-2024, sip-dr-ahmad-irwandanu-2026, surat-sehat-sample]
+    evidence_ids: [E020, E030, E031, E006, E007, E015, E019]
+    evidence_count: 7
+    # E020/E030/E031 lead: three independent outlets attributing the requirement to
+    # SE.35/K2/BIDTEK.1/KSA/1/2024. E006 (SE.1658) follows as the later circular that
+    # keeps the protocol in force — supporting authority, not the source.
+    key_proof_ids: [press-times-ijen-suket-wajib-2024-01-05, bbksda-surat-edaran-se-1658-ksa-9-2024, sip-dr-ahmad-irwandanu-2026, surat-sehat-sample]
     tags: [health-screening, bbksda, ijen-relevant, safety, trust-signal]
     last_verified: 2026-08-01
 
