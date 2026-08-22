@@ -21,7 +21,7 @@ tour_url: /tours/from-bali/ijen-bromo-madakaripura-3d2n
 | Day 2 hotel | Joglo Kecombrang Bromo | pre-loaded SSOT | 2026-05-18 | Low |
 | Itinerary Day 1–3 | Bali+ferry→Banyuwangi+screening→Ijen climb→transfer→Bromo sunrise+Madakaripura→SUB | pre-loaded SSOT | 2026-05-18 | None |
 | Health screening timing | Day 1 evening (before Day 2 midnight Ijen climb) | pre-loaded SSOT | 2026-05-18 | None |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | pre-loaded SSOT | 2026-05-18 | Low |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | pre-loaded SSOT | 2026-05-18 | Low |
 | Ferry included | Gilimanuk–Ketapang (Bali→Java) | pre-loaded SSOT | 2026-05-18 | None |
 | NIB in provider | `1102230032918` | pre-loaded SSOT | 2026-05-18 | None |
 | End point | Surabaya (one-way Bali→SUB) | pre-loaded SSOT | 2026-05-18 | None |

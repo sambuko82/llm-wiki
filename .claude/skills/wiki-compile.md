@@ -116,7 +116,7 @@ Run Grep for `4\.8|4\.9|51 reviews|47 reviews` to find any rating/count claims, 
 Grep: (?i)(health screening|medical screening|health certificate)
 ```
 
-Every match must use the mandatory wording — a health certificate is mandatory for every guest before Kawah Ijen crater entry, with BBKSDA SE.1658/KSA.9/2024 cited as supporting authority (not a conditional trigger). Threshold/conditional framing ("when access rules require", "can require", "thresholds apply") is a violation (adjudicated 2026-07-06).
+Every match must use the mandatory wording — a health certificate is mandatory for every guest before Kawah Ijen crater entry, with BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as supporting authority (not a conditional trigger). Threshold/conditional framing ("when access rules require", "can require", "thresholds apply") is a violation (adjudicated 2026-07-06).
 
 ---
 

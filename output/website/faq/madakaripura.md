@@ -92,7 +92,7 @@ The 2 Day Bromo Sunrise Adventure from Surabaya is the shortest and lowest-price
 
 ### Can I visit Madakaripura from Bali?
 
-Yes. The 3 Day Ijen, Bromo & Madakaripura Journey departs from Bali and finishes in Surabaya. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included. Pricing from IDR 4,050,000/person (2 pax) to IDR 2,850,000/person (11+ pax). This package also includes Kawah Ijen — gas masks and mandatory health-screening coordination for every guest on the Ijen segment are included (BBKSDA SE.1658/KSA.9/2024). Plan onward transport from Surabaya before booking. See [[products/packages-full-pricing]].
+Yes. The 3 Day Ijen, Bromo & Madakaripura Journey departs from Bali and finishes in Surabaya. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included. Pricing from IDR 4,050,000/person (2 pax) to IDR 2,850,000/person (11+ pax). This package also includes Kawah Ijen — gas masks and mandatory health-screening coordination for every guest on the Ijen segment are included (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). Plan onward transport from Surabaya before booking. See [[products/packages-full-pricing]].
 
 ### Is Madakaripura visited on the same day as Mount Bromo?
 

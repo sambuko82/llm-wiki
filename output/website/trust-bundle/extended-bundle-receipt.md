@@ -25,7 +25,7 @@ Generated: 2026-06-01 | Method: jvto-verified-output skill (Steps 1–4)
 | Dr. Irwandanu STR | QN00001073380217 | dr-ahmad-irwandanu.md | — | Low |
 | Agung Sambuko rank | Bripka | agung-sambuko.md | — | Low |
 | Agung Sambuko unit | Ditpamobvit East Java | agung-sambuko.md | — | None |
-| BBKSDA regulation | SE.1658/KSA.9/2024 | dr-ahmad-irwandanu.md + kawah-ijen.md | — | Low |
+| BBKSDA regulation | SE.1658/K2/BIDTEK.1/KSA/9/2024 | dr-ahmad-irwandanu.md + kawah-ijen.md | — | Low |
 | Cancellation threshold | 48 hours before Day 1 | jvto-policy-pack-v6.md | — | None |
 | FOC thresholds | 18/35/50 pax | jvto-policy-pack-v6.md | — | None |
 | Total crew | 14 (7 guides + 7 drivers) | crew-registry.md | 2026-05-26 | Low |
@@ -54,7 +54,7 @@ Generated: 2026-06-01 | Method: jvto-verified-output skill (Steps 1–4)
 ## Policy Wording Verification
 
 All policy wording verified against SSOT:
-- ✅ Health screening: mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024 cited as supporting authority, not a conditional trigger)
+- ✅ Health screening: mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as supporting authority, not a conditional trigger)
 - ✅ Cancellation: 48-hour threshold explicit in both the `on_time` and `late` objects
 - ✅ Lifetime Package Credit: non-expiring, not cash, locked to the same package (original pax and price), transferable once with written confirmation
 - ✅ FOC tiers: 18/35/50 pax canonical per jvto-policy-pack-v6.md

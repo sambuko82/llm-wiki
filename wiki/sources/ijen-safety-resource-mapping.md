@@ -40,7 +40,7 @@ Required equipment: gas masks, flashlights (headlamps), cold-weather clothing.
 
 ### 2. Health Screening
 
-Mandatory digital health checks including blood pressure and vital signs recording. Screening ensures fitness to climb and prevents incidents related to heart conditions or asthma. Corroborates existing BBKSDA SE.1658/KSA.9/2024 data in [[credentials/medical-screening]].
+Mandatory digital health checks including blood pressure and vital signs recording. Screening ensures fitness to climb and prevents incidents related to heart conditions or asthma. Corroborates existing BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 data in [[credentials/medical-screening]].
 
 ### 3. Tourist Police Safety Support (Pam Obvit + Patwal)
 

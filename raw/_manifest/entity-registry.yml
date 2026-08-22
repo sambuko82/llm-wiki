@@ -382,7 +382,7 @@ entities:
     tags: [all-inclusive]
 
   - entity_id: ENT-036
-    name: BBKSDA SE.1658/KSA.9/2024
+    name: BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024
     type: policy
     aliases: [Surat Edaran BBKSDA, Ijen Health Screening Mandate]
     wiki_pages: [wiki/credentials/medical-screening.md, wiki/destinations/kawah-ijen.md]

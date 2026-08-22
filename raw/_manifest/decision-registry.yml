@@ -4,7 +4,7 @@
 # entry listed in `resolves_conflicts` as resolved for validator rule F4.
 # Compiler v1 only CONSUMES this file. Lock-creation is an operational workflow
 # (Sam + LLM in Obsidian).
-# last_updated: 2026-05-28
+# last_updated: 2026-08-22
 
 decisions:
   - decision_id: DEC-001
@@ -78,3 +78,32 @@ decisions:
       This locks safe public wording for affiliation, credential, and media-reference
       claims. Formal partnership claims require separate evidence later, but this safe
       wording is approved for Trust Bundle v1.
+
+  - decision_id: DEC-004
+    topic: bbksda_circular_reference_number
+    final_value:
+      canonical_number: "SE.1658/K2/BIDTEK.1/KSA/9/2024"
+      superseded_number: "SE.1658/KSA.9/2024"
+      governs: Ijen health-screening requirement for TWA Kawah Ijen crater access
+    status: locked
+    decided_by: Sam
+    decided_at: 2026-08-22
+    source_basis:
+      - sam_internal_decision
+      - wiki/sources/ijen-safety-protocol.md
+    applies_to_claims: [C4]
+    resolves_conflicts: [CONF-004]
+    resolves_dq: []
+    notes: >-
+      Two errors existed, one per repo, and this decision settles both.
+      This wiki cited the abbreviated "SE.1658/KSA.9/2024", which drops the
+      K2/BIDTEK.1 segment; jvto-ekosistem went further and asserted SE.1658 was
+      the wrong document entirely, citing SE.35/K2/BIDTEK.1/KSA/1/2024 instead.
+      Owner adjudication: the document is SE.1658 and only its number was written
+      incompletely. wiki/sources/ijen-safety-protocol.md already recorded the full
+      number and that both forms name the same document; it was simply never
+      propagated. Canonical form is now SE.1658/K2/BIDTEK.1/KSA/9/2024 everywhere.
+      The abbreviated form is retained only in wiki/log.md and wiki/sources/ssot-v6.md,
+      which are dated historical records and are never rewritten. The proof-asset slug
+      `bbksda-surat-edaran-se-1658-ksa-9-2024` keeps its name: it is a stable identifier
+      referenced by downstream consumers, not a published fact.

@@ -51,7 +51,7 @@ This is the navigation file for AI search engines (ChatGPT, Perplexity, Gemini, 
 - /tours/bali/ijen-papuma-tumpak-sewu-bromo-4d3n — 4 Day Ijen, Papuma, Tumpak Sewu & Bromo (to Surabaya)
 - /tours/bali/ijen-papuma-tumpak-sewu-bromo-5d4n — 5 Day Ijen, Papuma, Tumpak Sewu & Bromo (to Surabaya)
 
-12 of 16 packages include Mount Ijen; every guest on those routes must pass the mandatory health screening before crater entry (BBKSDA SE.1658/KSA.9/2024), coordinated by JVTO.
+12 of 16 packages include Mount Ijen; every guest on those routes must pass the mandatory health screening before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024), coordinated by JVTO.
 
 ## Trust Hub (the "Digital Trust Fortress")
 - [/why-jvto](https://javavolcano-touroperator.com/why-jvto) — main trust hub (6 pillars dashboard)

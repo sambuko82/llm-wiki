@@ -34,7 +34,7 @@ The trail is not technical climbing. It is steep, uneven, and done in darkness, 
 
 ## Health Certificates: The Regulatory Reality
 
-Since 2024, BBKSDA East Java (Surat Edaran SE.1658/KSA.9/2024) has established conditions under which crater access requires a recent local health certificate. When those conditions apply, a valid QR code is the entry requirement: **no certificate, no crater access**.
+Since 2024, BBKSDA East Java (Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024) has established conditions under which crater access requires a recent local health certificate. When those conditions apply, a valid QR code is the entry requirement: **no certificate, no crater access**.
 
 JVTO coordinates the health-screening workflow through the Ijen Digital Health Security System (health.mountijen.com). The process before your hike:
 

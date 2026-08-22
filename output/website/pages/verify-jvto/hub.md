@@ -49,7 +49,7 @@ Founder Agung Sambuko holds the police rank of Bripka and serves in Ditpamobvit 
 
 ### Health Screening
 
-Ijen crater access can require a recent health certificate when BBKSDA SE.1658/KSA.9/2024 thresholds apply. JVTO coordinates the clinic workflow via Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI). The process, partner facilities, and screening photos are documented at:
+Ijen crater access can require a recent health certificate when BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 thresholds apply. JVTO coordinates the clinic workflow via Dr. Ahmad Irwandanu (SIP-licensed, Kemenkes RI). The process, partner facilities, and screening photos are documented at:
 
 [→ /travel-guide/ijen-health-screening]
 

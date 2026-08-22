@@ -20,7 +20,7 @@ tour_url: /tours/from-surabaya/bromo-madakaripura-ijen-3d2n
 | Day 2 hotel | Riverside Homestay | packages-itineraries.md:69 | — | Low |
 | Itinerary Day 1–3 | SUB→Bromo side·Bromo+Madakaripura+health screening→Ijen climb+ferry→Bali | packages-itineraries.md:72–74 | — | None |
 | Health screening timing | Day 2 evening (before Day 3 midnight Ijen climb) | packages-itineraries.md + Ijen-relevant flag | — | None |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | faq-master.md:58 | — | Low |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | faq-master.md:58 | — | Low |
 | Ferry included | Ketapang–Gilimanuk (Java→Bali) | packages-itineraries.md:74 | — | None |
 | NIB in provider | `1102230032918` | legal-licenses.md | — | None |
 

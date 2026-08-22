@@ -86,7 +86,7 @@ See [[people/agung-sambuko]] for the full evidence chain. Full police integratio
 - Surabaya 12: 11 standard + 1 specialty (`taman-safari-prigen-bromo-madakaripura-3d2n`). Confirmed by [[sources/sitemap-2026-05]] (resolved 2026-05-12).
 - Durations: 1D1N → 6D5N
 - All packages: private vehicle, dedicated guide & driver, full inclusions per [[products/packages-overview]]
-- 12 packages include Ijen; every guest must pass a mandatory health screening before crater entry per [[credentials/medical-screening]] (protocol, doctor, facilities), with BBKSDA SE.1658/KSA.9/2024 cited as the supporting authority
+- 12 packages include Ijen; every guest must pass a mandatory health screening before crater entry per [[credentials/medical-screening]] (protocol, doctor, facilities), with BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as the supporting authority
 
 See [[products/packages-overview]] for full list.
 
@@ -102,7 +102,7 @@ Cross-platform sameAs URLs: Trustpilot, Tripadvisor, Google Maps CID, GetYourGui
 
 ## Trust Signals (proof-first architecture)
 
-24 proof items across 9 categories with SHA-256 hashes on file for: NIB, TDUP, SPRIN Polpar, SPRIN Wal Travel, BBKSDA SE.1658/KSA.9/2024, Dr. Irwandanu SIP, HPWKI approval, Booking.com 2015 award. See [[credentials/legal-licenses]] and [[credentials/trust-signals]].
+24 proof items across 9 categories with SHA-256 hashes on file for: NIB, TDUP, SPRIN Polpar, SPRIN Wal Travel, BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, Dr. Irwandanu SIP, HPWKI approval, Booking.com 2015 award. See [[credentials/legal-licenses]] and [[credentials/trust-signals]].
 
 ## Voice Invariants — Critical
 
@@ -115,14 +115,14 @@ Forbidden phrases:
 
 Approved language for Ijen content:
 
-- ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024"
+- ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024"
 - ✅ "Every guest is screened before crater entry; JVTO coordinates the clinic workflow and includes it in the price"
 - ✅ "Blue Fire is a natural phenomenon subject to weather and gas activity"
 - ✅ "Gas masks provided by JVTO"
 
 **Price format**: `IDR X,XXX,XXX/person` — Rupiah only, comma thousand separators. No USD/EUR.
 
-> Ijen health screening (owner-adjudicated 2026-07-06, re-locked 2026-08-03): **mandatory for every guest** before Kawah Ijen crater entry — coordinated by JVTO with Dr. Ahmad Irwandanu and included in the price, matching CLAUDE.md "Core differentiators" line 3. BBKSDA SE.1658/KSA.9/2024 is cited as **supporting authority, not a conditional trigger**; no "can require / when access rules require / thresholds apply" framing. See [[website/brand-voice]] and [[credentials/medical-screening]] for the canonical voice rules.
+> Ijen health screening (owner-adjudicated 2026-07-06, re-locked 2026-08-03): **mandatory for every guest** before Kawah Ijen crater entry — coordinated by JVTO with Dr. Ahmad Irwandanu and included in the price, matching CLAUDE.md "Core differentiators" line 3. BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 is cited as **supporting authority, not a conditional trigger**; no "can require / when access rules require / thresholds apply" framing. See [[website/brand-voice]] and [[credentials/medical-screening]] for the canonical voice rules.
 
 ## Crew
 

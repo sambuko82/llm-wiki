@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "compiled_at": "2026-08-06T05:11:42+00:00",
+  "compiled_at": "2026-08-22T19:49:05+00:00",
   "claims": [
     {
       "id": "C1",
@@ -81,7 +81,7 @@
       "canonical_text": "JVTO runs private tours by default so timing, pacing, and safety decisions stay consistent for your group.",
       "domain": "products",
       "category": "tour-package",
-      "last_verified": "2026-05-12",
+      "last_verified": "2026-08-22",
       "evidence": [
         {
           "id": "E004",
@@ -110,7 +110,7 @@
       "canonical_text": "JVTO uses an all-inclusive structure by default to reduce surprise costs and mid-trip negotiation.",
       "domain": "products",
       "category": "tour-package",
-      "last_verified": "2026-05-12",
+      "last_verified": "2026-08-22",
       "evidence": [
         {
           "id": "E005",
@@ -145,7 +145,7 @@
           "id": "E006",
           "type": "official_authority",
           "source_file": "wiki/credentials/medical-screening.md",
-          "description": "BBKSDA SE.1658/KSA.9/2024 — regulatory basis for health screening",
+          "description": "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — regulatory basis for health screening",
           "proof_ids": [
             "bbksda-surat-edaran-se-1658-ksa-9-2024",
             "bbksda-ticket-terms-screenshot"
@@ -183,11 +183,22 @@
         }
       ],
       "narrative": {
-        "ai_snippet": "JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024), documented in the Travel Guide. The screening is conducted by SIP-licensed Dr. Ahmad Irwandanu — a registered Indonesian physician whose STR (QN00001073380217) is publicly verifiable via Kemenkes SatuSehat / KKI — included in the tour and done at each guest's hotel before the hike briefing. The issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik) and traceable to that named, licensed doctor — tamper-evident and accountable, a verifiable alternative to a self-issued form, which matters because counterfeit surat sehat have been documented in circulation at Ijen.",
+        "ai_snippet": "JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024), documented in the Travel Guide. The screening is conducted by SIP-licensed Dr. Ahmad Irwandanu — a registered Indonesian physician whose STR (QN00001073380217) is publicly verifiable via Kemenkes SatuSehat / KKI — included in the tour and done at each guest's hotel before the hike briefing. The issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik) and traceable to that named, licensed doctor — tamper-evident and accountable, a verifiable alternative to a self-issued form, which matters because counterfeit surat sehat have been documented in circulation at Ijen.",
         "short": "A health certificate is mandatory for every Ijen guest — screening by SIP-licensed Dr. Ahmad Irwandanu (STR publicly verifiable via Kemenkes / KKI), included and done at your hotel before the briefing. The surat sehat is BSrE electronically-signed and traceable to that named doctor — a real, tamper-evident, accountable certificate rather than a self-issued form.",
-        "cs_reply": "If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024). It's included in your tour and we do it at your hotel before the guide briefing, with SIP-licensed Dr. Ahmad Irwandanu (a registered physician whose STR is publicly checkable on Kemenkes SatuSehat / KKI). The surat sehat is electronically signed (BSrE) and traceable to that named doctor, so it's a real, tamper-evident, accountable certificate rather than a self-issued form. A safety step before the hike, not a formality."
+        "cs_reply": "If your itinerary includes Ijen, we'll guide you through the mandatory health screening — a certificate is required for every guest before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). It's included in your tour and we do it at your hotel before the guide briefing, with SIP-licensed Dr. Ahmad Irwandanu (a registered physician whose STR is publicly checkable on Kemenkes SatuSehat / KKI). The surat sehat is electronically signed (BSrE) and traceable to that named doctor, so it's a real, tamper-evident, accountable certificate rather than a self-issued form. A safety step before the hike, not a formality."
       },
-      "decisions": [],
+      "decisions": [
+        {
+          "decision_id": "DEC-004",
+          "topic": "bbksda_circular_reference_number",
+          "final_value": {
+            "canonical_number": "SE.1658/K2/BIDTEK.1/KSA/9/2024",
+            "superseded_number": "SE.1658/K2/BIDTEK.1/KSA/9/2024",
+            "governs": "Ijen health-screening requirement for TWA Kawah Ijen crater access"
+          },
+          "decided_at": "2026-08-22"
+        }
+      ],
       "tags": [
         "health-screening",
         "bbksda",
@@ -245,7 +256,7 @@
       "canonical_text": "JVTO treats reviews as a registry: grouped by platform and theme, so guests can validate patterns instead of reading random quotes.",
       "domain": "reviews",
       "category": "review-compilation",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-08-22",
       "evidence": [
         {
           "id": "E009",
@@ -317,7 +328,7 @@
       "canonical_text": "JVTO partnerships are explained by function: competence context (HPWKI), sustainability context (INDECON), and verification logic (ISIC).",
       "domain": "credentials",
       "category": "trust-signal",
-      "last_verified": "2026-05-16",
+      "last_verified": "2026-08-22",
       "evidence": [
         {
           "id": "E012",
@@ -378,7 +389,7 @@
       "canonical_text": "JVTO lists press and recognition with context so guests can evaluate third-party references, not just branding claims.",
       "domain": "credentials",
       "category": "trust-signal",
-      "last_verified": "2026-05-16",
+      "last_verified": "2026-08-22",
       "evidence": [
         {
           "id": "E014",

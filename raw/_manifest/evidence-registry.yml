@@ -56,7 +56,7 @@ evidence:
     claim: C4
     source_file: wiki/credentials/medical-screening.md
     evidence_type: 1  # Official authority
-    description: BBKSDA SE.1658/KSA.9/2024 — regulatory basis for health screening
+    description: BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — regulatory basis for health screening
     verification_status: verified
     last_verified: 2026-05-25
     proof_ids: [bbksda-surat-edaran-se-1658-ksa-9-2024, bbksda-ticket-terms-screenshot]

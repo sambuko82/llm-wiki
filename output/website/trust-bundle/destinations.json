@@ -40,7 +40,7 @@
       "health_screening": {
         "required": true,
         "conditional": true,
-        "regulation": "BBKSDA SE.1658/KSA.9/2024",
+        "regulation": "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024",
         "gate_rule": "No valid health certificate = no crater-zone access"
       },
       "jvto_packages": [

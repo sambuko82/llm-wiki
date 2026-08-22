@@ -23,7 +23,7 @@ Choosing between East Java’s two iconic active volcanoes depends on your physi
 | **Hike Distance** | ~1.5 km (flat walk + 250 concrete stairs) | ~3 km one-way (~90 min steep ascent) |
 | **Optional Descent** | None | ~700 m steep rocky path down to crater floor |
 | **Departure Time** | 03:00 WIB (from Bromo hotels) | 00:00 WIB (from Banyuwangi/Bondowoso) |
-| **Health Certificate** | Not required | **Yes** — mandatory for every guest before crater entry (BBKSDA SE.1658/KSA.9/2024) |
+| **Health Certificate** | Not required | **Yes** — mandatory for every guest before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024) |
 | **Required Safety Gear** | Dust mask (for volcanic sand) | Professional gas mask & headlamp |
 
 ---
@@ -47,7 +47,7 @@ Mount Ijen (2,386 m) is a stark, rugged environment. The climb is conducted in t
 ### The Experience
 The climb begins at 02:00 WIB from the Paltuding trailhead. The path is a steep, unpaved 3 km dirt track that takes roughly 90 minutes to ascend. To see the Blue Fire, you must descend a steep, rocky, single-file path 700 meters into the crater. Here, you will wear professional chemical gas masks to filter out dense sulfur dioxide fumes. At sunrise, you see the turquoise-colored acidic lake (pH ≈ 0) and meet the local sulfur miners carrying 80 kg loads up the crater wall.
 
-> **Safety & Regulatory Note**: Blue Fire is a natural phenomenon subject to weather and gas activity; sightings are never guaranteed. Additionally, a health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024). JVTO coordinates the clinic screening workflow with our licensed medical officer for every guest on Ijen routes, and includes it in the price.
+> **Safety & Regulatory Note**: Blue Fire is a natural phenomenon subject to weather and gas activity; sightings are never guaranteed. Additionally, a health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). JVTO coordinates the clinic screening workflow with our licensed medical officer for every guest on Ijen routes, and includes it in the price.
 
 ### Who is it for?
 Ijen is suited for active travelers with good physical conditioning, stable footing, and no history of severe cardiovascular or respiratory issues (such as asthma).

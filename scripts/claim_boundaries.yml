@@ -69,8 +69,8 @@ boundaries:
     pattern: "(?i)(mandatory and non-negotiable|no valid qr.{0,12}no access)"
     # Safe when the same line attributes the rule to BBKSDA / access rules rather than to JVTO.
     unless: ["bbksda", "not ours", "access rule", "that rule is", "se.1658"]
-    message: "Medical screening stated as a universal JVTO rule rather than the conditional BBKSDA rule."
-    fix: "Conditional: screening is included; BBKSDA access rules may require/verify completion under current rules."
+    message: "Medical screening stated as JVTO's own rule rather than the BBKSDA requirement JVTO operates under."
+    fix: "Attribute the requirement: a health certificate is mandatory for every guest before crater entry under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024; JVTO includes and coordinates the screening. Never frame it as conditional or threshold-based (superseded 2026-07-06), and never as a rule JVTO itself imposes."
   - id: ISIC-PARTNER
     pattern: "(?i)isic.{0,40}?(official provider listing|as a partner|is a partner)"
     message: "ISIC asserted as partner / official provider listing without direct provider evidence."

@@ -17,13 +17,13 @@ It is also a hike with a documented history of cardiac emergencies.
 
 Since 2015, seven tourist incidents have been recorded at Ijen — including four fatalities. Half of those deaths were fitness-related: a 68-year-old who collapsed from exhaustion and respiratory distress, a 64-year-old who suffered a heart attack at Post 3. These are not freak accidents. They are predictable outcomes on a steep, high-altitude, sulfurous trail for guests whose baseline health was never assessed before the climb.
 
-That is precisely why BBKSDA East Java — the government authority controlling all access to Kawah Ijen — issued **Surat Edaran SE.1658/KSA.9/2024**: the regulation under which every trekker must present a local health certificate before entering the crater zone.
+That is precisely why BBKSDA East Java — the government authority controlling all access to Kawah Ijen — issued **Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024**: the regulation under which every trekker must present a local health certificate before entering the crater zone.
 
 ## Who Requires the Health Certificate — BBKSDA, Not JVTO
 
 This is the first thing to understand: JVTO does not unilaterally impose a health screening requirement. The rule originates with **BBKSDA East Java** (Balai Besar Konservasi Sumber Daya Alam), the Nature Conservation Agency that manages the Kawah Ijen nature reserve.
 
-Under SE.1658/KSA.9/2024, BBKSDA requires every visitor to carry a verifiable health certificate. No valid health certificate = no crater-zone access. BBKSDA staff check the certificate at the Paltuding gate.
+Under SE.1658/K2/BIDTEK.1/KSA/9/2024, BBKSDA requires every visitor to carry a verifiable health certificate. No valid health certificate = no crater-zone access. BBKSDA staff check the certificate at the Paltuding gate.
 
 JVTO's role is coordination: JVTO arranges the mandatory screening workflow so guests arrive at Paltuding ready to enter. The session is included in the package price and scheduled before the night departure. It is a service, not an arbitrary gatekeeping policy.
 

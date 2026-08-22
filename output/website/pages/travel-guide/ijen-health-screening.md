@@ -13,9 +13,9 @@ voice: Style B
 
 ## What the Access Rule Is
 
-BBKSDA Jawa Timur — the government conservation agency responsible for the Kawah Ijen Natural Tourism Park — issued Surat Edaran SE.1658/KSA.9/2024 establishing health-certificate requirements for Ijen crater zone access.
+BBKSDA Jawa Timur — the government conservation agency responsible for the Kawah Ijen Natural Tourism Park — issued Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024 establishing health-certificate requirements for Ijen crater zone access.
 
-**A health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/KSA.9/2024).** JVTO coordinates the mandatory clinic workflow.
+**A health certificate is mandatory for every guest before Kawah Ijen crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024).** JVTO coordinates the mandatory clinic workflow.
 
 The certificate requirement is regulatory, set by BBKSDA East Java. It is not unilaterally imposed by JVTO. Whether and when it applies depends on current BBKSDA directives, which JVTO monitors. At the crater access gate, checkpoint staff check the health certificate. No valid health certificate means no crater-zone access.
 

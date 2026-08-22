@@ -5,7 +5,7 @@
     "name": "3 Day Ijen, Bromo & Madakaripura Waterfall Journey from Bali to Surabaya",
     "image": "https://javavolcano-touroperator.com/ops/ijen-geopark-briefing.png",
     "url": "https://javavolcano-touroperator.com/tours/from-bali/ijen-bromo-madakaripura-3d2n",
-    "description": "3-day overland private tour from Bali to Surabaya: Kawah Ijen Blue Fire crater (midnight hike, Day 2), Mount Bromo sunrise (private 4WD jeep, Day 3), and Madakaripura Waterfall canyon descent (Day 3) — starting with the Gilimanuk–Ketapang ferry from Bali and finishing in Surabaya. No return to Bali. Health screening coordinated for Ijen crater access under BBKSDA SE.1658/KSA.9/2024. 100% private. Licensed operator NIB 1102230032918.",
+    "description": "3-day overland private tour from Bali to Surabaya: Kawah Ijen Blue Fire crater (midnight hike, Day 2), Mount Bromo sunrise (private 4WD jeep, Day 3), and Madakaripura Waterfall canyon descent (Day 3) — starting with the Gilimanuk–Ketapang ferry from Bali and finishing in Surabaya. No return to Bali. Health screening coordinated for Ijen crater access under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024. 100% private. Licensed operator NIB 1102230032918.",
     "duration": "P3D",
     "touristType": "International independent travellers",
     "inLanguage": "en",
@@ -24,7 +24,7 @@
           "item": {
             "@type": "Trip",
             "name": "Day 1 — Bali to Banyuwangi for Ijen Staging",
-            "description": "Private transfer from Bali. Gilimanuk–Ketapang ferry crossing to Banyuwangi (Java). Check-in at Luminor Hotel Banyuwangi. Evening health screening (SpO2, blood pressure, heart rate — BBKSDA SE.1658/KSA.9/2024) before the midnight Ijen departure. Hotel: Luminor Hotel."
+            "description": "Private transfer from Bali. Gilimanuk–Ketapang ferry crossing to Banyuwangi (Java). Check-in at Luminor Hotel Banyuwangi. Evening health screening (SpO2, blood pressure, heart rate — BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024) before the midnight Ijen departure. Hotel: Luminor Hotel."
           }
         },
         {
@@ -106,7 +106,7 @@
         "name": "When does the Ijen health screening happen on this tour?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "On this tour, health screening is coordinated on the evening of Day 1 — after check-in at Luminor Hotel Banyuwangi and before the midnight Ijen departure. As required under BBKSDA access regulations (Surat Edaran SE.1658/KSA.9/2024), licensed medical staff measure SpO2, blood pressure, heart rate, and respiratory history. The resulting surat sehat is BSrE (Balai Sertifikasi Elektronik) electronically signed and traceable to the doctor's SIP, and a valid certificate is checked by BBKSDA at the crater access gate. No valid health certificate means no crater-zone access."
+          "text": "On this tour, health screening is coordinated on the evening of Day 1 — after check-in at Luminor Hotel Banyuwangi and before the midnight Ijen departure. As required under BBKSDA access regulations (Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024), licensed medical staff measure SpO2, blood pressure, heart rate, and respiratory history. The resulting surat sehat is BSrE (Balai Sertifikasi Elektronik) electronically signed and traceable to the doctor's SIP, and a valid certificate is checked by BBKSDA at the crater access gate. No valid health certificate means no crater-zone access."
         }
       },
       {

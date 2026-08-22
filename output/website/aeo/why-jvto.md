@@ -68,7 +68,7 @@ Pricing is per-person by group size, confirmed before deposit. The e-voucher is 
 ## E. Ijen Health Screening (C4)
 
 ### Does JVTO arrange health screening for Kawah Ijen?
-For Ijen-inclusive packages, JVTO coordinates health-screening when BBKSDA SE.1658/KSA.9/2024 access rules require it. Screening is conducted by Dr. Ahmad Irwandanu (SIP-credentialed). Gas masks and trekking poles are standard inclusions on all Ijen routes.
+For Ijen-inclusive packages, JVTO coordinates health-screening when BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 access rules require it. Screening is conducted by Dr. Ahmad Irwandanu (SIP-credentialed). Gas masks and trekking poles are standard inclusions on all Ijen routes.
 
 ### Who is Dr. Ahmad Irwandanu?
 Dr. Ahmad Irwandanu is JVTO's licensed medical officer for Ijen health-screening coordination. His SIP credentials are publicly verifiable at satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217 and kki.go.id/cekdokter/form before booking.

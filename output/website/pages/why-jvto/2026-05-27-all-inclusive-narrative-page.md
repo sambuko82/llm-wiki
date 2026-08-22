@@ -76,7 +76,7 @@ For every one of our 16 canonical tour packages, the following items are pre-pai
 - Trekking poles for Ijen routes
 
 **Ijen-specific safety coordination** (on Ijen-relevant packages, where BBKSDA access rules apply)
-- Health-screening workflow coordination with our licensed physician Dr. Ahmad Irwandanu (STR verifiable through Kemenkes SatuSehat SDMK), conducted before the pre-dawn hike when BBKSDA SE.1658/KSA.9/2024 thresholds require it
+- Health-screening workflow coordination with our licensed physician Dr. Ahmad Irwandanu (STR verifiable through Kemenkes SatuSehat SDMK), conducted before the pre-dawn hike when BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 thresholds require it
 
 **Comfort items**
 - Daily mineral water supply
@@ -206,7 +206,7 @@ A: The deposit price equals the voucher price equals the trip price. The only si
 | Voice rule | Applied? |
 |---|---|
 | No "Blue Fire guaranteed" or "100% Blue Fire visible" | ✓ Not used; Blue Fire not central to this page |
-| Conditional framing for Ijen health screening | ✓ "when BBKSDA SE.1658/KSA.9/2024 thresholds require it" |
+| Conditional framing for Ijen health screening | ✓ "when BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 thresholds require it" |
 | Founder EAV framing | ✓ "Bripka Agung Sambuko... active officer of the Indonesian Tourist Police (Ditpamobvit, East Java)" |
 | Operator EAV framing | ✓ "PT Java Volcano Rendezvous, NIB 1102230032918, TDUP issued 2023-02-11" |
 | IDR-only price format | ✓ ("IDR 500,000 per person" in exclusion note) |

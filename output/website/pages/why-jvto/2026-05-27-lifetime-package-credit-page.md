@@ -142,7 +142,7 @@ If JVTO cancels, postpones, or reroutes the trip due to volcanic activity, gas a
 
 **Health screening denial (Ijen routes)**
 
-A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024; JVTO coordinates the screening and includes it in the price. If a guest is denied medical clearance on an Ijen-relevant package, the affected itinerary components are non-refundable. The reason: by the day of screening, BBKSDA entrance permits, hotel rooms, and crew assignments have all been committed. We can only avoid this by encouraging early honest disclosure during booking — if you have a known cardiovascular or respiratory condition, tell us at the inquiry stage so we can propose an Ijen-free route from the same departure city.
+A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024; JVTO coordinates the screening and includes it in the price. If a guest is denied medical clearance on an Ijen-relevant package, the affected itinerary components are non-refundable. The reason: by the day of screening, BBKSDA entrance permits, hotel rooms, and crew assignments have all been committed. We can only avoid this by encouraging early honest disclosure during booking — if you have a known cardiovascular or respiratory condition, tell us at the inquiry stage so we can propose an Ijen-free route from the same departure city.
 
 **Force majeure on the guest side does not automatically waive the 48-hour rule**
 
@@ -224,7 +224,7 @@ A: This is a force majeure situation. JVTO may offer reasonable route alternativ
 | Direct, evidence-led tone | ✓ — reads as honest reframe, not promotional |
 | Exact policy mechanics match v6 source | ✓ — 48h cutoff, same-package non-expiring credit, transferable once, partial-pax cash 100/50/0, force majeure clause, mandatory health screening all per policy pack v6 |
 | Madakaripura helmet caveat | N/A |
-| Ijen health screening framing | ✓ mandatory for every guest (BBKSDA SE.1658/KSA.9/2024 supporting authority) |
+| Ijen health screening framing | ✓ mandatory for every guest (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 supporting authority) |
 
 ---
 

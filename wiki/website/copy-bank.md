@@ -61,9 +61,9 @@ Today, we act as a bridge between wild adventure and professional safety standar
 
 *From [[website/brand-voice]] §voice-invariants. Use EXACTLY these phrases.*
 
-- "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024."
+- "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 - "Blue Fire is a natural phenomenon subject to weather and gas activity."
-- "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024."
+- "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 - "Gas masks provided by JVTO."
 - "Health-certificate screening coordination is required for every Ijen guest."
 

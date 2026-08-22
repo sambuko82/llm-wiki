@@ -20,8 +20,8 @@ tour_url: /tours/from-surabaya/ijen-2d1n
 | Itinerary Day 1 | SUB→Bondowoso (Riverside Homestay) + health screening | User brief 2026-05-18 | 2026-05-18 | None |
 | Itinerary Day 2 | Midnight Paltuding→Ijen crater (Blue Fire)→breakfast→SUB | User brief 2026-05-18 | 2026-05-18 | None |
 | Hotel Night 1 | Riverside Homestay (Bondowoso) | User brief 2026-05-18 | 2026-05-18 | Low |
-| BBKSDA SE reference | SE.1658/KSA.9/2024 | faq-master.md:58 | 2026-05-18 | Low |
-| Health screening wording | Conditional language — "as required under BBKSDA SE.1658/KSA.9/2024" | faq-master.md (health_wording_mode:conditional) | 2026-05-18 | None |
+| BBKSDA SE reference | SE.1658/K2/BIDTEK.1/KSA/9/2024 | faq-master.md:58 | 2026-05-18 | Low |
+| Health screening wording | Conditional language — "as required under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024" | faq-master.md (health_wording_mode:conditional) | 2026-05-18 | None |
 | subjectOf destinations | Kawah Ijen only | User brief 2026-05-18 | 2026-05-18 | None |
 | Ijen geo | lat -8.0580, lon 114.2420, Banyuwangi | SSOT geo list | 2026-05-18 | None |
 | NIB in provider | `1102230032918` | legal-licenses.md | 2026-05-18 | None |

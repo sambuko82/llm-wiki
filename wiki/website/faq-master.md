@@ -13,7 +13,7 @@ stale_after_days: 60
 
 20 canonical FAQs from [[sources/ssot-v6]] §6_5_faq_logic. All answers comply with [[website/brand-voice]] voice invariants. Formatted for direct AEO citation and FAQPage schema generation.
 
-Voice invariants in effect — health-related FAQs (Q6, Q7) use the mandatory Ijen-screening wording (health certificate mandatory for every guest before crater entry; BBKSDA SE.1658/KSA.9/2024 cited as supporting authority, not a conditional trigger — adjudicated 2026-07-06). Guarantee-style answers (Q19) explicitly negate guarantees.
+Voice invariants in effect — health-related FAQs (Q6, Q7) use the mandatory Ijen-screening wording (health certificate mandatory for every guest before crater entry; BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 cited as supporting authority, not a conditional trigger — adjudicated 2026-07-06). Guarantee-style answers (Q19) explicitly negate guarantees.
 
 ---
 
@@ -39,7 +39,7 @@ Full legal text for booking and cancellation is published at https://javavolcano
 All JVTO tours are private only. JVTO does not mix bookings with other guests or sell "seat in coach" options. Your vehicle, driver, and guide are arranged for your party alone. See [[products/packages-overview]].
 
 **Q14. What is included in the price?**
-All JVTO packages include: private transport (AC MPV / Hiace by group size), dedicated crew (driver-guide or driver + escort guide), all entrance fees and permits, mineral water daily, full pick-up to drop-off assistance, JVTO travel T-shirt, meals as stated (minimum breakfast all packages). Bromo-inclusive packages add a private 4WD jeep. Ijen-relevant packages add gas masks, trekking poles, and the mandatory health-screening coordination (BBKSDA SE.1658/KSA.9/2024). Bali-origin packages add ferry crossing (Gilimanuk–Ketapang). See [[products/packages-overview]] §inclusions. Madakaripura helmets are provided by the local site management at the canyon entrance — **not** a JVTO inclusion.
+All JVTO packages include: private transport (AC MPV / Hiace by group size), dedicated crew (driver-guide or driver + escort guide), all entrance fees and permits, mineral water daily, full pick-up to drop-off assistance, JVTO travel T-shirt, meals as stated (minimum breakfast all packages). Bromo-inclusive packages add a private 4WD jeep. Ijen-relevant packages add gas masks, trekking poles, and the mandatory health-screening coordination (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024). Bali-origin packages add ferry crossing (Gilimanuk–Ketapang). See [[products/packages-overview]] §inclusions. Madakaripura helmets are provided by the local site management at the canyon entrance — **not** a JVTO inclusion.
 
 **Q11. Do you offer ISIC student deals?**
 Yes. JVTO is an official ISIC provider (ID 259268, verifiable at https://www.isic.org/discounts/?providerId=259268). Verified international students access adapted rates on selected packages via the ISIC Alive Verify API. See [[credentials/trust-signals]] §partnership-authority.
@@ -52,12 +52,12 @@ Key principles: layering, grip, simplicity. Layered clothing for cold pre-dawn s
 
 ---
 
-## C. Ijen Health-Screening (Mandatory — BBKSDA SE.1658/KSA.9/2024)
+## C. Ijen Health-Screening (Mandatory — BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024)
 
 **Q6. How does the Ijen health screening work?**
-> ⚠ health_wording_mode: **mandatory** — a health certificate is required for every guest before Kawah Ijen crater entry. BBKSDA SE.1658/KSA.9/2024 is cited as supporting regulatory authority/evidence, not as a conditional trigger. Adjudicated 2026-07-06, supersedes the 2026-07-05 conditional decision.
+> ⚠ health_wording_mode: **mandatory** — a health certificate is required for every guest before Kawah Ijen crater entry. BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 is cited as supporting regulatory authority/evidence, not as a conditional trigger. Adjudicated 2026-07-06, supersedes the 2026-07-05 conditional decision.
 
-For tours that include the Ijen night hike, a health certificate is mandatory for every guest before crater entry — JVTO arranges the health-screening coordination, conducted by licensed medical staff, per BBKSDA Surat Edaran SE.1658/KSA.9/2024 for the Ijen crater zone. The aim is to reduce the risk of sending unfit guests into a demanding environment with sulphur gas and steep trails. Vitals measured digitally include SpO2, blood pressure, heart rate, and respiratory history. The surat sehat is BSrE (Balai Sertifikasi Elektronik) electronically signed and traceable to the doctor's SIP — a real, accountable certificate, not a self-issued form — and a valid certificate is checked by BBKSDA at the crater access gate. **No valid health certificate = no crater-zone access.** See [[people/dr-ahmad-irwandanu]] for the full protocol.
+For tours that include the Ijen night hike, a health certificate is mandatory for every guest before crater entry — JVTO arranges the health-screening coordination, conducted by licensed medical staff, per BBKSDA Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024 for the Ijen crater zone. The aim is to reduce the risk of sending unfit guests into a demanding environment with sulphur gas and steep trails. Vitals measured digitally include SpO2, blood pressure, heart rate, and respiratory history. The surat sehat is BSrE (Balai Sertifikasi Elektronik) electronically signed and traceable to the doctor's SIP — a real, accountable certificate, not a self-issued form — and a valid certificate is checked by BBKSDA at the crater access gate. **No valid health certificate = no crater-zone access.** See [[people/dr-ahmad-irwandanu]] for the full protocol.
 
 **Q7. What happens if I do not pass the Ijen health screening?**
 If screening staff or the JVTO team advise that you should not attempt the hike, JVTO follows that decision — it protects your safety and others on the trail. The climb is cancelled for that individual (not the group); alternatives include waiting at base camp or a safe zone. The screening session cost is non-refundable. The group continues.

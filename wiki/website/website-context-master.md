@@ -45,7 +45,7 @@ Single reference for website implementation. Does not duplicate `output/website/
 | HPWKI AHU ID | **AHU-0001072.AH.01.07.TAHUN 2024** | legal-licenses.md | Low |
 | ISIC Provider ID | **259268** | legal-licenses.md | Low |
 | Dr. Irwandanu STR | **QN00001073380217** | dr-ahmad-irwandanu.md | Low |
-| BBKSDA Surat Edaran | **SE.1658/KSA.9/2024** | dr-ahmad-irwandanu.md + kawah-ijen.md | Low |
+| BBKSDA Surat Edaran | **SE.1658/K2/BIDTEK.1/KSA/9/2024** | dr-ahmad-irwandanu.md + kawah-ijen.md | Low |
 | Bank BRI account | `001301001779564` SWIFT `BRINIDJAXXX` (holder: PT Java Volcano Rendezvous) | jvto-policy-pack-v6.md | Low |
 | Bank BCA account | `1200944352` SWIFT `CENAIDJAXXX` (holder: PT Java Volcano Rendezvous) | jvto-policy-pack-v6.md | Low |
 | Legal name | **PT Java Volcano Rendezvous** | legal-licenses.md | None |
@@ -123,19 +123,19 @@ Single reference for website implementation. Does not duplicate `output/website/
 
 ### 3.1 Ijen Health Screening — Mandatory Rule
 
-**Regulatory basis**: BBKSDA Surat Edaran SE.1658/KSA.9/2024 (cited as supporting authority, not a conditional trigger).
+**Regulatory basis**: BBKSDA Surat Edaran SE.1658/K2/BIDTEK.1/KSA/9/2024 (cited as supporting authority, not a conditional trigger).
 
 The screening is **not JVTO-imposed**. It is regulatory, and it is **mandatory for every guest**: JVTO **coordinates** the clinic workflow so guests can satisfy the BBKSDA requirement.
 
-> **Canonical sentence** (adjudicated 2026-07-06, supersedes the 2026-07-05 conditional decision and SSOT §2_4 — see [[credentials/medical-screening]]): A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024.
+> **Canonical sentence** (adjudicated 2026-07-06, supersedes the 2026-07-05 conditional decision and SSOT §2_4 — see [[credentials/medical-screening]]): A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024.
 
 **When to apply**: Any content mentioning Ijen health certificate, health check, or medical screening.
 
 **Approved wording:**
-- ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024."
-- ✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024."
+- ✅ "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
+- ✅ "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024."
 - ✅ "Health-certificate screening coordination is required for every Ijen guest."
-- ✅ "Health screening is mandatory under BBKSDA SE.1658/KSA.9/2024, cited here as supporting authority."
+- ✅ "Health screening is mandatory under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024, cited here as supporting authority."
 
 **Forbidden wording** (adjudicated 2026-07-06):
 - ❌ "Ijen access rules can require a recent local health certificate" (or any threshold-conditional framing — superseded 2026-07-06)
@@ -317,8 +317,8 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 |---|---|---|
 | "Blue Fire guaranteed" | Weather-dependent, cannot be promised | "Blue Fire is a natural phenomenon subject to weather and gas activity." |
 | "100% Blue Fire visible" | Same | Same |
-| "Ijen access rules can require a health certificate" (threshold-conditional framing — superseded 2026-07-06) | Screening is mandatory for every guest; BBKSDA sets the rule | "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/KSA.9/2024." |
-| "Required by JVTO" (for health screening) | Wrong — BBKSDA rule, JVTO coordinates | "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/KSA.9/2024." |
+| "Ijen access rules can require a health certificate" (threshold-conditional framing — superseded 2026-07-06) | Screening is mandatory for every guest; BBKSDA sets the rule | "A health certificate is mandatory for every guest before Kawah Ijen crater entry, per BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024." |
+| "Required by JVTO" (for health screening) | Wrong — BBKSDA rule, JVTO coordinates | "JVTO coordinates the mandatory clinic workflow under BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024." |
 | "JVTO provides police escort" (unconditional) | Conditional on group size and approval | Approved police escort wording (§3.8) |
 | "Flexible cancellation available" | Too vague — misleads on policy | State the 48h threshold explicitly |
 | "Full refund" | Not cash — Lifetime Package Credit | "100% Lifetime Package Credit (non-expiring)" |
@@ -466,7 +466,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 | Homepage hero | C3 (all-inclusive), C1 (police-led) | "No hidden costs" + "Tourist Police officer (Ditpamobvit)" |
 | Homepage trust bar | C6 (reviews), C5 (verifiable) | "4.8★ Trustpilot (51 reviews)" + NIB link |
 | Tour pages (inclusions section) | C3, C2 | Policy pack inclusions + "100% private" |
-| Tour pages (Ijen-relevant: health) | C4 (mandatory) | BBKSDA SE.1658/KSA.9/2024 + Dr. Irwandanu SIP |
+| Tour pages (Ijen-relevant: health) | C4 (mandatory) | BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 + Dr. Irwandanu SIP |
 | Tour pages (reviews) | C6 | Trustpilot 4.8/51 |
 | /why-jvto | C1, C2, C3, C7 | Founder credentials, crew registry, policy pack |
 | /verify-jvto | C5, C8, C9 | NIB/TDUP/HPWKI docs + press articles |
@@ -490,7 +490,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 | ISIC Provider | 259268 | legal-licenses.md | — | Low |
 | Dr. Irwandanu STR | QN00001073380217 | dr-ahmad-irwandanu.md | — | Low |
 | Bripka rank / unit | Ditpamobvit East Java | agung-sambuko.md | — | Low |
-| BBKSDA regulation | SE.1658/KSA.9/2024 | dr-ahmad-irwandanu.md + kawah-ijen.md | — | Low |
+| BBKSDA regulation | SE.1658/K2/BIDTEK.1/KSA/9/2024 | dr-ahmad-irwandanu.md + kawah-ijen.md | — | Low |
 | Cancellation threshold | 48 hours before Day 1 | jvto-policy-pack-v6.md | — | None |
 | FOC thresholds | 18/35/50 pax | jvto-policy-pack-v6.md | — | None |
 
