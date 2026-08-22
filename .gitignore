@@ -16,6 +16,9 @@ magma-feed/exports/
 # Playwright MCP browser session artifacts
 .playwright-mcp/
 
+# Firecrawl scrape artifacts (raw data already ingested into wiki/)
+.firecrawl/
+
 # Obsidian graph layout state (changes on every pan/zoom, not content)
 .obsidian/graph.json
 
