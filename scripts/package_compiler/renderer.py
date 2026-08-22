@@ -237,6 +237,31 @@ def build_manifest(sources, findings: list[dict], *, dry_run: bool,
         },
         "findings_by_rule": by_rule,
         "artifacts": [n for n in OUTPUTS if n != "_manifest.json"],
+        # Same shape as policy-bundle and trust-bundle carry, so a consumer runs one
+        # generic gate across every bundle instead of a special case per bundle.
+        # jvto-web already syncs this bundle via npm run sync:packages; the contract
+        # below states the checks it was doing from a handoff doc rather than from
+        # the manifest itself.
+        "sync_contract": {
+            "recommended_consumers": ["jvto-web", "jvto-ekosistem"],
+            "source_path": "output/products/package-readiness/",
+            "targets": {
+                "jvto-web": "src/data/package-readiness/",
+                "jvto-ekosistem": "archive/llm-wiki-snapshot/package-readiness/",
+            },
+            "required_gate": {
+                "schema_version": SCHEMA_VERSION,
+                "clean": True,
+            },
+            "required_files": list(OUTPUTS),
+            "consumer_entrypoint": "package-registry.json",
+            "validation_files": ["gap-report.json"],
+            "failure_rule": (
+                "Refuse sync if schema_version mismatches, clean is not true, any "
+                "required file is missing, or gap-report.json reports any "
+                "error-severity finding."
+            ),
+        },
         "clean": not any(f["severity"] == "error" for f in findings),
     }
     if counts is not None:

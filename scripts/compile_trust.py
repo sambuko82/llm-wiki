@@ -173,7 +173,7 @@ def main() -> int:
 
     # Append log line
     log_line = (
-        f"\n## [{compiled_at[:10]}] compile | trust-bundle v0.1.0 — "
+        f"\n## [{compiled_at[:10]}] compile | {manifest_doc['schema_version']} — "
         f"{len(claims)} claims, {len(report.errors)} errors, {len(report.warnings)} warnings\n"
     )
     with LOG_PATH.open("a", encoding="utf-8") as f:

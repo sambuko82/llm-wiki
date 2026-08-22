@@ -1,6 +1,8 @@
 {
-  "compiled_at": "2026-08-22T19:59:15+00:00",
-  "compiler_version": "0.1.0",
+  "schema_version": "trust-bundle/v1.0",
+  "generated_by": "scripts/compile_trust.py",
+  "compiled_at": "2026-08-22T20:02:27+00:00",
+  "compiler_version": "1.0.0",
   "inputs": {
     "claims": 9,
     "evidence": 29,
@@ -31,5 +33,52 @@
     "decision-registry.yml": "sha256:83dd9c9b0d8d6d44",
     "conflict-log.md": "sha256:6c84f6fc564a6ad0",
     "aeo-claims.md": "sha256:5fefc7ca4554be08"
-  }
+  },
+  "artifacts": [
+    "claims.json",
+    "faq.json",
+    "aeo-snippets.json",
+    "schema/organization.json",
+    "schema/faq-page.json",
+    "schema/tourist-trip.json"
+  ],
+  "unmanaged_files": {
+    "note": "Co-located in this directory but written by no script and not covered by the F1-F8 validation or the hashes above. Do not treat them as compiler output.",
+    "files": [
+      "destinations.json",
+      "operational.json",
+      "people.json",
+      "policies.json",
+      "products.json",
+      "extended-bundle-receipt.md"
+    ]
+  },
+  "sync_contract": {
+    "recommended_consumers": [
+      "jvto-web",
+      "jvto-ekosistem"
+    ],
+    "source_path": "output/website/trust-bundle/",
+    "targets": {
+      "jvto-web": "src/data/trust-bundle/",
+      "jvto-ekosistem": "archive/llm-wiki-snapshot/trust-bundle/"
+    },
+    "required_gate": {
+      "schema_version": "trust-bundle/v1.0",
+      "clean": true
+    },
+    "required_files": [
+      "claims.json",
+      "faq.json",
+      "aeo-snippets.json",
+      "schema/organization.json",
+      "schema/faq-page.json",
+      "schema/tourist-trip.json",
+      "_manifest.json"
+    ],
+    "consumer_entrypoint": "claims.json",
+    "validation_block": "validation",
+    "failure_rule": "Refuse sync if schema_version mismatches, clean is not true, any required file is missing, or any rule in the validation block is not 'pass'."
+  },
+  "clean": true
 }
