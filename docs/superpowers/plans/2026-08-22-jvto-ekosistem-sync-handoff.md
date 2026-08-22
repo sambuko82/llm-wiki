@@ -45,13 +45,38 @@ facts, not as things to re-investigate:
 
 | Fact | Was, in llm-wiki | Now |
 |---|---|---|
-| Ijen health-certificate authority | `SE.1658/KSA.9/2024` (304 places, malformed — missing the `K2/BIDTEK.1` segment) | **`SE.1658/K2/BIDTEK.1/KSA/9/2024`** — DEC-004 / CONF-004 |
+| BBKSDA circular number | `SE.1658/KSA.9/2024` (304 places, malformed — missing the `K2/BIDTEK.1` segment) | **`SE.1658/K2/BIDTEK.1/KSA/9/2024`** — DEC-004 |
+| What SE.1658 authorises | "regulatory basis for health screening" | **supporting authority only** — DEC-004 as revised |
 | Founder's police unit | `Ditpamobvit` (150 places, supported by no document) | **Polisi Pariwisata (POLPAR) Bondowoso**, Polres Bondowoso, Sprin/4954/XI/2020 — DEC-005 / CONF-005 |
 
-**Owner adjudication on the circular (important, because ekosistem currently
-disagrees):** the governing document *is* SE.1658. Ekosistem read the malformed
-number as evidence of a different document and switched its screening basis to
-`SE.35/K2/BIDTEK.1/KSA/1/2024`. That inference is overruled — see §2.
+> ### ⚠️ Reversal — read this before touching any SE.35 reference
+>
+> An earlier version of this plan told you to repoint ekosistem's ~45
+> `SE.35/K2/BIDTEK.1/KSA/1/2024` references to SE.1658. **That instruction was wrong.
+> Do not carry it out.**
+>
+> Reading SE.1658 settled it. The circular is titled "Pembukaan Kawasan Taman Wisata
+> Alam (TWA) Kawah Ijen"; it reopens the area from 2024-09-08 and its conditions are
+> basic climbing safety equipment, online ticketing, and compliance with "protokol
+> kesehatan yang berlaku" — a protocol it defers to without stating. It never mentions
+> a surat keterangan sehat.
+>
+> The protocol it defers to is **SE.35/K2/BIDTEK.1/KSA/1/2024**, in force since the
+> 2024-01-06 reopening. Three independent outlets attribute the requirement to it by
+> number: TIMES Indonesia, detikJatim (which publishes all six requirements verbatim and
+> quotes the Kepala Seksi Konservasi BKSDA Wilayah V Banyuwangi), and Liputan6 (quoting
+> the Kepala Pos TWA Kawah Ijen). **jvto-ekosistem's SE.35 attribution was correct all
+> along.** Its only error is recording the number as single-sourced; it is three-sourced.
+>
+> Upstream now reflects this: C4 is led by E020/E030/E031, with E006 (SE.1658) as
+> supporting authority. **Ekosistem's SE.35 references need no change.**
+>
+> Also withdrawn: a briefly-published "certificate issued no more than 3 days before the
+> visit" validity window, taken from the Ministry of Forestry portal's English page. The
+> owner confirms no such window applies under the current rules, the current Indonesian
+> booking page states no requirements at all, and none of the three outlets reports a
+> validity period. **Never publish a validity window for the surat sehat without a
+> source that states one.**
 
 **Also already done upstream:** three downstream-only proof documents absorbed as
 **E027–E029**; `derived_artifacts` split out of `evidence` for `ai_generated`
@@ -143,37 +168,34 @@ This is not licence to stall or to relitigate settled calls. The bar is evidence
 name the file and line that disagrees, state what it says, and propose the check
 that would settle it. Then do what is decided.
 
-**A live example, from this plan.** The owner adjudicated on 2026-08-22 that the
-Ijen health-certificate requirement rests on `SE.1658/K2/BIDTEK.1/KSA/9/2024`,
-overruling the downstream position that it rests on SE.35. The number-format half
-of that is sound — the short form was malformed either way. The *attribution* half
-did not get pushed back on at the time, and it should have been, because the
-downstream repo had already written down why it disagreed:
+**A worked example, from this plan — including how it ended.** The owner adjudicated
+on 2026-08-22 that the Ijen health-certificate requirement rests on
+`SE.1658/K2/BIDTEK.1/KSA/9/2024`, overruling the downstream position that it rests on
+SE.35. The number-format half was sound. The *attribution* half was not pushed back on
+at the time, and should have been, because the downstream repo had already written down
+why it disagreed — and it turned out to be right.
 
-- `credentials.json` — the SE.35 record has **no `documentUrl` and no `sha256`**:
-  *"NOT held as a document: cited from the press."* Its number is single-sourced to
-  one outlet. So SE.35 cannot be verified at all.
-- The SE.1658 record **is** held and hashed, but its own `category` says the
-  circular *"reopens the crater from 2024-09-08 and names basic climbing safety
-  gear plus 'protokol kesehatan yang berlaku'"* — and that *"the health-certificate
-  rule itself is published by the Ministry of Forestry"*, whose page it links with
-  the quote *"Visitors are required to bring and show a valid…"*.
-- The hashed PDF is served from a path beginning `05012024_` — a January date on a
-  document labelled as a September circular.
+What the arc actually looked like:
 
-So the strongest evidence points at neither circular: it points at a live Ministry
-of Forestry page that states the requirement in its own words. Both repos may be
-citing a reopening notice as the legal basis for a medical requirement.
+1. The instruction was accepted without reading the circular, and propagated to 304
+   places. **Mistake one: acting on an adjudication about a document nobody had opened.**
+2. The disagreement was then raised, but the evidence assembled for it pointed at the
+   Ministry of Forestry portal — including a "issued no more than 3 days before the
+   visit" window quoted from a *secondary record* rather than checked against the page.
+   **Mistake two: correcting one unverified claim with another.**
+3. The owner supplied the circular itself and three press references. SE.1658 turned out
+   to be a reopening notice that defers to "protokol kesehatan yang berlaku"; SE.35 is
+   the instrument that introduced the requirement, attributed to it by number by three
+   independent outlets; and no source anywhere states a validity window.
 
-The check that settles it is to read the circular and see whether it states the
-requirement. Note that **the PDF is in neither repository** — it is served only from
-`javavolcano-touroperator.com/screening/bbksda/`, which is why
-`scripts/verify-evidence-hashes.mjs` has a served-bytes fallback for assets that are
-live but not committed. Do not conclude it is missing because `git grep` finds no file.
+Both the original instruction and the pushback were wrong, in opposite directions, and
+the downstream repo was right the whole time. The cost was two rounds of propagation
+across hundreds of files.
 
-That question is open and is **not** settled by this plan. Do not quietly re-litigate
-it while doing the repointing work, and do not invent a third answer. Repoint as
-instructed, and raise the attribution separately with the evidence above.
+The lesson is not "push back more". It is **open the primary document before asserting
+anything that rests on it** — an adjudication, a correction, or a correction to a
+correction. Where a document cannot be opened, say that plainly instead of substituting
+the nearest quotable thing.
 
 ### Say what is actually true
 
@@ -212,42 +234,26 @@ Small, reviewable, independently mergeable. Do not mix the sync engine into it.
 
 ### The work
 
-- [ ] **Repoint the health-certificate basis to SE.1658** —
-      `SE.1658/K2/BIDTEK.1/KSA/9/2024`. 45 occurrences across 26 live files:
-      `travel-guide/{ijen-health-screening,packing-and-fitness,weather-and-closures}.source.json`,
-      `home/index.source.json`, `why-jvto/index.source.json`,
-      `blog/{kawah-ijen-guide,why-not-unlicensed-ijen-operator}.source.json`,
-      `destination-knowledge/ijen-crater{,.content}.json`, plus the legacy mirrors
-      and the generated copies that follow from re-rendering.
-      `grep -rn "SE\.35/K2/BIDTEK\.1/KSA/1/2024" 1-* 2-* 4-* 5-* public/`
-
-      **Two exceptions — do not blind-replace:**
-      - `credentials-and-public-evidence/credentials.json:53` is the
-        `identifierValue` of the `bbksda-se-35` record *itself*. Leave the string;
-        repointing it collides with the `bbksda-se-1658` record at lines 63–69.
-      - `credentials.json:60` quotes what TIMES Indonesia printed. That is
-        provenance, not an assertion of basis. Leave the quote; add a status note
-        recording that the basis moved to SE.1658 per DEC-004.
-
-      **Three assertions that grep will NOT find** (they contain no `SE.35` string
-      but still claim SE.35 is the basis) — these are the ones that will survive a
-      careless pass:
-      - `credentials.json:55` — the `bbksda-se-35` record's `category` text
-      - `credentials.json:65` — *"The health-certificate rule itself is published by
-        the Ministry of Forestry (see relatedAuthority)"*
-      - `travel-guide/ijen-health-screening.source.json:39` — a whole paragraph
-        framing SE.1658 as a *later* circular that "refers to the health protocol
-        already in force rather than restating it". Rewrite the paragraph; a string
-        swap leaves the argument intact and inverted.
-- [ ] **Retract the contradicting note** at
-      `organization-identity/organization.json`, key path
-      `$.hasCredential[5]._comment` (line ~117). It currently ends:
-      *"It does NOT itself state the health-certificate requirement — that came from
-      SE.35… Keep the two apart: this one governs current access; SE.35 is what the
-      screening requirement rests on."* Retract those two sentences and record that
-      the owner adjudicated otherwise on 2026-08-22 (DEC-004). **Do not just delete
-      it** — the reasoning was sound given the malformed number it was reacting to,
-      and a future reader needs to see why it changed.
+- [ ] **Leave every `SE.35/K2/BIDTEK.1/KSA/1/2024` reference exactly as it is.**
+      All ~45 of them are correct. See the reversal notice in §1. The only SE.35 work
+      is the two corrections below, both of which *strengthen* the existing attribution
+      rather than change it.
+- [ ] **Record that the SE.35 number is corroborated, not single-sourced.**
+      `credentials-and-public-evidence/credentials.json:60` says *"the CIRCULAR NUMBER
+      is single-sourced: only TIMES Indonesia prints 'SE.35/K2/BIDTEK.1/KSA/1/2024'"*.
+      That is no longer true. Two further outlets print the same number:
+      detikJatim 2024-01-05 (`.../d-7126577/mau-wisata-ke-ijen-banyuwangi-simak-6-syarat-ini`,
+      all six requirements verbatim, quoting Dwi Putro Sugiarto, Kepala Seksi Konservasi
+      BKSDA Wilayah V Banyuwangi) and Liputan6 2024-01-06
+      (`.../5498183/kawah-ijen-kembali-dibuka-untuk-wisatawan-usai-ditutup-tiga-hari`,
+      quoting Sigit Hariwibowo, Kepala Pos TWA Kawah Ijen). Upstream holds these as
+      E030 and E031. The record's own caveat about the *document* not being held still
+      stands and must stay — the number is corroborated; the circular itself is not on file.
+- [ ] **Keep the `organization.json` note, and reinforce it.** Key path
+      `$.hasCredential[5]._comment` (line ~117) says SE.1658 reopens the crater and
+      does not itself state the health-certificate requirement. **That is correct** —
+      an earlier version of this plan told you to retract it, which was wrong. Add the
+      corroboration above so the next reader does not re-litigate it, and drop nothing.
 - [ ] **Retire "Travel Credit" / "Lifetime Travel Credit"** → **Lifetime Package
       Credit**. 14 occurrences in 8 live files. `narrative-claims.json` POL-BPC-07
       (two on one line), 08, 09 (both `pillar` and `core_claim` — the `pillar` string

@@ -84,7 +84,13 @@ decisions:
     final_value:
       canonical_number: "SE.1658/K2/BIDTEK.1/KSA/9/2024"
       superseded_number: "SE.1658/KSA.9/2024"
-      governs: Ijen health-screening requirement for TWA Kawah Ijen crater access
+      governs: >-
+        Reopening of TWA Kawah Ijen from 2024-09-08, and the access conditions that
+        follow from it (SOP, basic climbing safety equipment, compliance with the
+        applicable health protocol, online ticketing).
+      role_for_health_screening: supporting authority, not the source
+      health_certificate_requirement_source: >-
+        BBKSDA SE.35/K2/BIDTEK.1/KSA/1/2024, in force since 2024-01-06 — see E020, E030, E031.
     status: locked
     decided_by: Sam
     decided_at: 2026-08-22
@@ -107,6 +113,38 @@ decisions:
       which are dated historical records and are never rewritten. The proof-asset slug
       `bbksda-surat-edaran-se-1658-ksa-9-2024` keeps its name: it is a stable identifier
       referenced by downstream consumers, not a published fact.
+
+      REVISED the same day, after the owner supplied the circular itself and then the
+      press references for the requirement. The NUMBER half of this decision stands
+      unchanged. The ATTRIBUTION half is reversed, and jvto-ekosistem's original
+      position is reinstated as correct.
+
+      SE.1658 is titled "Pembukaan Kawasan Taman Wisata Alam (TWA) Kawah Ijen". It
+      reopens the area from 2024-09-08, lifting the 2024-07-12 closure imposed by
+      SE.1289/K2/BIDTEK.1/KSA/07/2024. Its conditions are basic climbing safety
+      equipment, online ticketing, and compliance with "protokol kesehatan yang
+      berlaku" — a protocol it defers to without stating. It never mentions a surat
+      keterangan sehat.
+
+      The protocol it defers to is SE.35/K2/BIDTEK.1/KSA/1/2024, in force since the
+      2024-01-06 reopening. Three independent outlets attribute the requirement to that
+      circular by number: TIMES Indonesia (E020), detikJatim (E030, which publishes all
+      six requirements verbatim and quotes Kepala Seksi Konservasi BKSDA Wilayah V
+      Banyuwangi), and Liputan6 (E031, quoting Kepala Pos TWA Kawah Ijen). So SE.35 is
+      three-source, not the single-source TIMES citation jvto-ekosistem records.
+
+      An intermediate revision on the same day briefly named the Ministry of Forestry
+      portal as the basis and carried a "certificate issued no more than 3 days before
+      the visit" validity window taken from that portal's English page. Both are
+      withdrawn: the owner confirms no such window applies under the current rules, the
+      current Indonesian booking page states no requirements at all, and none of the
+      three outlets reports a validity period. Never publish a validity window for the
+      surat sehat without a source that states one.
+
+      Consequence for wording: the mandatory framing is unchanged and still correct.
+      Attribute it to SE.35 (in force since 2024-01-06), and cite SE.1658 as the later
+      circular that keeps the protocol in force. Never write "mandatory per SE.1658" —
+      that skips the instrument that actually imposes it.
 
   - decision_id: DEC-005
     topic: founder_police_unit

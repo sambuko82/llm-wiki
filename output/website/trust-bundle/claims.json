@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "compiled_at": "2026-08-22T20:10:07+00:00",
+  "compiled_at": "2026-08-22T22:02:40+00:00",
   "claims": [
     {
       "id": "C1",
@@ -159,10 +159,37 @@
       "last_verified": "2026-08-01",
       "evidence": [
         {
+          "id": "E020",
+          "type": "reputable_media",
+          "source_file": "wiki/credentials/surat-sehat.md",
+          "description": "Historical press evidence — 'Pengunjung Kawah Ijen Wajib Bawa Surat Keterangan Sehat' (TIMES Indonesia, 2024-01-05). The instrument it reports is BBKSDA circular SE.35/K2/BIDTEK.1/KSA/1/2024; corroborated independently by E030 (detikJatim) and E031 (Liputan6).",
+          "proof_ids": [
+            "press-times-ijen-suket-wajib-2024-01-05"
+          ]
+        },
+        {
+          "id": "E030",
+          "type": "reputable_media",
+          "source_file": "wiki/credentials/surat-sehat.md",
+          "description": "Press evidence naming the instrument — 'Mau Wisata ke Ijen Banyuwangi? Simak 6 Syarat Ini' (detikJatim, 2024-01-05). Publishes the six TWA Kawah Ijen visitor requirements verbatim and attributes them to BBKSDA circular SE.35/K2/BIDTEK.1/KSA/1/2024. Quotes Dwi Putro Sugiarto, Kepala Seksi Konservasi BKSDA Wilayah V Banyuwangi.",
+          "proof_ids": [
+            "press-detikjatim-ijen-6-syarat-2024-01-05"
+          ]
+        },
+        {
+          "id": "E031",
+          "type": "reputable_media",
+          "source_file": "wiki/credentials/surat-sehat.md",
+          "description": "Press evidence — 'Kawah Ijen Kembali Dibuka untuk Wisatawan Usai Ditutup Tiga Hari' (Liputan6, 2024-01-06). Independently cites the same circular, SE.35/K2/BIDTEK.1/KSA/1/2024, on the reopening after a three-day closure. Quotes Sigit Hariwibowo, Kepala Pos TWA Kawah Ijen.",
+          "proof_ids": [
+            "press-liputan6-ijen-dibuka-6-syarat-2024-01-06"
+          ]
+        },
+        {
           "id": "E006",
           "type": "official_authority",
           "source_file": "wiki/credentials/medical-screening.md",
-          "description": "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — regulatory basis for health screening",
+          "description": "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — supporting authority for the Ijen health screening, not its source. The circular reopened TWA Kawah Ijen on 2024-09-08 and requires visitors to follow the applicable SOP (basic climbing safety equipment — torch, mask, cold-weather clothing), to follow \"protokol kesehatan yang berlaku\", and to book entry tickets online via tiket.bbksdajatim.org. It does not itself state the health-certificate requirement — the protocol it defers to is the one SE.35/K2/BIDTEK.1/KSA/1/2024 introduced on 2024-01-06. Cite E020/E030/E031 for the requirement itself, and this entry for the circular that keeps it in force.",
           "proof_ids": [
             "bbksda-surat-edaran-se-1658-ksa-9-2024",
             "bbksda-ticket-terms-screenshot"
@@ -212,7 +239,9 @@
           "final_value": {
             "canonical_number": "SE.1658/K2/BIDTEK.1/KSA/9/2024",
             "superseded_number": "SE.1658/KSA.9/2024",
-            "governs": "Ijen health-screening requirement for TWA Kawah Ijen crater access"
+            "governs": "Reopening of TWA Kawah Ijen from 2024-09-08, and the access conditions that follow from it (SOP, basic climbing safety equipment, compliance with the applicable health protocol, online ticketing).",
+            "role_for_health_screening": "supporting authority, not the source",
+            "health_certificate_requirement_source": "BBKSDA SE.35/K2/BIDTEK.1/KSA/1/2024, in force since 2024-01-06 — see E020, E030, E031."
           },
           "decided_at": "2026-08-22"
         }
@@ -266,7 +295,7 @@
           "id": "E029",
           "type": "official_authority",
           "source_file": "wiki/credentials/permit-requirements.md",
-          "description": "BBKSDA Jawa Timur circular SE.1658/K2/BIDTEK.1/KSA/9/2024 governing access to TWA Kawah Ijen, published at public/screening/bbksda/05012024_Edaran_Pembukaan_TWA_Kawah_Ijen.pdf with a SHA-256 anchor.",
+          "description": "BBKSDA Jawa Timur circular SE.1658/K2/BIDTEK.1/KSA/9/2024, \"Pembukaan Kawasan Taman Wisata Alam (TWA) Kawah Ijen\", issued at Sidoarjo 2024-09-06 and signed by the Kepala Balai Besar. It reopens TWA Kawah Ijen from 2024-09-08 for nature tourism, hiking and research, lifting the closure imposed on 2024-07-12 by SE.1289/K2/BIDTEK.1/KSA/07/2024. Its conditions are: follow the applicable SOP, prepare basic climbing safety equipment (torch, mask, cold-weather clothing), follow \"protokol kesehatan yang berlaku\", and book entry tickets online via tiket.bbksdajatim.org. Published with a SHA-256 anchor.",
           "proof_ids": [
             "bbksda-surat-edaran-se-1658-ksa-9-2024"
           ]

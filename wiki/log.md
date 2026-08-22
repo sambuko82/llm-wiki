@@ -2503,3 +2503,54 @@ Pages updated: registries (claim/evidence/entity/decision/conflict), 23 wiki pag
 it held `sambuko82` repos and ekosistem is under `jvto-devteam`, which cannot be mixed.
 
 ## [2026-08-22] compile | trust-bundle/v1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-22] correction | Ijen health-certificate attribution — DEC-004 attribution half reversed
+
+The same-day adjudication that made `SE.1658/K2/BIDTEK.1/KSA/9/2024` the basis of the
+Ijen health-certificate requirement was wrong, and jvto-ekosistem's original position
+was right. Corrected here before it could propagate further.
+
+**What the primary sources say.** The owner supplied the circular. SE.1658 is titled
+"Pembukaan Kawasan Taman Wisata Alam (TWA) Kawah Ijen", issued 2024-09-06, reopening the
+area from 2024-09-08 and lifting the 2024-07-12 closure imposed by
+`SE.1289/K2/BIDTEK.1/KSA/07/2024`. Its conditions are basic climbing safety equipment
+(senter, masker, pakaian anti dingin), online ticketing via tiket.bbksdajatim.org, and
+compliance with "protokol kesehatan yang berlaku" — a protocol it defers to without
+stating. It never mentions a surat keterangan sehat.
+
+The protocol it defers to is **SE.35/K2/BIDTEK.1/KSA/1/2024**, in force since the
+2024-01-06 reopening. Three independent outlets attribute the requirement to it by
+number: TIMES Indonesia (already held as E020), detikJatim 2024-01-05 (**E030**, which
+publishes all six visitor requirements verbatim and quotes Dwi Putro Sugiarto, Kepala
+Seksi Konservasi BKSDA Wilayah V Banyuwangi), and Liputan6 2024-01-06 (**E031**, quoting
+Sigit Hariwibowo, Kepala Pos TWA Kawah Ijen). So the SE.35 number is three-sourced, not
+the single-sourced TIMES citation jvto-ekosistem records.
+
+**Withdrawn.** An intermediate correction named the Ministry of Forestry portal as the
+basis and carried a "certificate issued no more than 3 days before the visit" validity
+window quoted from that portal's English page. Both are withdrawn: no such window applies
+under the current rules, the current Indonesian booking page states no requirements at
+all, and none of the three outlets reports a validity period. No validity window may be
+published without a source that states one.
+
+**Unchanged.** The number-format correction stands, and so does the mandatory framing —
+only the attribution moves.
+
+Pages updated: `raw/_manifest/evidence-registry.yml` (E006 role corrected, E020 amended
+to name the instrument, E030/E031 added), `claim-registry.yml` (C4 now 7 evidence entries
+led by the three press sources), `decision-registry.yml` (DEC-004 revised), `conflict-log.md`
+(CONF-004 resolution revised), `docs/superpowers/plans/2026-08-22-jvto-ekosistem-sync-handoff.md`
+(the instruction to repoint ekosistem's ~45 SE.35 references is **reversed** — they were
+correct and need no change), `CLAUDE.md`. Recompiled. F1–F8 pass.
+
+**Also correlated, not yet filed as evidence.** Sigit Haribowo — Kepala RKW 18 (Resort
+Konservasi Wilayah 18 Kawah Ijen) per KSDAE 2024-01-19, referred to as Kepala Pos TWA
+Kawah Ijen by press — is the BBKSDA official quoted on Ijen incidents (detik 2023-12-30)
+and hazards (tvOne 2023-08-11, Merapi Ungup-Ungup fire, where he kept hiking open), and
+per the owner also chairs HPWKI's supervisory board on which the founder sits as a member.
+`wiki/sources/ijen-safety-protocol.md` already records RKW 18 as an Ijen jurisdiction.
+Held back deliberately: framed carelessly this reads as regulatory capture rather than
+credibility, and the fatality source must never be bridged to a certificate claim
+(existing E024–E026 discipline). Owner decision pending on whether to publish at all.
+
+## [2026-08-22] compile | trust-bundle/v1.0 — 9 claims, 0 errors, 0 warnings
