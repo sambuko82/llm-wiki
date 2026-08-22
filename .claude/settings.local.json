@@ -129,7 +129,8 @@
       "Bash(git log *)",
       "Bash(rmdir templates/)",
       "Bash(echo \"templates rmdir exit: $?\")",
-      "Bash(ls -1d policy templates)"
+      "Bash(ls -1d policy templates)",
+      "Bash(git push *)"
     ]
   }
 }

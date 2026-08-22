@@ -1,8 +1,8 @@
 ---
 type: index
 title: JVTO Wiki Content Index — AI Entry Point
-last_updated: 2026-06-25
-total_pages: 96
+last_updated: 2026-08-22
+total_pages: 109
 sources: [ssot-v6, jvto-homepage-clip, trustpilot-reviews-2026, google-maps-reviews-api-2026, google-profile-media-2026, detik-polpar-2021, llm-kb-tooling-guide, jvto-policy-pack-v6, jvto-travel-guide-en, db-export-2026-05, sitemap-2026-05, radar-jember-polpar-geopark-2021, radar-jember-bau-menyengat-2021, bbksda-pelatihan-pemandu-2024, ssot-image-asset-map, geo-aeo-strategy-2026-05, eav-ai-optimization-2026-05, seo-ux-integration-2026-05, why-jvto-trust-architecture, digital-trust-fortress-blueprint, crew-strategy-integration-2026-05, competitor-design-analysis-2026-05, wa-pro-crm-api, gpx-destination-data, gemini-trust-fortress-mockup, finance-rate-cards, ijen-safety-resource-mapping, ijen-tourist-accidents, jvto-verification-dossier, ijen-safety-protocol, backoffice-mysql, guardian-authority-framework-2026-05, tango-workflow-jvto-website-booking]
 owner: wiki-llm
 stale_after_days: 60
@@ -128,7 +128,7 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 ## Reviews
 
 - [[reviews/trustpilot-compilation]] — 51 reviews, 4.8/5 (verified 2026-05-18), guide/driver name index, verbatim excerpts, rating distribution (94% 5-star)
-- [[reviews/trustpilot-all-reviews]] — **Full structured catalog**: all 49 Trustpilot reviews with reviewer name, country, date, stars, verbatim body, inferred package, and crew tags. Live-scraped 2026-05-18.
+- [[reviews/trustpilot-all-reviews]] — **Full structured catalog**: all 51 Trustpilot reviews with reviewer name, country, date, stars, verbatim body, inferred package, and crew tags. Live-scraped 2026-05-18.
 - [[reviews/google-tripadvisor-2026]] — **Cross-platform compilation**: Google 123 (4.9/5) + Trustpilot 51 (4.8/5) + TripAdvisor 21 (4.95/5) = 195 reviews. Organized by crew (14 members) + tour package (16 packages). Best quotes per crew, review evidence per package.
 - [[reviews/review-patterns]] — Themes extracted: 5 SSOT-canonical + 10 derived patterns for content/AEO use
 
@@ -166,15 +166,18 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 - [[ops/health-checks]] — Workflow 6: on-demand, weekly, and monthly audit checklists
 - [[ops/intake-gate]] — Workflow 7: universal raw intake gate
 - [[ops/policy-source-ownership]] — Canonical owner per policy domain (booking, payment, cancellation, inclusions, health, ISIC, police escort, anti-fraud) + deprecated-wording guardrails
+- [[ops/bundle-taxonomy]] — File→bundle map for the 6 website-first bundles (Trust, Website Logic, Package, Review, WhatsApp Reply, Asset). Documentation only — states ownership, doesn't move files. Companion to [[ops/transformation-map]] (pipeline status).
 - [[ops/transformation-map]] — Master domain→bundle pipeline map (canonical source → compiler → output → validator → consumer → status). Output convention `output/<domain>/<bundle>/`. Trust Bundle, Package Readiness (v1.2), and Policy Bundle (v1.0) DONE/do-not-reopen; **WhatsApp Reply Intelligence (P3) is next wedge**.
 - [[ops/package-readiness-compiler-spec]] — **IMPLEMENTED (v1.2)** spec: `scripts/compile_packages.py` compiles 16 canonical packages → `output/products/package-readiness/` (registry, pricing, itineraries, booking-compatibility, gap-report, manifest — 6 files) with 12 validation rules PKG-01–12. Primary deliverable = gap report.
 - [[ops/whatsapp-reply-intelligence-compiler-spec]] — Spec (no code) for wedge P3 (WhatsApp Reply Bundle): compiles channel × state × intent → action + pre-rendered bilingual template + claim/policy citation, plus a coverage/contradiction gap report over playbook + rules-engine + canned-responses. Deterministic skeleton only; runtime LLM replies stay in WA Pro CRM consumer.
 
 ## Internal Ops
 
-- [[internal-ops/backoffice-extraction]] — How to re-run the MySQL → CSV → wiki pipeline. PII rules, scripts, connection fallback. End-to-end runtime ~3 min for 63k rows.
-- [[internal-ops/2026-06-02-chatbot-llmwiki-integration-audit]] — Integration audit of `chatbot-web-jvto` (live admin UI + WA webhook + chat API) against llm-wiki SSOT/bundles. 10 critical findings + 3-phase consolidation roadmap. Phase 1/2/3 preserved as long-term ambition (§5 superseded by slim-feed doc below).
-- [[internal-ops/2026-06-02-chatbot-slim-feed-pattern]] — Near-term slim path distilled from the audit: minimal feed pattern covering main risks while respecting the chatbot as a running production system. Supersedes audit §5 planning.
+`wiki/internal-ops/` does not exist as a directory — these specs were relocated to `docs/superpowers/specs/` in the 2026-06-02 governance pass. Linked here via relative path since they live outside the wiki/ vault-relative wikilink convention.
+
+- [docs/superpowers/specs/backoffice-extraction.md](../docs/superpowers/specs/backoffice-extraction.md) — How to re-run the MySQL → CSV → wiki pipeline. PII rules, scripts, connection fallback. End-to-end runtime ~3 min for 63k rows.
+- [docs/superpowers/specs/2026-06-02-chatbot-llmwiki-integration-audit.md](../docs/superpowers/specs/2026-06-02-chatbot-llmwiki-integration-audit.md) — Integration audit of `chatbot-web-jvto` (live admin UI + WA webhook + chat API) against llm-wiki SSOT/bundles. 10 critical findings + 3-phase consolidation roadmap. Phase 1/2/3 preserved as long-term ambition (§5 superseded by slim-feed doc below).
+- [docs/superpowers/specs/2026-06-02-chatbot-slim-feed-pattern.md](../docs/superpowers/specs/2026-06-02-chatbot-slim-feed-pattern.md) — Near-term slim path distilled from the audit: minimal feed pattern covering main risks while respecting the chatbot as a running production system. Supersedes audit §5 planning.
 
 ## Finance
 
