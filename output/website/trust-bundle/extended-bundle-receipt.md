@@ -24,7 +24,7 @@ Generated: 2026-06-01 | Method: jvto-verified-output skill (Steps 1–4)
 | ISIC Provider ID | 259268 | legal-licenses.md | — | Low |
 | Dr. Irwandanu STR | QN00001073380217 | dr-ahmad-irwandanu.md | — | Low |
 | Agung Sambuko rank | Bripka | agung-sambuko.md | — | Low |
-| Agung Sambuko unit | Ditpamobvit East Java | agung-sambuko.md | — | None |
+| Agung Sambuko unit | POLPAR Bondowoso | agung-sambuko.md | — | None |
 | BBKSDA regulation | SE.1658/K2/BIDTEK.1/KSA/9/2024 | dr-ahmad-irwandanu.md + kawah-ijen.md | — | Low |
 | Cancellation threshold | 48 hours before Day 1 | jvto-policy-pack-v6.md | — | None |
 | FOC thresholds | 18/35/50 pax | jvto-policy-pack-v6.md | — | None |

@@ -235,8 +235,8 @@ When generating AEO answer blocks from these claims:
 
 | Attribute | Weak (avoid) | Strong (use) |
 |---|---|---|
-| `founder.jobTitle` | "Founder" / "Tour Operator" | "Active Tourist Police Officer, Ditpamobvit East Java" |
-| `founder.description` | "Agung founded JVTO in 2015" | "Bripka Agung Sambuko is an active officer of the Indonesian Tourist Police (Ditpamobvit) and founder of PT Java Volcano Rendezvous" |
+| `founder.jobTitle` | "Founder" / "Tour Operator" | "Active Tourist Police Officer, POLPAR Bondowoso" |
+| `founder.description` | "Agung founded JVTO in 2015" | "Bripka Agung Sambuko is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso) and founder of PT Java Volcano Rendezvous" |
 | `operator.legalName` | "JVTO" | "PT Java Volcano Rendezvous, NIB 1102230032918" |
 | `healthScreening` | "health check required" | "BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 — supervised by Dr. Ahmad Irwandanu SIP (Kemenkes/KKI)" |
 

@@ -52,7 +52,7 @@ PVMBG (Indonesian Centre for Volcanology and Geological Hazard Mitigation) raise
 
 ## Why JVTO for Bromo
 
-JVTO's founder, Mr. Sam (Bripka Agung Sambuko), is an active officer of the Indonesian Tourist Police (Ditpamobvit East Java). No other licensed East Java tour operator has this structure at its head. The consequence for guests: route decisions are made by someone who answers to police protocol, not marketing metrics.
+JVTO's founder, Mr. Sam (Bripka Agung Sambuko), is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso). No other licensed East Java tour operator has this structure at its head. The consequence for guests: route decisions are made by someone who answers to police protocol, not marketing metrics.
 
 Every JVTO Bromo tour is 100% private. Your group receives its own vehicle, driver, and dedicated crew — no shared jeeps, no strangers, no compromise on timing. JVTO holds BBKSDA national-park operator authorisation: guests enter Bromo Tengger Semeru National Park without paperwork friction or queuing at a separate permit counter.
 

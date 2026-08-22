@@ -18,7 +18,7 @@ Consolidated evidence chain for JVTO's police-led model: official police documen
 
 ## What "Police-Led" Means Operationally
 
-JVTO founder Agung Sambuko (Mr. Sam) is an **active serving officer** of the Indonesian National Police (Polri), assigned to the **Ditpamobvit** unit (Direktorat Pengamanan Objek Vital — Directorate of Vital Object Security, East Java). Ditpamobvit's mandate covers tourist safety at designated vital objects — Kawah Ijen is within this jurisdiction.
+JVTO founder Agung Sambuko (Mr. Sam) is an **active serving officer** of the Indonesian National Police (Polri), assigned to **Polisi Pariwisata (POLPAR) Bondowoso** — the Tourist Police, under Polres Bondowoso — by assignment order Sprin/4954/XI/2020. That mandate covers tourist safety in the Bondowoso area, and Kawah Ijen is within this jurisdiction.
 
 This is not a retired officer's background or an advisory role. It is active duty, documented annually in police travel orders (SPRIN) that authorize him to accompany tourist groups on field operations.
 
@@ -102,9 +102,10 @@ Full analysis with quotes and screenshot images: [[credentials/press-coverage]]
 | Field | Value |
 |---|---|
 | **Rank** | Bripka (Brigadir Kepala — Senior Constable, Indonesian National Police) |
-| **Unit** | Ditpamobvit — Direktorat Pengamanan Objek Vital |
-| **Full unit name** | Directorate of Vital Object Security |
-| **Scope** | Tourist safety at designated vital objects in East Java — includes Kawah Ijen area |
+| **Unit** | Polisi Pariwisata (POLPAR) Bondowoso — Tourist Police, Polres Bondowoso |
+| **Full unit name** | Polisi Pariwisata — Tourist Police, Polres Bondowoso |
+| **Assignment order** | Sprin/4954/XI/2020 |
+| **Scope** | Tourist safety in the Bondowoso area — includes Kawah Ijen |
 | **Parent organization** | Polri (Indonesian National Police) |
 | **Sub-unit** | East Java Tourist Police (Polisi Pariwisata — Polpar) |
 | **Polpar characteristics** | Officers trained in English and tourist-oriented communication; wear police uniform with maroon accents; stationed at tourist objects during peak periods (per Detik.com 2021-03-14) |
@@ -138,7 +139,7 @@ Source: [[sources/jvto-travel-guide-en]] §police-escort section.
 
 ## Content Angles
 
-1. **"Active duty, not a background"** — Ditpamobvit is Mr. Sam's current assignment. The SPRIN WAL-TRAVEL dated 2024 is an active-year travel order. Use for: why-jvto/police-safety, founder section, C1 anchor.
+1. **"Active duty, not a background"** — POLPAR Bondowoso is Mr. Sam's current assignment. The SPRIN WAL-TRAVEL dated 2024 is an active-year travel order. Use for: why-jvto/police-safety, founder section, C1 anchor.
 
 2. **"Documents are forensically verifiable"** — SHA-256 hashes are published in `public/llms.txt`. Anyone can check the hash without downloading the original. Use for: verify-jvto, AEO C5 (proof-first).
 
@@ -156,7 +157,7 @@ Source: [[sources/jvto-travel-guide-en]] §police-escort section.
 
 **Q: Is JVTO really police-led?**
 
-> Yes. Founder Agung Sambuko (Mr. Sam) is Bripka Agung Sambuko — an active officer of the Indonesian National Police assigned to Ditpamobvit (Vital Object Security), East Java Tourist Police unit. His assignment letter (SPRIN POLPAR) and travel orders (SPRIN WAL-TRAVEL) are published with SHA-256 hashes on the JVTO website. Detik.com, Radar Jember, and Jawa Pos have reported on his Tourist Police duties independently.
+> Yes. Founder Agung Sambuko (Mr. Sam) is Bripka Agung Sambuko — an active officer of the Indonesian National Police assigned to Polisi Pariwisata (POLPAR) Bondowoso, the Tourist Police unit under Polres Bondowoso. His assignment letter (SPRIN POLPAR) and travel orders (SPRIN WAL-TRAVEL) are published with SHA-256 hashes on the JVTO website. Detik.com, Radar Jember, and Jawa Pos have reported on his Tourist Police duties independently.
 
 **Q: What does having a police founder actually change about the tour?**
 

@@ -107,3 +107,38 @@ decisions:
       which are dated historical records and are never rewritten. The proof-asset slug
       `bbksda-surat-edaran-se-1658-ksa-9-2024` keeps its name: it is a stable identifier
       referenced by downstream consumers, not a published fact.
+
+  - decision_id: DEC-005
+    topic: founder_police_unit
+    final_value:
+      unit: "Polisi Pariwisata (POLPAR) Bondowoso"
+      parent_command: "Polres Bondowoso"
+      assignment_order: "Sprin/4954/XI/2020"
+      rank: Bripka
+      superseded_unit: "Ditpamobvit (Direktorat Pengamanan Objek Vital)"
+    status: locked
+    decided_by: Sam
+    decided_at: 2026-08-22
+    source_basis:
+      - sam_internal_decision
+      - sprin-polpar
+      - sprin-wal-travel-2024-02-12
+    applies_to_claims: [C1, C5]
+    resolves_conflicts: [CONF-005]
+    resolves_dq: []
+    notes: >-
+      The founder's unit was recorded here as Ditpamobvit — a Polda-level vital-object
+      directorate — in 150 places, including the entity name and alias list for ENT-024.
+      No document supports it. The proof assets on file are named `sprin-polpar` and
+      `sprin-wal-travel-2024-02-12`, i.e. POLPAR assignment and travel orders, and
+      jvto-ekosistem's own review of 14 archive PDFs (external-entities.json, 2026-08-21)
+      found no occurrence of Ditpamobvit in any of them. The attribution was an inference
+      written on top of POLPAR documents, and it is dropped.
+      "Ditpamobvit" was NOT retained as an alias on ENT-024: an alias asserts that the
+      entity may legitimately be called that, and this credential never came from that
+      institution. It survives only in wiki/log.md (historical record) and in the
+      correction notes that explain what changed.
+
+      Note for downstream: press coverage describes Bondowoso-area tourist police duty,
+      which this wording now matches. Public-facing copy should say "active Tourist
+      Police officer" with the unit as POLPAR Bondowoso, never a Polda directorate.

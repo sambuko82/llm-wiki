@@ -67,7 +67,7 @@ The briefing is the minimum courtesy. These are working people, not scenery.
 
 ## Why the Operator Choice Matters
 
-JVTO's founder, Agung "Mr. Sam" Sambuko, is an active Tourist Police officer (Ditpamobvit) — the only East Java operator with this credential. The company holds NIB 1102230032918, TDUP, HPWKI membership, POLPAR, and BBKSDA operator clearance. All are independently verifiable at [/verify-jvto](/verify-jvto).
+JVTO's founder, Agung "Mr. Sam" Sambuko, is an active Tourist Police officer (POLPAR Bondowoso) — the only East Java operator with this credential. The company holds NIB 1102230032918, TDUP, HPWKI membership, POLPAR, and BBKSDA operator clearance. All are independently verifiable at [/verify-jvto](/verify-jvto).
 
 Every JVTO Ijen tour is:
 

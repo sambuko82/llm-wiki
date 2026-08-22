@@ -25,7 +25,7 @@ Today, we act as a bridge between wild adventure and professional safety standar
 
 Agung Sambuko — Mr. Sam — grew up in Bondowoso, the town closest to Kawah Ijen. In 2015 he opened the Ijen Bondowoso Homestay on Jl. Khairil Anwar No.102, Bondowoso. JVTO's current office is documented separately as No.102A on the same street, with adjacent numbering — historical address context only, not legal succession. Booking.com guests rated the property 9.4 / 10 — an award that was shipped to the Bondowoso address that year.
 
-He was already an active officer in the Indonesian National Police, assigned to Ditpamobvit — the directorate responsible for security at vital tourist objects including the Ijen Crater area. Managing the guesthouse meant he saw both sides of East Java volcano tourism: the visitor experience and the operational safety gaps.
+He was already an active officer in the Indonesian National Police, assigned to POLPAR Bondowoso — the directorate responsible for security at vital tourist objects including the Ijen Crater area. Managing the guesthouse meant he saw both sides of East Java volcano tourism: the visitor experience and the operational safety gaps.
 
 ### PT Java Volcano Rendezvous
 

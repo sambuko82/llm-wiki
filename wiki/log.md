@@ -2459,3 +2459,5 @@ Governance: raw/_manifest/conflict-log.md CONF-001 → resolved 2026-06-25; raw/
 Out of scope (separate repo): jvto-web `src/lib/schemas/entityGraph.ts` still publishes the old `978-3-7701-7881-0` / `2018-07-05` — should be updated to mirror ISBN-13 `9783770167654` with no asserted year/publisher.
 
 ## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings

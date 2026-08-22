@@ -13,7 +13,7 @@ voice: Style B
 
 Six things that separate JVTO from every other operator in East Java.
 
-We are a licensed private tour operator led by an active Tourist Police officer — Bripka Agung Sambuko of Ditpamobvit, East Java. Every claim on this page is verifiable. Start at /verify-jvto if you want the proof before you read the copy.
+We are a licensed private tour operator led by an active Tourist Police officer — Bripka Agung Sambuko of POLPAR Bondowoso, East Java. Every claim on this page is verifiable. Start at /verify-jvto if you want the proof before you read the copy.
 
 ---
 

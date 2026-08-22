@@ -121,7 +121,7 @@ Foreign travelers comparing options in East Java face three real categories of o
 | Written policy pack (booking, payment, cancellation) | Published | Platform policy applies | None |
 | Cancellation recourse | 100% Lifetime Travel Credit if ≥48h before Day 1 | Platform's standard refund window | Discretionary — usually deposit forfeited |
 | Licensed Indonesian entity (NIB + TDUP) | Yes — PT Java Volcano Rendezvous, NIB 1102230032918, TDUP issued 2023-02-11 | The platform is licensed; the operator may not be | None |
-| Tourist Police chain of accountability | Founder is an active Tourist Police officer (Bripka Agung Sambuko, Ditpamobvit East Java) | Indirect, platform handles disputes | None |
+| Tourist Police chain of accountability | Founder is an active Tourist Police officer (Bripka Agung Sambuko, POLPAR Bondowoso) | Indirect, platform handles disputes | None |
 
 The honest version: OTA listings can sometimes match a licensed operator's inclusions. The variability is the problem. Two listings on the same OTA for "Bromo Ijen 3D2N" can differ by IDR 800,000 because one includes the Jeep and one does not. Reading the fine print on every listing is a real cost that travelers usually do not account for.
 
@@ -131,7 +131,7 @@ JVTO's commitment is to remove that cost. One voucher, one price, one chain of a
 
 ## Section 4 — The Underlying Logic (Why We Operate This Way)
 
-JVTO's founder, Bripka Agung Sambuko, is an active officer of the Indonesian Tourist Police (Ditpamobvit, East Java). The operating model of the company — written rules, listed inclusions, published policy pack — reflects that institutional background. We treat the tour as a documented operation. The voucher is the documentation.
+JVTO's founder, Bripka Agung Sambuko, is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso, East Java). The operating model of the company — written rules, listed inclusions, published policy pack — reflects that institutional background. We treat the tour as a documented operation. The voucher is the documentation.
 
 This is also the framework that makes our Lifetime Travel Credit policy possible. If you have to cancel at least 48 hours before Day 1, 100% of your eligible booking value converts to JVTO Travel Credit — with no expiry date, transferable, and (within the limits of our policy pack) giftable or sellable to another traveler. We can offer that because the price you booked is the price on the voucher; there are no hidden margins inside the bundle that the company is trying to protect.
 
@@ -207,7 +207,7 @@ A: The deposit price equals the voucher price equals the trip price. The only si
 |---|---|
 | No "Blue Fire guaranteed" or "100% Blue Fire visible" | ✓ Not used; Blue Fire not central to this page |
 | Conditional framing for Ijen health screening | ✓ "when BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 thresholds require it" |
-| Founder EAV framing | ✓ "Bripka Agung Sambuko... active officer of the Indonesian Tourist Police (Ditpamobvit, East Java)" |
+| Founder EAV framing | ✓ "Bripka Agung Sambuko... active officer of the Indonesian Tourist Police (POLPAR Bondowoso, East Java)" |
 | Operator EAV framing | ✓ "PT Java Volcano Rendezvous, NIB 1102230032918, TDUP issued 2023-02-11" |
 | IDR-only price format | ✓ ("IDR 500,000 per person" in exclusion note) |
 | Direct, evidence-led tone | ✓ Comparison table is descriptive, not promotional |

@@ -64,8 +64,8 @@ See [[website/aeo-claims]] for NLP snippets, customer-service replies, and full 
 
 - **Name**: Agung Sambuko (Mr. Sam) — rank Bripka
 - **Title**: Founder & Active Tourist Police Officer
-- **Police unit**: Indonesian National Police (Polri) — Ditpamobvit East Java
-- **Full unit name**: Direktorat Pengamanan Objek Vital Nasional (Directorate of Vital Object Security)
+- **Police unit**: Indonesian National Police (Polri) — Polisi Pariwisata (POLPAR) Bondowoso
+- **Full unit name**: Tourist Police, Polres Bondowoso — appointed by Sprin/4954/XI/2020
 - **Trust function**: Founder's active police status validates safety claims C1, C2, C4, and underwrites JVTO's police-integration credentials.
 
 See [[people/agung-sambuko]] for the full evidence chain. Full police integration evidence (SPRIN docs, field photos, press): [[credentials/police-integration]].

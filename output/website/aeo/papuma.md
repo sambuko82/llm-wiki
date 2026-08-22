@@ -56,6 +56,6 @@ No specialist equipment is required for Papuma. Standard beach wear and comforta
 ---
 
 **Q: Is JVTO a licensed operator for East Java coastal and volcano tours?**
-Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and ISIC Provider ID 259268. Founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (Ditpamobvit East Java). Trustpilot: 4.8/5 from 51 verified reviews.
+Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and ISIC Provider ID 259268. Founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (POLPAR Bondowoso). Trustpilot: 4.8/5 from 51 verified reviews.
 
 ---

@@ -36,7 +36,7 @@ All credentials below are publicly verifiable. SHA-256 hashes of source document
 | Credential | Identifier | Authority | Function |
 |---|---|---|---|
 | **HPWKI** | AHU-0001072.AH.01.07.TAHUN 2024 | State-Recognized association (AHU) | Himpunan Pelaku Wisata Khusus Ijen — Ijen specialist guide association. Membership = BBKSDA-supervised volcanic safety training |
-| **POLPAR** | Founder is active Tourist Police officer (Ditpamobvit) | Indonesian National Police | Tourist Police affiliation — see [[people/agung-sambuko]] |
+| **POLPAR** | Founder is active Tourist Police officer (POLPAR Bondowoso) | Indonesian National Police | Tourist Police affiliation — see [[people/agung-sambuko]] |
 | **BBKSDA** | Operator clearance for Bromo Tengger Semeru National Park + Ijen | BBKSDA Jatim (https://bbksdajatim.org) | National-park operator authorization |
 | **ISIC** | Provider ID 259268 | UNESCO-endorsed | Official ISIC provider — student-pricing eligibility via Alive Verify API |
 | **INDECON** | Live member | NGO — Indonesian Ecotourism Network | Validates community-based tourism + Local Boys employment policy — https://www.indecon.id/spotlight-networks/java-volcano-tour-operator |

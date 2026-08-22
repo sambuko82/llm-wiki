@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "compiled_at": "2026-08-22T19:49:05+00:00",
+  "compiled_at": "2026-08-22T19:54:32+00:00",
   "claims": [
     {
       "id": "C1",
@@ -14,7 +14,7 @@
           "id": "E001",
           "type": "jvto_verified_internal",
           "source_file": "wiki/people/agung-sambuko.md",
-          "description": "Founder is active Tourist Police officer (Ditpamobvit)",
+          "description": "Founder is active Tourist Police officer (POLPAR Bondowoso)",
           "proof_ids": [
             "sprin-polpar",
             "sprin-wal-travel-2024-02-12"
@@ -68,7 +68,20 @@
         "short": "Safety-led planning. Clear boundaries. Plan B when conditions change.",
         "cs_reply": "We can't control weather or volcanic conditions, but we do control planning and safety decisions. If conditions change, we use Plan B options to keep your trip safe and worthwhile."
       },
-      "decisions": [],
+      "decisions": [
+        {
+          "decision_id": "DEC-005",
+          "topic": "founder_police_unit",
+          "final_value": {
+            "unit": "Polisi Pariwisata (POLPAR) Bondowoso",
+            "parent_command": "Polres Bondowoso",
+            "assignment_order": "Sprin/4954/XI/2020",
+            "rank": "Bripka",
+            "superseded_unit": "POLPAR Bondowoso (Direktorat Pengamanan Objek Vital)"
+          },
+          "decided_at": "2026-08-22"
+        }
+      ],
       "tags": [
         "police-led",
         "safety",
@@ -193,7 +206,7 @@
           "topic": "bbksda_circular_reference_number",
           "final_value": {
             "canonical_number": "SE.1658/K2/BIDTEK.1/KSA/9/2024",
-            "superseded_number": "SE.1658/K2/BIDTEK.1/KSA/9/2024",
+            "superseded_number": "SE.1658/KSA.9/2024",
             "governs": "Ijen health-screening requirement for TWA Kawah Ijen crater access"
           },
           "decided_at": "2026-08-22"
@@ -244,7 +257,20 @@
         "short": "Proof you can verify — licenses, partners, press, and documented references. Trust stack, not slogans.",
         "cs_reply": "If you want to verify us, start at /verify-jvto. It's organized so you can check credentials, partners, and references quickly."
       },
-      "decisions": [],
+      "decisions": [
+        {
+          "decision_id": "DEC-005",
+          "topic": "founder_police_unit",
+          "final_value": {
+            "unit": "Polisi Pariwisata (POLPAR) Bondowoso",
+            "parent_command": "Polres Bondowoso",
+            "assignment_order": "Sprin/4954/XI/2020",
+            "rank": "Bripka",
+            "superseded_unit": "POLPAR Bondowoso (Direktorat Pengamanan Objek Vital)"
+          },
+          "decided_at": "2026-08-22"
+        }
+      ],
       "tags": [
         "credential-verification",
         "trust-signal"

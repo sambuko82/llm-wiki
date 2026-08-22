@@ -22,7 +22,7 @@ No anonymous freelancers. No marketplace crew.
 **Agung "Mr. Sam" Sambuko**
 Founder, Operational Lead, Active Tourist Police Officer
 
-Mr. Sam is an active officer in Ditpamobvit — the Indonesian National Police directorate for security at vital tourist objects, including the Ijen Crater area. He is the operational authority behind every JVTO route decision and safety call. His police status is independently documented in three press articles (Detik.com 2021-03-14, Radar Jember 2021-03-24, Radar Jember 2021-05-27) and in SPRIN police documents on file.
+Mr. Sam is an active officer in POLPAR Bondowoso — the Indonesian National Police directorate for security at vital tourist objects, including the Ijen Crater area. He is the operational authority behind every JVTO route decision and safety call. His police status is independently documented in three press articles (Detik.com 2021-03-14, Radar Jember 2021-03-24, Radar Jember 2021-05-27) and in SPRIN police documents on file.
 
 He founded JVTO from a guesthouse in Bondowoso in 2015, later formalized it as PT Java Volcano Rendezvous (TDUP issued 2023-02-11; no incorporation year is asserted), and built the private-only model in direct response to safety gaps he observed in the field as a Tourist Police officer.
 

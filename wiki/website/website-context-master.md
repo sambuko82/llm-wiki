@@ -69,7 +69,7 @@ Single reference for website implementation. Does not duplicate `output/website/
 
 | Person | Role | Identifier | Verification |
 |---|---|---|---|
-| Agung Sambuko (Mr. Sam) | Founder, Active Tourist Police Officer — Ditpamobvit East Java, rank Bripka | SPRIN POLPAR + SPRIN WAL TRAVEL 2024-02-12 | press: Detik 2021, Radar Jember ×2 |
+| Agung Sambuko (Mr. Sam) | Founder, Active Tourist Police Officer — POLPAR Bondowoso, rank Bripka | SPRIN POLPAR + SPRIN WAL TRAVEL 2024-02-12 | press: Detik 2021, Radar Jember ×2 |
 | Dr. Ahmad Irwandanu | Medical Officer — Ijen health-screening coordination | STR: `QN00001073380217` | `https://satusehat.kemkes.go.id/sdmk/nakes/QN00001073380217` |
 
 ### 1.5 SHA-256 Forensic Anchors (for /verify-jvto)
@@ -332,7 +332,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 
 ### 4.2 Key Phrases (use often)
 
-- "Tourist Police-led" / "Police-led" / "Active Tourist Police officer (Ditpamobvit East Java)"
+- "Tourist Police-led" / "Police-led" / "Active Tourist Police officer (POLPAR Bondowoso)"
 - "100% private — no shared groups"
 - "Licensed operator, NIB 1102230032918"
 - "Health-screening coordination" (not "mandatory screening")
@@ -350,7 +350,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 | Legal / formal | Agung Sambuko |
 | Guest-facing / operational | Mr. Sam |
 | Press / police rank | Bripka Agung Sambuko |
-| E-E-A-T schema `jobTitle` | "Active Tourist Police Officer, Ditpamobvit East Java" |
+| E-E-A-T schema `jobTitle` | "Active Tourist Police Officer, POLPAR Bondowoso" |
 
 ### 4.4 Price Format
 
@@ -360,7 +360,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 
 ### 4.5 Content Register Guide
 
-**Style A** (wiki, schema, FAQ, AEO, /verify-jvto): Dense, fact-led, citation-first. Example: "JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist Police (Ditpamobvit East Java). NIB 1102230032918 verifies operational legality."
+**Style A** (wiki, schema, FAQ, AEO, /verify-jvto): Dense, fact-led, citation-first. Example: "JVTO is led by Bripka Agung Sambuko, an active officer of the Indonesian Tourist Police (POLPAR Bondowoso). NIB 1102230032918 verifies operational legality."
 
 **Style B** (homepage, Why JVTO, marketing): Founder-as-protagonist, "we" voice, concrete promises. Example: "Mr. Sam is a Tourist Police officer first, tour operator second. That order matters."
 
@@ -463,7 +463,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 
 | Page section | Primary claims | Evidence to cite |
 |---|---|---|
-| Homepage hero | C3 (all-inclusive), C1 (police-led) | "No hidden costs" + "Tourist Police officer (Ditpamobvit)" |
+| Homepage hero | C3 (all-inclusive), C1 (police-led) | "No hidden costs" + "Tourist Police officer (POLPAR Bondowoso)" |
 | Homepage trust bar | C6 (reviews), C5 (verifiable) | "4.8★ Trustpilot (51 reviews)" + NIB link |
 | Tour pages (inclusions section) | C3, C2 | Policy pack inclusions + "100% private" |
 | Tour pages (Ijen-relevant: health) | C4 (mandatory) | BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024 + Dr. Irwandanu SIP |
@@ -489,7 +489,7 @@ Tips and gratuities are an **explicit exclusion** per `jvto-policy-pack-v6.md` �
 | HPWKI | AHU-0001072.AH.01.07.TAHUN 2024 | legal-licenses.md | — | Low |
 | ISIC Provider | 259268 | legal-licenses.md | — | Low |
 | Dr. Irwandanu STR | QN00001073380217 | dr-ahmad-irwandanu.md | — | Low |
-| Bripka rank / unit | Ditpamobvit East Java | agung-sambuko.md | — | Low |
+| Bripka rank / unit | POLPAR Bondowoso | agung-sambuko.md | — | Low |
 | BBKSDA regulation | SE.1658/K2/BIDTEK.1/KSA/9/2024 | dr-ahmad-irwandanu.md + kawah-ijen.md | — | Low |
 | Cancellation threshold | 48 hours before Day 1 | jvto-policy-pack-v6.md | — | None |
 | FOC thresholds | 18/35/50 pax | jvto-policy-pack-v6.md | — | None |

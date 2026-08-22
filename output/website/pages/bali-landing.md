@@ -25,7 +25,7 @@ Licensed operator NIB 1102230032918 · Trustpilot 4.8/5 (51 reviews) · Founded 
 
 ## Lead Paragraph
 
-Every JVTO Bali package is 100% private — your group, your vehicle, your schedule. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included in every package. Mr. Sam, the founder, is an active officer of the Indonesian Tourist Police (Ditpamobvit East Java): every route, safety decision, and written rule traces back to someone who answers to police protocol. What's included is written before you book. What it costs is confirmed before you pay.
+Every JVTO Bali package is 100% private — your group, your vehicle, your schedule. The Bali–Java ferry crossing (Gilimanuk–Ketapang) is included in every package. Mr. Sam, the founder, is an active officer of the Indonesian Tourist Police (POLPAR Bondowoso): every route, safety decision, and written rule traces back to someone who answers to police protocol. What's included is written before you book. What it costs is confirmed before you pay.
 
 ---
 
@@ -143,7 +143,7 @@ Every Bali package includes — in writing
 The facts behind the booking
 
 **Police-Led Operations**
-Mr. Sam holds the rank of Bripka and serves as an active officer of Ditpamobvit East Java (Tourist Police). Independent national press — Detik.com, 2021-03-14 — confirms active-duty status. No other tour operator in East Java is led by a serving Tourist Police officer.
+Mr. Sam holds the rank of Bripka and serves as an active officer of POLPAR Bondowoso (Tourist Police). Independent national press — Detik.com, 2021-03-14 — confirms active-duty status. No other tour operator in East Java is led by a serving Tourist Police officer.
 
 **100% Private — No Shared Groups**
 Your booking receives a dedicated vehicle and crew. No join-in option exists. Group size determines vehicle type (MPV or Hiace); timing and route decisions apply to your group only.

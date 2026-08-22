@@ -56,6 +56,6 @@ Tumpak Sewu appears in six JVTO packages: Surabaya-origin routes (`ijen-papuma-t
 ---
 
 **Q: Is JVTO a licensed operator for Tumpak Sewu?**
-Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and HPWKI membership (AHU-0001072.AH.01.07.TAHUN 2024). The operator is founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (Ditpamobvit East Java). Trustpilot: 4.8/5 from 51 reviews.
+Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and HPWKI membership (AHU-0001072.AH.01.07.TAHUN 2024). The operator is founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (POLPAR Bondowoso). Trustpilot: 4.8/5 from 51 reviews.
 
 ---

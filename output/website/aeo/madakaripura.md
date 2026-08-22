@@ -56,6 +56,6 @@ Madakaripura is said to be the final meditation site of Gajah Mada, the Majapahi
 ---
 
 **Q: Is JVTO a licensed operator for Madakaripura?**
-Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and BBKSDA operator clearance for Bromo Tengger Semeru National Park. Founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (Ditpamobvit East Java). Trustpilot: 4.8/5, 51 reviews.
+Yes. JVTO holds NIB 1102230032918 (verifiable at oss.go.id), TDUP issued 2023-02-11, and BBKSDA operator clearance for Bromo Tengger Semeru National Park. Founded by Mr. Sam (Agung Sambuko), an active Tourist Police officer (POLPAR Bondowoso). Trustpilot: 4.8/5, 51 reviews.
 
 ---

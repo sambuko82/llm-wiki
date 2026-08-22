@@ -111,7 +111,7 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 
 ## People
 
-- [[people/agung-sambuko]] — Mr. Sam, founder, active Tourist Police officer (Ditpamobvit East Java) — full evidence chain (police docs SHA-256, press, historical)
+- [[people/agung-sambuko]] — Mr. Sam, founder, active Tourist Police officer (POLPAR Bondowoso) — full evidence chain (police docs SHA-256, press, historical)
 - [[people/dr-ahmad-irwandanu]] — Medical Officer, Ijen health-screening coordination (SIP-licensed; mandatory screening per SE.1658/K2/BIDTEK.1/KSA/9/2024)
 - [[people/crew-registry]] — 14-member field team (7 guides + 7 drivers), 11 KTA-credentialed (2024 issuance), HPWKI/BBKSDA training chain, named guides linked to review excerpts
 
@@ -122,7 +122,7 @@ Live extraction from JVTO backoffice MariaDB (`u1805424_jvto_clone` @ Hostinger)
 - [[credentials/press-coverage]] — 4 independent press items (Detik, Radar Jember ×2, BBKSDA) + Stefan Loose guidebook p. 287 (ISBN-13 9783770167654, CONF-001 resolved); entity linking analysis; AEO snippets for C9
 - [[credentials/medical-screening]] — Ijen health-screening system: BBKSDA SE.1658 regulatory basis, 4-step protocol, Dr. Irwandanu (SIP-verifiable), partner facilities, 5 screening photos + BBKSDA terms screenshot; AEO snippets for C4
 - [[credentials/surat-sehat]] — the Ijen health certificate itself: bilingual Health Screening Form, BSrE (Balai Sertifikasi Elektronik) e-signature, included-at-hotel context, anti-fraud basis; BSrE-signed sample on file (evidence E019). Backs C4
-- [[credentials/police-integration]] — Full evidence chain: SPRIN POLPAR + SPRIN WAL-TRAVEL (SHA-256), 3 police escort photos + Geopark briefing, 3-article press corroboration, Ditpamobvit unit details, Traffic Police escort mechanics; AEO snippets for C1/C5
+- [[credentials/police-integration]] — Full evidence chain: SPRIN POLPAR + SPRIN WAL-TRAVEL (SHA-256), 3 police escort photos + Geopark briefing, 3-article press corroboration, POLPAR Bondowoso unit details, Traffic Police escort mechanics; AEO snippets for C1/C5
 - [[credentials/permit-requirements]] — Operator permits (NIB, TDUP, KBLI, BBKSDA, HPWKI) + visitor entry requirements per destination (Ijen, Bromo, Tumpak Sewu, Madakaripura, Papuma) with costs. Backs Silo 3 permit-requirements output.
 
 ## Reviews

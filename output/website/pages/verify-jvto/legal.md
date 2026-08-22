@@ -41,7 +41,7 @@ All registration records and credentials listed below are independently verifiab
 | Credential | Identifier | Issuing Authority | Function |
 |---|---|---|---|
 | **HPWKI** | AHU-0001072.AH.01.07.TAHUN 2024 | State-recognized association (AHU) | Himpunan Pelaku Wisata Khusus Ijen — Ijen specialist guide association. Membership confirms completion of BBKSDA-supervised volcanic safety training including SAR and PPGD (emergency medical response). Verify: https://ahu.go.id/sabh/perkumpulan/qrcode/?kode=NjAyNDAxMjczNTEwMTM2MV8wXzA3IEZlYnJ1YXJpIDIwMjRfMjcgSmFudWFyeSAyMDI0 |
-| **POLPAR** | Founder is active Tourist Police officer — Bripka Agung Sambuko | Indonesian National Police (Polri) — Ditpamobvit | Tourist Police affiliation. See documentary evidence: SPRIN POLPAR + SPRIN WAL TRAVEL. See -> [[people/agung-sambuko]] |
+| **POLPAR** | Founder is active Tourist Police officer — Bripka Agung Sambuko | Indonesian National Police (Polri) — POLPAR Bondowoso | Tourist Police affiliation. See documentary evidence: SPRIN POLPAR + SPRIN WAL TRAVEL. See -> [[people/agung-sambuko]] |
 | **BBKSDA clearance** | Operator clearance — Bromo Tengger Semeru National Park + Kawah Ijen | BBKSDA Jawa Timur | National park operator authorization. Verify: https://bbksdajatim.org |
 | **ISIC** | Provider ID 259268 | UNESCO-endorsed | Official ISIC provider — student-pricing eligibility via Alive Verify API. Verify: https://www.isic.org/discounts/?providerId=259268 |
 | **INDECON** | Live member | NGO — Indonesian Ecotourism Network | Validates community-based tourism and Local Boys employment policy. Verify: https://www.indecon.id/spotlight-networks/java-volcano-tour-operator |

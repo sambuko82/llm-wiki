@@ -29,10 +29,10 @@ JVTO began as a Bondowoso guesthouse in 2015. The Booking.com Guest Review Award
 ## B. Tourist Police Leadership (C1, C5)
 
 ### Is JVTO's founder a Tourist Police officer?
-Yes. Bripka Agung Sambuko is an active officer of Ditpamobvit East Java (Indonesian Tourist Police). Active-duty status is independently confirmed by Detik.com (2021-03-14) and Radar Jember (2021-03-24) — not self-reported.
+Yes. Bripka Agung Sambuko is an active officer of POLPAR Bondowoso (Indonesian Tourist Police). Active-duty status is independently confirmed by Detik.com (2021-03-14) and Radar Jember (2021-03-24) — not self-reported.
 
 ### What is the Tourist Police (Polpar)?
-Ditpamobvit is an Indonesian National Police unit assigned to tourist areas. JVTO's founder, Bripka Agung Sambuko, serves with Ditpamobvit East Java. His unit's formation and Ijen operations are documented in four independent press articles.
+POLPAR Bondowoso is an Indonesian National Police unit assigned to tourist areas. JVTO's founder, Bripka Agung Sambuko, serves with POLPAR Bondowoso. His unit's formation and Ijen operations are documented in four independent press articles.
 
 ### What does Police-led mean operationally for guests?
 Every route, safety rule, and written policy is set by someone who answers to police protocol. SPRIN documents (SPRIN WAL TRAVEL 2024-02-12, SHA-256 anchored) confirm JVTO's formal police cooperation framework.
