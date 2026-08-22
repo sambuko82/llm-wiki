@@ -73,41 +73,93 @@ records the mapping. **Match by `proof_id`, never by evidence id.**
 
 Small, reviewable, independently mergeable. Do not mix the sync engine into it.
 
-- [ ] **Repoint the health-certificate basis to SE.1658.** Ekosistem cites
-      `SE.35/K2/BIDTEK.1/KSA/1/2024` as the basis in roughly 25 places, including
-      `1-knowledge-and-evidence-core/credentials-and-public-evidence/credentials.json`
-      (~lines 53, 60), `health-and-safety-rules/`, `travel-guide/`, `blog/`,
-      `destination-knowledge/`. Canonical form:
-      `SE.1658/K2/BIDTEK.1/KSA/9/2024`. Ekosistem already carries ~50 correct
-      occurrences of that form — leave those.
-      Find them with:
-      `grep -rn "SE\.35/K2/BIDTEK\.1/KSA/1/2024" 1-* 2-* 5-* --include=*.json --include=*.md`
+### Know the pipeline before you edit anything
+
+- `npm run render:web-content` reads **only** `*.source.json` from 12 directories,
+  and it **deletes then rewrites** every `*.website-output.json`,
+  `*.schema-output.json`, the knowledge feed, and `5-experience-engine/manifests/*`.
+  A hand-patch to any of those is guaranteed to be wiped.
+- `public/llms.txt` comes from a **separate** command, `npm run render:llms`, and it
+  consumes the feed produced by the previous step — so **`render:web-content` must
+  run first**. The file's own header says not to hand-edit it.
+- Hand-authored and rendered by nothing: `organization.json`, `credentials.json`,
+  `narrative-claims.json`, `destination-knowledge/*.json` + `*.content.json`,
+  `tour-products/*.product-contract.json`, `4-operations-core/**`, `faqs/*.json`.
+- **Legacy pre-migration mirrors** — `health-and-safety-rules/*.md`,
+  `narrative-claims/why-jvto-pages/*.json`, `faqs/*.json`,
+  `stable-operational-guidance/**` — are one-time migration inputs. Nothing reads
+  them at render time; they are stale duplicates of the `.source.json` that ships.
+  Fix them for consistency or propose deleting them, but never mistake one for the
+  live copy.
+- Several source files **store the same prose twice** (a `body_md` block and a
+  structured block). `blog/why-not-unlicensed-ijen-operator.source.json` does this
+  for both the SE.35 and the Travel Credit strings. Edit both copies.
+
+### The work
+
+- [ ] **Repoint the health-certificate basis to SE.1658** —
+      `SE.1658/K2/BIDTEK.1/KSA/9/2024`. 45 occurrences across 26 live files:
+      `travel-guide/{ijen-health-screening,packing-and-fitness,weather-and-closures}.source.json`,
+      `home/index.source.json`, `why-jvto/index.source.json`,
+      `blog/{kawah-ijen-guide,why-not-unlicensed-ijen-operator}.source.json`,
+      `destination-knowledge/ijen-crater{,.content}.json`, plus the legacy mirrors
+      and the generated copies that follow from re-rendering.
+      `grep -rn "SE\.35/K2/BIDTEK\.1/KSA/1/2024" 1-* 2-* 4-* 5-* public/`
+
+      **Two exceptions — do not blind-replace:**
+      - `credentials-and-public-evidence/credentials.json:53` is the
+        `identifierValue` of the `bbksda-se-35` record *itself*. Leave the string;
+        repointing it collides with the `bbksda-se-1658` record at lines 63–69.
+      - `credentials.json:60` quotes what TIMES Indonesia printed. That is
+        provenance, not an assertion of basis. Leave the quote; add a status note
+        recording that the basis moved to SE.1658 per DEC-004.
+
+      **Three assertions that grep will NOT find** (they contain no `SE.35` string
+      but still claim SE.35 is the basis) — these are the ones that will survive a
+      careless pass:
+      - `credentials.json:55` — the `bbksda-se-35` record's `category` text
+      - `credentials.json:65` — *"The health-certificate rule itself is published by
+        the Ministry of Forestry (see relatedAuthority)"*
+      - `travel-guide/ijen-health-screening.source.json:39` — a whole paragraph
+        framing SE.1658 as a *later* circular that "refers to the health protocol
+        already in force rather than restating it". Rewrite the paragraph; a string
+        swap leaves the argument intact and inverted.
 - [ ] **Retract the contradicting note** at
-      `1-knowledge-and-evidence-core/organization-identity/organization.json`
-      (~line 117), which asserts SE.1658 merely reopens TWA Kawah Ijen and carries
-      no health-certificate requirement. Replace it with a note recording that the
-      owner adjudicated otherwise on 2026-08-22 (DEC-004) — do not simply delete
-      it; the reasoning that produced it was sound given the malformed number it
-      was reacting to, and a future reader needs to see why it changed.
-- [ ] **Retire "Travel Credit" / "Lifetime Travel Credit".** The canonical term is
-      **Lifetime Package Credit**. `narrative-claims/narrative-claims.json` uses the
-      retired term around POL-BPC-07/08/09/11, and
-      `blog/why-not-unlicensed-ijen-operator.source.json` carries
-      `100% Lifetime Travel Credit`. Note that ekosistem's own
-      `policies/booking-payment-cancellation.source.json` already uses the correct
-      term — the repo contradicts itself, and the policies cluster is the correct side.
-- [ ] **Remove conditional Ijen-screening framing.** Retired 2026-07-06; screening
-      is mandatory for every guest. Known offenders: `narrative-claims.json`
-      POL-IE-01 (*"health-screening coordination when required under current access
-      rules"*) and `blog/kawah-ijen-guide.source.json` (*"has established conditions
-      under which crater access requires…"*). Ekosistem's own
-      `health-and-safety-rules/` and `travel-guide/` files already say mandatory.
-- [ ] **Fix sources, then re-render — never patch the rendered copy.** Anything under
-      `5-experience-engine/**` (`*.website-output.json`, `*.schema-output.json`,
-      `public/llms.txt`, feed outputs) is regenerated by `npm run render:web-content`.
-      Edit the `.source.json` and re-render; a hand-patched render is undone by the
-      next sync.
-- [ ] Run `npm run validate:schema` and `npm run test:schema`. Commit, push, open PR 1.
+      `organization-identity/organization.json`, key path
+      `$.hasCredential[5]._comment` (line ~117). It currently ends:
+      *"It does NOT itself state the health-certificate requirement — that came from
+      SE.35… Keep the two apart: this one governs current access; SE.35 is what the
+      screening requirement rests on."* Retract those two sentences and record that
+      the owner adjudicated otherwise on 2026-08-22 (DEC-004). **Do not just delete
+      it** — the reasoning was sound given the malformed number it was reacting to,
+      and a future reader needs to see why it changed.
+- [ ] **Retire "Travel Credit" / "Lifetime Travel Credit"** → **Lifetime Package
+      Credit**. 14 occurrences in 8 live files. `narrative-claims.json` POL-BPC-07
+      (two on one line), 08, 09 (both `pillar` and `core_claim` — the `pillar` string
+      is what renders `llms.txt:60`), 11;
+      `blog/why-not-unlicensed-ijen-operator.source.json` lines 43 and 143 (the
+      duplicate-prose pair); `home/index.source.json` lines 179 and 199;
+      `tour-products/tours__from-surabaya__tumpak-sewu-bromo-3d2n.product-contract.json:510`.
+      Ekosistem's own `policies/booking-payment-cancellation.source.json` already
+      uses the correct term — the repo contradicts itself and the policies cluster
+      is the correct side.
+- [ ] **Remove conditional Ijen-screening framing** (retired 2026-07-06; mandatory
+      for every guest). Beyond POL-IE-01 and `blog/kawah-ijen-guide.source.json`:
+      `narrative-claims.json` C4 `mechanism[0]` *"(where required)"*,
+      `nlp_variants.short[0]` and `cs_reply[0]` *"(when required)"* — note the
+      already-correct sibling at `trust-claims.json:181` says "the mandatory health
+      screening"; use it as the model. Also `home/index.source.json:143`
+      *"when applicable"* and `:191` *"When BBKSDA access rules require it"*,
+      `travel-guide/index.source.json:227`, `why-jvto/our-team.source.json:288`,
+      and the worst one, `destination-knowledge/ijen-crater.content.json:3691`,
+      which packs *"can require"*, *"when"* and *"thresholds apply"* into one
+      sentence and invents a "thresholds" concept that does not exist.
+      `4-operations-core/trip-readiness/readiness-signals.json:12` says *"where
+      relevant"* — that one genuinely distinguishes Ijen from non-Ijen routes, so
+      raise it rather than changing it unilaterally.
+- [ ] **Re-render in order**: `npm run render:web-content`, then `npm run render:llms`.
+      Never the other way round.
+- [ ] `npm run validate:schema` and `npm run test:schema`. Commit, push, open PR 1.
 
 ---
 
@@ -250,6 +302,13 @@ deterministic and will not commit noise every night.
 **Test the gate negatively, not just the happy path.** Copy a manifest, set
 `clean: false`, and confirm the sync refuses and writes zero bytes. Repeat with a
 wrong `schema_version`, and with one `required_files` entry removed.
+
+**Known gap you cannot lean on.** llm-wiki's `verify_claims.py` scans only `.md`
+and `.txt` (`DEFAULT_SCAN_GLOBS` in that file). JSON payloads — schema output,
+bundle JSON — are not linted at all, which is exactly how a
+`health_screening.conditional: true` flag survived next to `required: true` until
+a review caught it. Since most of what you are editing downstream *is* JSON,
+check it by reading, not by trusting a green linter.
 
 **Anti-regression check after the first real sync.** Confirm these still exist
 downstream: `E019`/`E020`/`E021` (the downstream ids — the sync must not renumber
