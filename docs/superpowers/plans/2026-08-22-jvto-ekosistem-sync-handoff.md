@@ -1,0 +1,276 @@
+# jvto-ekosistem Sync — Handoff
+
+> **For agentic workers:** this plan is executed from a session opened against
+> `jvto-devteam/jvto-ekosistem`, **not** from `llm-wiki`. Steps use checkbox
+> (`- [ ]`) syntax for tracking. Read the whole "Do not redo" section before
+> touching anything — most of the discovery is already finished.
+
+**Goal:** replace `jvto-ekosistem`'s hand-copied duplicates of this repo's
+trust/evidence data with a gated, one-way, idempotent sync, and fix the data
+errors that a sync would otherwise carry forward.
+
+**Why a second session:** the tooling refuses to mix repository owners in one
+session, in both directions. A session holding `sambuko82/llm-wiki` cannot push
+to `jvto-devteam/*`, and a session holding `jvto-devteam/*` cannot push here.
+The producer side is finished and merged from this repo; the consumer side has
+to be built there.
+
+---
+
+## 0. Hard prerequisite — check this before writing any code
+
+**`llm-wiki` PR #47 must be merged first.** It carries the corrected facts *and*
+the manifest gate the sync depends on. Until it lands, `master` still serves the
+old data.
+
+```bash
+git clone --depth 1 https://github.com/sambuko82/llm-wiki   # public, no auth needed
+python -c "import json;m=json.load(open('llm-wiki/output/website/trust-bundle/_manifest.json'));print(m.get('schema_version'), m.get('clean'))"
+# must print: trust-bundle/v1.0 True
+```
+
+If `schema_version` is absent, #47 is not merged. **Stop.** Do not relax the gate
+to make the sync run — that is the one mistake that turns this whole exercise
+into a regression. At the time of writing, unmerged `master` still carries the
+malformed circular number in 113 files and `Ditpamobvit` in 46.
+
+---
+
+## 1. Do not redo — this is already established
+
+A field-level audit of both repos is finished. Treat the following as settled
+facts, not as things to re-investigate:
+
+**Two facts were wrong upstream and right downstream, and are now fixed upstream:**
+
+| Fact | Was, in llm-wiki | Now |
+|---|---|---|
+| Ijen health-certificate authority | `SE.1658/KSA.9/2024` (304 places, malformed — missing the `K2/BIDTEK.1` segment) | **`SE.1658/K2/BIDTEK.1/KSA/9/2024`** — DEC-004 / CONF-004 |
+| Founder's police unit | `Ditpamobvit` (150 places, supported by no document) | **Polisi Pariwisata (POLPAR) Bondowoso**, Polres Bondowoso, Sprin/4954/XI/2020 — DEC-005 / CONF-005 |
+
+**Owner adjudication on the circular (important, because ekosistem currently
+disagrees):** the governing document *is* SE.1658. Ekosistem read the malformed
+number as evidence of a different document and switched its screening basis to
+`SE.35/K2/BIDTEK.1/KSA/1/2024`. That inference is overruled — see §2.
+
+**Also already done upstream:** three downstream-only proof documents absorbed as
+**E027–E029**; `derived_artifacts` split out of `evidence` for `ai_generated`
+entries so compiled C1/C5 match ekosistem's 2026-08-21 reclassification; the
+trust bundle given `schema_version` + `clean` + `sync_contract`; the same
+contract added to package-readiness; `MEDICAL-CONDITIONAL` and
+`INCORPORATION-YEAR` linter rules added, which found and fixed 20 published
+copy violations of decisions that were locked but unenforced.
+
+**The evidence-id collision — do not merge by id.** Ekosistem's `E019`/`E020`/
+`E021` are *different documents* from llm-wiki's entries with those ids
+(`E019` upstream is the surat sehat sample under C4; `E020`–`E026` are Ijen press
+evidence). Upstream they are **E027/E028/E029**. `raw/_manifest/evidence-registry.yml`
+records the mapping. **Match by `proof_id`, never by evidence id.**
+
+---
+
+## 2. PR 1 — data corrections (ship this first, on its own)
+
+Small, reviewable, independently mergeable. Do not mix the sync engine into it.
+
+- [ ] **Repoint the health-certificate basis to SE.1658.** Ekosistem cites
+      `SE.35/K2/BIDTEK.1/KSA/1/2024` as the basis in roughly 25 places, including
+      `1-knowledge-and-evidence-core/credentials-and-public-evidence/credentials.json`
+      (~lines 53, 60), `health-and-safety-rules/`, `travel-guide/`, `blog/`,
+      `destination-knowledge/`. Canonical form:
+      `SE.1658/K2/BIDTEK.1/KSA/9/2024`. Ekosistem already carries ~50 correct
+      occurrences of that form — leave those.
+      Find them with:
+      `grep -rn "SE\.35/K2/BIDTEK\.1/KSA/1/2024" 1-* 2-* 5-* --include=*.json --include=*.md`
+- [ ] **Retract the contradicting note** at
+      `1-knowledge-and-evidence-core/organization-identity/organization.json`
+      (~line 117), which asserts SE.1658 merely reopens TWA Kawah Ijen and carries
+      no health-certificate requirement. Replace it with a note recording that the
+      owner adjudicated otherwise on 2026-08-22 (DEC-004) — do not simply delete
+      it; the reasoning that produced it was sound given the malformed number it
+      was reacting to, and a future reader needs to see why it changed.
+- [ ] **Retire "Travel Credit" / "Lifetime Travel Credit".** The canonical term is
+      **Lifetime Package Credit**. `narrative-claims/narrative-claims.json` uses the
+      retired term around POL-BPC-07/08/09/11, and
+      `blog/why-not-unlicensed-ijen-operator.source.json` carries
+      `100% Lifetime Travel Credit`. Note that ekosistem's own
+      `policies/booking-payment-cancellation.source.json` already uses the correct
+      term — the repo contradicts itself, and the policies cluster is the correct side.
+- [ ] **Remove conditional Ijen-screening framing.** Retired 2026-07-06; screening
+      is mandatory for every guest. Known offenders: `narrative-claims.json`
+      POL-IE-01 (*"health-screening coordination when required under current access
+      rules"*) and `blog/kawah-ijen-guide.source.json` (*"has established conditions
+      under which crater access requires…"*). Ekosistem's own
+      `health-and-safety-rules/` and `travel-guide/` files already say mandatory.
+- [ ] **Fix sources, then re-render — never patch the rendered copy.** Anything under
+      `5-experience-engine/**` (`*.website-output.json`, `*.schema-output.json`,
+      `public/llms.txt`, feed outputs) is regenerated by `npm run render:web-content`.
+      Edit the `.source.json` and re-render; a hand-patched render is undone by the
+      next sync.
+- [ ] Run `npm run validate:schema` and `npm run test:schema`. Commit, push, open PR 1.
+
+---
+
+## 3. PR 2 — the sync engine
+
+### Read these before writing a line
+
+The session running this plan can reach `jvto-devteam/jvto-web`, which **already
+solves this exact problem twice**. Do not reinvent it:
+
+- `jvto-web/scripts/sync-package-readiness.mjs` (`npm run sync:packages`)
+- `jvto-web/scripts/sync-policy-bundle.mjs` (`npm run sync:policy-bundle`)
+- `llm-wiki/output/website/policy-bundle/JVTO_WEB_SYNC_HANDOFF.md` — the written
+  gate contract those scripts implement
+
+And in the target repo itself, the idiom to copy:
+
+- `scripts/sync-booking-data.mjs` — **Idiom A**: an exported
+  `runSync({dryRun, now, archiveRoot, ...injectedFetchers})` with every I/O
+  dependency injectable so tests can stub it, paths built from `archiveRoot`
+  (never `__dirname`), a main-module guard at the bottom, and `throw` rather than
+  `process.exit`.
+- `scripts/lib/booking-sync/manifest.mjs` — `canonicalize` + sha256 hashing and
+  `diffManifest`, all pure, zero I/O.
+- `scripts/test/booking-sync/manifest.test.mjs` — `node:assert/strict`, no runner,
+  inline fixtures, tmpdir + full-tree byte snapshot for integration.
+
+### Structure
+
+```
+scripts/sync-knowledge-from-llm-wiki.mjs      # exports runSync(...)
+scripts/lib/llm-wiki-sync/gate.mjs            # pure: readManifest, gateBundle, diffBundle
+scripts/lib/llm-wiki-sync/read.mjs            # injectable read layer
+scripts/lib/llm-wiki-sync/generators/*.mjs    # snapshot -> core files
+scripts/test/llm-wiki-sync/*.test.mjs
+```
+
+### Two layers, not one
+
+Mirror the existing `booking-overview.raw.json` → 24 generators pattern:
+
+1. **Sync** writes a raw snapshot to `archive/llm-wiki-snapshot/`, alongside
+   `archive/jvto-web-main-snapshot/`, whose README already describes that role as
+   *"source evidence, not a competing operating core"*.
+2. **Generators** read the snapshot and write the core files.
+
+This is not ceremony. Layer 1 gives an honest diff and a rollback point; layer 2
+gives per-file transformations that can be unit-tested.
+
+### Generators compose, they do not copy
+
+`trust-claims.json` downstream is **not** a copy of `claims.json` upstream. It is a
+composition of three upstream files — `claims.json` + `aeo-snippets.json` +
+`faq.json` — plus rating tokens. A whole-file overwrite deletes the
+`aeoSnippets[]` and `faq[]` blocks. The generator assembles it.
+
+### Gate order — all of it runs under `--dry-run` too
+
+1. `_manifest.json` exists
+2. `schema_version` matches exactly — `trust-bundle/v1.0`,
+   `package-readiness/v1.3`, `policy-bundle/v2.0`
+3. `clean === true`
+4. every `sync_contract.required_files` present on disk
+5. `gap-report.json.summary.errors === 0` for bundles that have one
+6. a mass-change guard in the spirit of `MASS_REMOVAL_THRESHOLD = 0.3` in
+   `sync-booking-data.mjs`
+
+Every failure is `throw new Error(...)` naming the likely upstream cause. The
+script never touches git — committing is the workflow's job.
+
+**Do not sync the files listed under `unmanaged_files` in the trust manifest.**
+Five JSON files and a receipt sit in that output directory but are written by no
+script and covered by neither the validation nor the hashes.
+
+### Never overwrite these
+
+A naive overwrite destroys real work. Preserve, in `people.json`:
+`publicFieldAllowlist`, `doNotPublish`, `crew.unpublished` (with
+`rendered:false`), the `reviewCorrelation` block, and the doctor's
+`claimBoundary`. The file has three sources — llm-wiki, OKF
+(`OKF curation/approved/people.yaml`), and Google review correlation — and the
+generator may only write the fields that genuinely come from llm-wiki.
+
+**Crew review counts: do not merge in either direction.** The two sides count on
+different bases (downstream is Google-only and alias-reconciled; `fredi` differs
+by 12, `joyo` by −15). Report the deltas; let a human settle the basis.
+
+### Normalise before diffing
+
+`narrative-claims.json` C7/C9 differ from upstream only by a curly apostrophe
+(U+2019) and a non-breaking hyphen (U+2011). Without normalisation these two
+invisible characters produce a phantom diff on **every** run.
+
+### package.json
+
+`sync:llm-wiki`, `sync:llm-wiki:dry-run`, `test:llm-wiki-sync`. Each new test file
+must be appended by hand to the `&&` chain — that is the repo's convention.
+
+### Workflow
+
+`.github/workflows/sync-knowledge-from-llm-wiki.yml`, modelled on
+`sync-google-reviews.yml`:
+
+- `repository_dispatch: types: [llm-wiki-master-updated]` — **the sender already
+  exists**: `llm-wiki/.github/workflows/ci.yml` dispatches this event on every
+  push to `master` that passes validation. It needs the secret
+  `JVTO_EKOSISTEM_DISPATCH_TOKEN` set in `llm-wiki`; until then it warns and skips.
+- plus a daily `schedule` and `workflow_dispatch`
+- `concurrency: {group: llm-wiki-sync, cancel-in-progress: false}`,
+  `permissions: {contents: write}`
+- check out llm-wiki as a sibling — public, so `github.token` is enough:
+  ```yaml
+  - uses: actions/checkout@v4
+    with: {repository: sambuko82/llm-wiki, ref: master, path: ../llm-wiki}
+  ```
+- steps: **test → sync → `validate:schema` → commit-if-changed**, using the
+  commit block verbatim from `sync-booking-data.yml`
+- **add the write paths to `deploy-vps.yml`'s `paths-ignore` *and* to the `case`
+  allowlist in its `Classify deployment mode` step.** Miss either and every sync
+  triggers a full VPS deploy that can cancel a legitimate one in flight.
+
+---
+
+## 4. Verification
+
+Per stage, not once at the end.
+
+```bash
+npm run test:llm-wiki-sync
+npm run sync:llm-wiki:dry-run
+git status --porcelain          # MUST be empty after a dry run
+npm run sync:llm-wiki
+npm run validate:schema         # 0 violations
+npm run sync:llm-wiki           # second run MUST be a no-op, tree byte-identical
+```
+
+The second-run-is-a-no-op check is the important one: it proves the sync is
+deterministic and will not commit noise every night.
+
+**Test the gate negatively, not just the happy path.** Copy a manifest, set
+`clean: false`, and confirm the sync refuses and writes zero bytes. Repeat with a
+wrong `schema_version`, and with one `required_files` entry removed.
+
+**Anti-regression check after the first real sync.** Confirm these still exist
+downstream: `E019`/`E020`/`E021` (the downstream ids — the sync must not renumber
+them), `derived_artifacts[]`, the `aeoSnippets[]` and `faq[]` blocks,
+`publicFieldAllowlist`, `crew.unpublished`, `reviewCorrelation`. And confirm
+`Ditpamobvit` and `SE.1658/KSA.9/2024` have **not** reappeared.
+
+---
+
+## 5. Out of scope
+
+- **`jvto-web`** — separate repo, own deploy pipeline, needs its own approval. The
+  llm-wiki manifest changes are purely additive, so jvto-web keeps working unchanged.
+- **Review-number tokenisation.** The owner decision makes ekosistem's daily Google
+  sync canonical, with llm-wiki carrying `{GOOGLE_RATING}`-style tokens instead of
+  counts. Do not apply this half: `output/` in llm-wiki is final published copy that
+  jvto-web reads directly, so tokenising without a consumer that interpolates would
+  render a literal `{GOOGLE_RATING}` on live pages. Two number conflicts remain open
+  — Google 123 (2026-05-26, llm-wiki) vs 152 (2026-08-19, ekosistem), and Trustpilot
+  51 vs 44 with no live source on either side.
+- **Moving trust ownership to ekosistem** — decided against. llm-wiki stays canonical
+  for trust/evidence; ekosistem's copies become generated artifacts.
+- **OKF** (`knowledge-catalog-jvto-bootstrap`) — a separate one-way manual curation
+  path, deliberately snapshot-based. Unaffected.
