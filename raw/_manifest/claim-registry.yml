@@ -102,11 +102,11 @@ claims:
       - wiki/sources/jvto-verification-dossier.md
     output_pages:
       - output/website/pages/verify-jvto/
-    evidence_ids: [E008, E017]
-    evidence_count: 2
-    key_proof_ids: [nib-1102230032918, tdup-1102230032918, hpwki-approval]
+    evidence_ids: [E008, E017, E027, E028, E029]
+    evidence_count: 5
+    key_proof_ids: [nib-1102230032918, tdup-1102230032918, hpwki-approval, ahu-0010187-ptjvr]
     tags: [credential-verification, trust-signal]
-    last_verified: 2026-05-26
+    last_verified: 2026-08-22
 
   - claim_id: C6
     name: Reviews Registry (Independent Validation)

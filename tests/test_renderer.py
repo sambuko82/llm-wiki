@@ -53,6 +53,41 @@ def test_render_claims_structure():
     assert c["decisions"][0]["decision_id"] == "DEC-001"
     assert c["decisions"][0]["final_value"] == 2015
     assert c["narrative"]["ai_snippet"] == "snippet"
+    assert c["derived_artifacts"] == []
+
+
+def test_render_claims_splits_ai_generated_into_derived_artifacts():
+    """An assembled document is not primary evidence, whatever tool built it.
+
+    Consumers publish an evidence count; counting a generated dossier next to a
+    government licence tells readers "Evidence: 2" with no way to see that one of
+    the two was written rather than issued.
+    """
+    from scripts.compiler.loader import Evidence
+    from scripts.compiler.renderer import render_claims
+
+    ec = _enriched_c1()
+    ec.evidence.append(
+        Evidence(
+            evidence_id="E018", claim="C1",
+            source_file="wiki/sources/ijen-safety-protocol.md",
+            evidence_type_code=8, evidence_type="ai_generated",
+            description="Structured safety protocol synthesised from weight 1-4 sources",
+            verification_status="verified",
+            last_verified=date(2026, 5, 26),
+            proof_ids=["sprin-polpar", "press-bbksda-jatim-closure"],
+        )
+    )
+    c = render_claims([ec], compiled_at="2026-05-28T00:00:00Z")["claims"][0]
+
+    assert [e["id"] for e in c["evidence"]] == ["E001"]
+    assert [a["id"] for a in c["derived_artifacts"]] == ["E018"]
+    # The exhibits it was assembled from are what actually back the claim, so a
+    # derived artifact carries `built_from` rather than `proof_ids`.
+    assert c["derived_artifacts"][0]["built_from"] == [
+        "sprin-polpar", "press-bbksda-jatim-closure",
+    ]
+    assert "proof_ids" not in c["derived_artifacts"][0]
 
 
 def test_render_organization_schema():

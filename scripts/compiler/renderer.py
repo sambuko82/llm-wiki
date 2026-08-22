@@ -23,7 +23,21 @@ def render_claims(enriched: list[EnrichedClaim], compiled_at: str) -> dict[str, 
     }
 
 
+# Evidence assembled on top of other proof rather than observed directly. A
+# derived document is not primary evidence whatever tool produced it, and each
+# one already carries proof_ids pointing at the exhibits it was built from — so
+# it is emitted under `derived_artifacts`, not `evidence`.
+#
+# The distinction matters at the point of publication: consumers render an
+# evidence count, and counting a generated dossier alongside a government
+# licence told readers "Evidence: 5" with no way to see that one of the five
+# was assembled rather than issued.
+_DERIVED_EVIDENCE_TYPES = frozenset({"ai_generated"})
+
+
 def _render_one_claim(ec: EnrichedClaim) -> dict[str, Any]:
+    primary = [e for e in ec.evidence if e.evidence_type not in _DERIVED_EVIDENCE_TYPES]
+    derived = [e for e in ec.evidence if e.evidence_type in _DERIVED_EVIDENCE_TYPES]
     return {
         "id": ec.claim.claim_id,
         "name": ec.claim.name,
@@ -39,7 +53,20 @@ def _render_one_claim(ec: EnrichedClaim) -> dict[str, Any]:
                 "description": e.description,
                 "proof_ids": e.proof_ids,
             }
-            for e in ec.evidence
+            for e in primary
+        ],
+        "derived_artifacts": [
+            {
+                "id": e.evidence_id,
+                "type": e.evidence_type,
+                "source_file": e.source_file,
+                "description": e.description,
+                # `built_from`, not `proof_ids`: these are the exhibits the
+                # document was assembled from, and they — not this artifact —
+                # are what actually backs the claim.
+                "built_from": e.proof_ids,
+            }
+            for e in derived
         ],
         "narrative": {
             "ai_snippet": ec.narrative.ai_snippet if ec.narrative else "",

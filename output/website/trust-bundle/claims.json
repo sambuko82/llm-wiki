@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "compiled_at": "2026-08-22T19:54:32+00:00",
+  "compiled_at": "2026-08-22T19:59:15+00:00",
   "claims": [
     {
       "id": "C1",
@@ -50,13 +50,15 @@
             "press-ksdae-ijen-rijik",
             "press-bbksda-jatim-closure"
           ]
-        },
+        }
+      ],
+      "derived_artifacts": [
         {
           "id": "E018",
           "type": "ai_generated",
           "source_file": "wiki/sources/ijen-safety-protocol.md",
           "description": "Structured safety protocol — SAR procedures, Lamborghini evacuation, risk flag system, Sengkan Gandrung braking zone, Green Briefings, PVMBG 500m exclusion zone",
-          "proof_ids": [
+          "built_from": [
             "sprin-polpar",
             "press-bbksda-jatim-closure",
             "press-tirto-pendaki-hilang"
@@ -77,7 +79,7 @@
             "parent_command": "Polres Bondowoso",
             "assignment_order": "Sprin/4954/XI/2020",
             "rank": "Bripka",
-            "superseded_unit": "POLPAR Bondowoso (Direktorat Pengamanan Objek Vital)"
+            "superseded_unit": "Ditpamobvit (Direktorat Pengamanan Objek Vital)"
           },
           "decided_at": "2026-08-22"
         }
@@ -107,6 +109,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO is private-tour focused for East Java volcano trips, supporting better time control and consistent execution.",
         "short": "Private tours only. Your own vehicle. Your own pace (within safety limits). No mixed groups by default.",
@@ -135,6 +138,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO emphasizes written inclusions/exclusions and centralized policies to reduce uncertainty around pricing and changes.",
         "short": "All-inclusive by default. Clear inclusions. Fewer surprise costs. Transparent pricing, written rules.",
@@ -195,6 +199,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO includes the mandatory Ijen health screening on itineraries that include Mount Ijen — a health certificate is required for every guest before crater entry (BBKSDA SE.1658/K2/BIDTEK.1/KSA/9/2024), documented in the Travel Guide. The screening is conducted by SIP-licensed Dr. Ahmad Irwandanu — a registered Indonesian physician whose STR (QN00001073380217) is publicly verifiable via Kemenkes SatuSehat / KKI — included in the tour and done at each guest's hotel before the hike briefing. The issued surat sehat is electronically signed (BSrE / Balai Sertifikasi Elektronik) and traceable to that named, licensed doctor — tamper-evident and accountable, a verifiable alternative to a self-issued form, which matters because counterfeit surat sehat have been documented in circulation at Ijen.",
         "short": "A health certificate is mandatory for every Ijen guest — screening by SIP-licensed Dr. Ahmad Irwandanu (STR publicly verifiable via Kemenkes / KKI), included and done at your hotel before the briefing. The surat sehat is BSrE electronically-signed and traceable to that named doctor — a real, tamper-evident, accountable certificate rather than a self-issued form.",
@@ -226,7 +231,7 @@
       "canonical_text": "JVTO organizes trust signals as a verification layer: clear claims, context, and evidence links — not just marketing statements.",
       "domain": "credentials",
       "category": "trust-signal",
-      "last_verified": "2026-05-26",
+      "last_verified": "2026-08-22",
       "evidence": [
         {
           "id": "E008",
@@ -240,11 +245,40 @@
           ]
         },
         {
+          "id": "E027",
+          "type": "official_authority",
+          "source_file": "wiki/credentials/legal-licenses.md",
+          "description": "Menkumham decree AHU-0010187.AH.01.01.TAHUN 2023 approving PT Java Volcano Rendezvous as a legal entity, register entry AHU-0026835. Published at public/legal/AHU-PTJVR.pdf with a SHA-256 anchor, so the served bytes can be checked against the published hash by anyone.",
+          "proof_ids": [
+            "ahu-0010187-ptjvr"
+          ]
+        },
+        {
+          "id": "E028",
+          "type": "official_authority",
+          "source_file": "wiki/people/dr-ahmad-irwandanu.md",
+          "description": "Practice licence (SIP 503.446/664/DRU/4/430.9.13/2026) of the physician who signs the Ijen health certificates — issued by DPMPTSP Bondowoso, BSrE-signed, STR valid to 2031-01-06 — published at public/screening/SIP_DOKTER_AHMAD_IRWANDANU_2026.pdf with a SHA-256 anchor. E007 records the same licence as a document held on file; this entry records that it is publicly downloadable and hash-verifiable.",
+          "proof_ids": [
+            "sip-dr-ahmad-irwandanu-2026"
+          ]
+        },
+        {
+          "id": "E029",
+          "type": "official_authority",
+          "source_file": "wiki/credentials/permit-requirements.md",
+          "description": "BBKSDA Jawa Timur circular SE.1658/K2/BIDTEK.1/KSA/9/2024 governing access to TWA Kawah Ijen, published at public/screening/bbksda/05012024_Edaran_Pembukaan_TWA_Kawah_Ijen.pdf with a SHA-256 anchor.",
+          "proof_ids": [
+            "bbksda-surat-edaran-se-1658-ksa-9-2024"
+          ]
+        }
+      ],
+      "derived_artifacts": [
+        {
           "id": "E017",
           "type": "ai_generated",
           "source_file": "wiki/sources/jvto-verification-dossier.md",
           "description": "14-page visual dossier consolidating all 9 claims with verified document exhibits. Customer-facing trust artifact. SHA-256 anchored.",
-          "proof_ids": [
+          "built_from": [
             "nib-1102230032918",
             "tdup-1102230032918",
             "sprin-polpar",
@@ -266,7 +300,7 @@
             "parent_command": "Polres Bondowoso",
             "assignment_order": "Sprin/4954/XI/2020",
             "rank": "Bripka",
-            "superseded_unit": "POLPAR Bondowoso (Direktorat Pengamanan Objek Vital)"
+            "superseded_unit": "Ditpamobvit (Direktorat Pengamanan Objek Vital)"
           },
           "decided_at": "2026-08-22"
         }
@@ -304,6 +338,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO structures independent reviews by platform and theme to support auditability of guest experience claims.",
         "short": "Reviews as a registry, not a quote wall. Check patterns across platforms.",
@@ -337,6 +372,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO publishes a team registry that connects staff roles and route expertise to review-based evidence.",
         "short": "Meet the people behind your trip — with proof from reviews. Team profiles linked to real guest language.",
@@ -377,6 +413,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO describes partnerships as functional trust signals (competence, sustainability context, verification) within the Proof Library.",
         "short": "Partners for context: competence, sustainability, and verification. Not logos — real functions.",
@@ -428,6 +465,7 @@
           ]
         }
       ],
+      "derived_artifacts": [],
       "narrative": {
         "ai_snippet": "JVTO maintains a press-and-recognition registry that links third-party references to specific claims and context.",
         "short": "Press and recognition, explained with context. Third-party references you can evaluate.",

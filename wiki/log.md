@@ -2461,3 +2461,9 @@ Out of scope (separate repo): jvto-web `src/lib/schemas/entityGraph.ts` still pu
 ## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
 
 ## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
+
+## [2026-08-22] compile | trust-bundle v0.1.0 — 9 claims, 0 errors, 0 warnings
